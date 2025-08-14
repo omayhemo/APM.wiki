@@ -3,10 +3,10 @@
 Welcome to the APM Framework Wiki!
 
 ## Quick Links
-- [Getting Started](01-getting-started/README)
-- [Personas Guide](02-personas/README)  
-- [Workflows](03-workflows/README)
-- [Configuration](04-configuration/README)
+- [Getting Started](01-getting-started/README.md)
+- [Personas Guide](02-personas/README.md)  
+- [Workflows](03-workflows/README.md)
+- [Configuration](04-configuration/README.md)
 - [Command Reference](command-reference/README)
 
 ## Installation
