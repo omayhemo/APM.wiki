@@ -24,28 +24,59 @@ curl -L https://github.com/omayhemo/agentic-persona-mapping/releases/download/v4
 1. Open your project in Claude Code
 2. Type `/coherence` to launch the Coherence Orchestrator
 3. Start with `/analyst` for project brief creation
-4. Explore the [Getting Started Guide](01-getting-started-README)
+4. Explore the [Quick Start Guide](01-getting-started-quick-start-guide)
 
 ---
 
 ## 📚 Documentation Structure
 
-### 🎯 Core Guides
-- **[Getting Started](01-getting-started-README)** - Installation, setup, and first project
-- **[Personas Guide](02-personas-README)** - Complete guide to all 11 specialized agents
-- **[Workflows](03-workflows-README)** - Development patterns and collaboration flows
-- **[Configuration](04-configuration-README)** - Customization and environment setup
+### 🎯 Getting Started
+- **[Quick Start Guide](01-getting-started-quick-start-guide)** - Installation and first steps
+- **[Understanding APM](01-getting-started-understanding-apm)** - Core concepts and philosophy  
+- **[First Project Tutorial](01-getting-started-first-project-tutorial)** - Complete walkthrough
+- **[Installation Verification](01-getting-started-installation-verification)** - Setup validation
+- **[Getting Help](01-getting-started-getting-help)** - Support and troubleshooting
 
-### 🔧 Advanced Topics
-- **[Command Reference](command-reference-README)** - Complete documentation of all 67 commands
-- **[Advanced Features](05-advanced-README)** - AI/ML capabilities, parallel orchestration
-- **[Troubleshooting](06-troubleshooting-README)** - Common issues and diagnostic tools
-- **[Reference](07-reference-README)** - API docs, architecture, and technical details
+### 🎭 Persona Guides  
+- **[Orchestrator Guide](02-personas-orchestrator-guide)** - Central coordination
+- **[Analyst Guide](02-personas-analyst-guide)** - Research and requirements
+- **[Architect Guide](02-personas-architect-guide)** - System design
+- **[Design Architect Guide](02-personas-design-architect-guide)** - UI/UX design
+- **[Developer Guide](02-personas-developer-guide)** - Code implementation
+- **[Senior Developer Guide](02-personas-senior-developer-guide)** - Advanced development
+- **[PM Guide](02-personas-pm-guide)** - Product management
+- **[PO Guide](02-personas-po-guide)** - Product ownership
+- **[QA Guide](02-personas-qa-guide)** - Quality assurance
+- **[SM Guide](02-personas-sm-guide)** - Scrum master
+- **[Persona Selection Guide](02-personas-persona-selection-guide)** - Choose the right persona
+
+### 🔄 Core Workflows
+- **[Parallel Development](03-workflows-parallel-development)** - Concurrent execution patterns
+- **[Typical Project Flow](03-workflows-typical-project-flow)** - Standard development lifecycle
+- **[Session Management](03-workflows-session-management)** - Work session handling
+- **[Idea to Implementation](03-workflows-idea-to-implementation)** - Complete journey
+- **[Backlog Workflow](03-workflows-backlog-workflow)** - Backlog management
+- **[Handoff Patterns](03-workflows-handoff-patterns)** - Agent transitions
+- **[Team Collaboration](03-workflows-team-collaboration)** - Multi-user coordination
+
+### 🔧 Configuration & Advanced
+- **[Initial Setup](04-configuration-initial-setup)** - Configuration basics
+- **[Voice Notifications](04-configuration-voice-notifications)** - Audio setup
+- **[Customizing Personas](04-configuration-customizing-personas)** - Persona customization
+- **[Parallel Orchestration](05-advanced-parallel-orchestration)** - Advanced patterns
+- **[AI/ML Features](05-advanced-ai-ml-features)** - Machine learning capabilities
+- **[Custom Personas](05-advanced-custom-personas)** - Creating custom personas
+- **[Enterprise Deployment](05-advanced-enterprise-deployment)** - Production deployment
+- **[Performance Optimization](05-advanced-performance-optimization)** - Tuning and scaling
 
 ### 📖 Quick References
 - **[Command Cheatsheet](quick-reference-command-cheatsheet)** - All commands at a glance
 - **[Persona Cheatsheet](quick-reference-persona-cheatsheet)** - Persona capabilities overview
 - **[Workflow Cheatsheet](quick-reference-workflow-cheatsheet)** - Common development patterns
+
+### 📚 Command Reference
+- **[Command Documentation Master](command-reference-APM-COMMAND-DOCUMENTATION-MASTER)** - Complete reference
+- **[Commands Quick Reference](command-reference-APM-COMMANDS-QUICK-REFERENCE)** - At-a-glance guide
 
 ---
 
@@ -99,69 +130,6 @@ Engineering-grade persona management with seamless transitions, context preserva
 
 ---
 
-## 🔧 What's New in v4.2.0
-
-### 🚀 Enhanced Documentation Organization
-- **Comprehensive Wiki Structure**: Complete reorganization with 8 major sections
-- **67 Command Documentation**: Every command fully documented with examples
-- **Interactive Examples**: Real-world project templates and tutorials
-- **Improved Navigation**: Consistent linking and cross-references
-
-### ⚡ Performance & Reliability
-- **Native Sub-Agent Optimization**: Further performance improvements
-- **Enhanced Error Handling**: Better diagnostic capabilities and recovery
-- **Improved Session Management**: More reliable context preservation
-- **Cross-Platform Stability**: Enhanced compatibility across all platforms
-
-### 🧪 Advanced QA Framework
-- **Enhanced AI/ML Models**: Improved prediction accuracy and insights
-- **Security Integration**: Advanced SAST/DAST integration
-- **Performance Testing**: Comprehensive load and stress testing capabilities
-- **Visual Regression**: Automated UI testing and comparison
-
----
-
-## 📊 Framework Statistics
-
-### 📈 Scale & Scope
-- **67 Commands**: Complete development lifecycle coverage
-- **11 Personas**: Specialized expertise across all roles  
-- **4-8x Performance**: Native sub-agent parallel execution
-- **92% Accuracy**: AI/ML powered test prediction
-- **Zero Crashes**: Rock-solid Claude Code integration
-
-### 🏗️ Architecture
-- **Native Sub-Agents**: No external dependencies, pure Claude Code integration
-- **Unified JSON Schema**: Consistent persona definitions and template generation
-- **Dynamic Path Variables**: 100% elimination of hardcoded paths
-- **Template Consolidation**: Eliminated 3x duplication across directories
-
----
-
-## 🛠️ Installation Structure
-
-After installation, your project will have:
-
-```
-your-project/
-├── .apm/                      # Hidden APM framework
-│   ├── agents/               # All 11 agent personas and scripts
-│   │   ├── personas/         # JSON persona definitions  
-│   │   ├── tasks/           # Reusable task templates
-│   │   ├── scripts/         # Management and TTS scripts
-│   │   └── sounds/          # Audio notification files
-│   └── qa-framework/        # Enterprise QA Framework
-├── .claude/                  # Claude Code configuration
-│   ├── settings.json        # Project settings with APM integration
-│   └── commands/            # All 67 custom commands
-└── project_documentation/   # Auto-generated project docs
-    ├── session_notes/       # Session logs and handoffs
-    ├── base/               # Core project documents
-    └── stories/            # User stories and epics
-```
-
----
-
 ## 🎯 Common Workflows
 
 ### 📋 New Project Workflow
@@ -172,9 +140,9 @@ your-project/
 5. **[Development](03-workflows-parallel-development)**: Parallel development with `/dev` and `/qa`
 
 ### 🚀 Release Management
-1. **[Version Control](command-reference-README.md#version-management)**: `/version 4.2.0` for version updates
-2. **[Quality Assurance](command-reference-README.md#qa-framework)**: `/qa-framework` for comprehensive testing
-3. **[Release Automation](command-reference-README.md#release-management)**: `/release 4.2.0` for GitHub releases
+1. **[Version Control](command-reference-APM-COMMAND-DOCUMENTATION-MASTER)**: `/version 4.2.0` for version updates
+2. **[Quality Assurance](command-reference-APM-COMMAND-DOCUMENTATION-MASTER)**: `/qa-framework` for comprehensive testing
+3. **[Release Automation](command-reference-APM-COMMAND-DOCUMENTATION-MASTER)**: `/release 4.2.0` for GitHub releases
 
 ### 🔄 Ongoing Development  
 1. **[Story Management](03-workflows-backlog-workflow)**: `/po` for backlog grooming
@@ -202,14 +170,20 @@ your-project/
 ## 🆘 Support & Community
 
 ### 📚 Documentation
-- **[Troubleshooting Guide](06-troubleshooting-README)** - Common issues and solutions
-- **[Diagnostic Tools](06-troubleshooting-diagnostic-tools)** - Debug and analysis utilities
-- **[FAQ](01-getting-started-getting-help)** - Frequently asked questions
+- **[Getting Help Guide](01-getting-started-getting-help)** - Support resources and troubleshooting
+- **[Common Issues](06-troubleshooting-common-issues)** - Troubleshooting guide
+- **[Installation Issues](06-troubleshooting-installation-issues)** - Setup problems
+- **[Performance Issues](06-troubleshooting-performance-issues)** - Performance troubleshooting
+- **[Agent Issues](06-troubleshooting-agent-issues)** - Agent-specific problems
+
+### 🔍 Reference Materials
+- **[File Structure](07-reference-file-structure)** - Complete file organization
+- **[Version History](07-reference-version-history)** - Release notes and changelog
+- **[Glossary](07-reference-glossary)** - Terms and definitions
 
 ### 🔗 External Resources
 - **[GitHub Repository](https://github.com/omayhemo/agentic-persona-mapping)** - Source code and releases
 - **[Issue Tracker](https://github.com/omayhemo/agentic-persona-mapping/issues)** - Bug reports and feature requests
-- **[Release Notes](07-reference-version-history)** - Version history and migration guides
 
 ---
 
@@ -231,11 +205,11 @@ your-project/
 **Without slash commands:** 4.6x slower performance, missing files, no parallelism, 20x higher error rate.
 
 ### 📖 Essential Reading
-After installation, read the [Getting Started Guide](01-getting-started-README) for proper usage patterns and best practices.
+After installation, read the [Quick Start Guide](01-getting-started-quick-start-guide) for proper usage patterns and best practices.
 
 ---
 
 **Coherence APM Framework v4.2.0** - Unified Context Engineering  
-**Documentation Version**: v4.2.0 | **Last Updated**: 2025-08-19
+**Documentation Version**: v4.2.0 | **Last Updated**: 2025-08-20
 
 **Ready to transform your development workflow? Start with the [Quick Start Guide](01-getting-started-quick-start-guide)!**
