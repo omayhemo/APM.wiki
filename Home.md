@@ -24,28 +24,28 @@ curl -L https://github.com/omayhemo/agentic-persona-mapping/releases/download/v4
 1. Open your project in Claude Code
 2. Type `/coherence` to launch the Coherence Orchestrator
 3. Start with `/analyst` for project brief creation
-4. Explore the [Getting Started Guide](01-getting-started/README.md)
+4. Explore the [Getting Started Guide](01-getting-started-README)
 
 ---
 
 ## 📚 Documentation Structure
 
 ### 🎯 Core Guides
-- **[Getting Started](01-getting-started/README.md)** - Installation, setup, and first project
-- **[Personas Guide](02-personas/README.md)** - Complete guide to all 11 specialized agents
-- **[Workflows](03-workflows/README.md)** - Development patterns and collaboration flows
-- **[Configuration](04-configuration/README.md)** - Customization and environment setup
+- **[Getting Started](01-getting-started-README)** - Installation, setup, and first project
+- **[Personas Guide](02-personas-README)** - Complete guide to all 11 specialized agents
+- **[Workflows](03-workflows-README)** - Development patterns and collaboration flows
+- **[Configuration](04-configuration-README)** - Customization and environment setup
 
 ### 🔧 Advanced Topics
-- **[Command Reference](command-reference/README.md)** - Complete documentation of all 67 commands
-- **[Advanced Features](05-advanced/README.md)** - AI/ML capabilities, parallel orchestration
-- **[Troubleshooting](06-troubleshooting/README.md)** - Common issues and diagnostic tools
-- **[Reference](07-reference/README.md)** - API docs, architecture, and technical details
+- **[Command Reference](command-reference-README)** - Complete documentation of all 67 commands
+- **[Advanced Features](05-advanced-README)** - AI/ML capabilities, parallel orchestration
+- **[Troubleshooting](06-troubleshooting-README)** - Common issues and diagnostic tools
+- **[Reference](07-reference-README)** - API docs, architecture, and technical details
 
 ### 📖 Quick References
-- **[Command Cheatsheet](quick-reference/command-cheatsheet.md)** - All commands at a glance
-- **[Persona Cheatsheet](quick-reference/persona-cheatsheet.md)** - Persona capabilities overview
-- **[Workflow Cheatsheet](quick-reference/workflow-cheatsheet.md)** - Common development patterns
+- **[Command Cheatsheet](quick-reference-command-cheatsheet)** - All commands at a glance
+- **[Persona Cheatsheet](quick-reference-persona-cheatsheet)** - Persona capabilities overview
+- **[Workflow Cheatsheet](quick-reference-workflow-cheatsheet)** - Common development patterns
 
 ---
 
@@ -165,51 +165,51 @@ your-project/
 ## 🎯 Common Workflows
 
 ### 📋 New Project Workflow
-1. **[Setup](01-getting-started/quick-start-guide.md)**: Install and configure Coherence
-2. **[Analysis](02-personas/analyst-guide.md)**: `/analyst` for project brief and requirements
-3. **[Planning](02-personas/pm-guide.md)**: `/pm` for PRD and feature planning
-4. **[Architecture](02-personas/architect-guide.md)**: `/architect` for system design
-5. **[Development](03-workflows/parallel-development.md)**: Parallel development with `/dev` and `/qa`
+1. **[Setup](01-getting-started-quick-start-guide)**: Install and configure Coherence
+2. **[Analysis](02-personas-analyst-guide)**: `/analyst` for project brief and requirements
+3. **[Planning](02-personas-pm-guide)**: `/pm` for PRD and feature planning
+4. **[Architecture](02-personas-architect-guide)**: `/architect` for system design
+5. **[Development](03-workflows-parallel-development)**: Parallel development with `/dev` and `/qa`
 
 ### 🚀 Release Management
-1. **[Version Control](command-reference/README.md#version-management)**: `/version 4.2.0` for version updates
-2. **[Quality Assurance](command-reference/README.md#qa-framework)**: `/qa-framework` for comprehensive testing
-3. **[Release Automation](command-reference/README.md#release-management)**: `/release 4.2.0` for GitHub releases
+1. **[Version Control](command-reference-README.md#version-management)**: `/version 4.2.0` for version updates
+2. **[Quality Assurance](command-reference-README.md#qa-framework)**: `/qa-framework` for comprehensive testing
+3. **[Release Automation](command-reference-README.md#release-management)**: `/release 4.2.0` for GitHub releases
 
 ### 🔄 Ongoing Development  
-1. **[Story Management](03-workflows/backlog-workflow.md)**: `/po` for backlog grooming
-2. **[Sprint Planning](03-workflows/typical-project-flow.md)**: `/sm` for sprint coordination
-3. **[Parallel Development](03-workflows/parallel-development.md)**: Multiple agents working simultaneously
+1. **[Story Management](03-workflows-backlog-workflow)**: `/po` for backlog grooming
+2. **[Sprint Planning](03-workflows-typical-project-flow)**: `/sm` for sprint coordination
+3. **[Parallel Development](03-workflows-parallel-development)**: Multiple agents working simultaneously
 
 ---
 
 ## 📖 Learning Resources
 
 ### 🎓 Tutorials & Examples
-- **[First Project Tutorial](01-getting-started/first-project-tutorial.md)** - Complete walkthrough
-- **[Todo App Example](examples/todo-app-example.md)** - Simple project demonstration
-- **[E-commerce Example](examples/ecommerce-example.md)** - Complex application showcase
-- **[API Service Example](examples/api-service-example.md)** - Backend development patterns
+- **[First Project Tutorial](01-getting-started-first-project-tutorial)** - Complete walkthrough
+- **[Todo App Example](examples-todo-app-example)** - Simple project demonstration
+- **[E-commerce Example](examples-ecommerce-example)** - Complex application showcase
+- **[API Service Example](examples-api-service-example)** - Backend development patterns
 
 ### 🔍 Deep Dives
-- **[Parallel Orchestration](05-advanced/parallel-orchestration.md)** - Advanced coordination patterns
-- **[AI/ML Features](05-advanced/ai-ml-features.md)** - Machine learning capabilities
-- **[Performance Optimization](05-advanced/performance-optimization.md)** - Tuning and scaling
-- **[Enterprise Deployment](05-advanced/enterprise-deployment.md)** - Production considerations
+- **[Parallel Orchestration](05-advanced-parallel-orchestration)** - Advanced coordination patterns
+- **[AI/ML Features](05-advanced-ai-ml-features)** - Machine learning capabilities
+- **[Performance Optimization](05-advanced-performance-optimization)** - Tuning and scaling
+- **[Enterprise Deployment](05-advanced-enterprise-deployment)** - Production considerations
 
 ---
 
 ## 🆘 Support & Community
 
 ### 📚 Documentation
-- **[Troubleshooting Guide](06-troubleshooting/README.md)** - Common issues and solutions
-- **[Diagnostic Tools](06-troubleshooting/diagnostic-tools.md)** - Debug and analysis utilities
-- **[FAQ](01-getting-started/getting-help.md)** - Frequently asked questions
+- **[Troubleshooting Guide](06-troubleshooting-README)** - Common issues and solutions
+- **[Diagnostic Tools](06-troubleshooting-diagnostic-tools)** - Debug and analysis utilities
+- **[FAQ](01-getting-started-getting-help)** - Frequently asked questions
 
 ### 🔗 External Resources
 - **[GitHub Repository](https://github.com/omayhemo/agentic-persona-mapping)** - Source code and releases
 - **[Issue Tracker](https://github.com/omayhemo/agentic-persona-mapping/issues)** - Bug reports and feature requests
-- **[Release Notes](07-reference/version-history.md)** - Version history and migration guides
+- **[Release Notes](07-reference-version-history)** - Version history and migration guides
 
 ---
 
@@ -231,11 +231,11 @@ your-project/
 **Without slash commands:** 4.6x slower performance, missing files, no parallelism, 20x higher error rate.
 
 ### 📖 Essential Reading
-After installation, read the [Getting Started Guide](01-getting-started/README.md) for proper usage patterns and best practices.
+After installation, read the [Getting Started Guide](01-getting-started-README) for proper usage patterns and best practices.
 
 ---
 
 **Coherence APM Framework v4.2.0** - Unified Context Engineering  
 **Documentation Version**: v4.2.0 | **Last Updated**: 2025-08-19
 
-**Ready to transform your development workflow? Start with the [Quick Start Guide](01-getting-started/quick-start-guide.md)!**
+**Ready to transform your development workflow? Start with the [Quick Start Guide](01-getting-started-quick-start-guide)!**
