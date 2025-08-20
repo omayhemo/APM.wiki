@@ -1,31 +1,29 @@
-# APM Template Variables Reference
+# Coherence APM Framework v4.2.0 - Template Variables Reference
 
-Complete reference for all template variables used in the Agentic Persona Mapping (APM) framework.
+Template variables reference for the Coherence - Agentic Persona Mapping (APM) framework, focused on actual used variables.
 
 ## 📋 Table of Contents
 
-1. [Core System Variables](#core-system-variables)
-2. [Path Variables](#path-variables)
+1. [Core Coherence Variables](#core-coherence-variables)
+2. [Essential Path Variables](#essential-path-variables)
 3. [Project Variables](#project-variables)
 4. [Persona Variables](#persona-variables)
 5. [Date/Time Variables](#datetime-variables)
-6. [Configuration Variables](#configuration-variables)
-7. [Build Variables](#build-variables)
-8. [User Environment Variables](#user-environment-variables)
+6. [TTS Audio Variables](#tts-audio-variables)
+7. [Command Interface Variables](#command-interface-variables)
 
 ---
 
-## 🏗️ Core System Variables
+## 🏗️ Core Coherence Variables
 
 ### Primary System Identifiers
 
-| Variable | Description | Example Value | Usage |
-|----------|-------------|---------------|-------|
-| `{{APM_ROOT}}` | Root directory of APM installation | `/path/to/project/.apm` | All APM file references |
-| `{{PROJECT_ROOT}}` | Root directory of the project | `/path/to/project` | Project file references |
-| `{{PROJECT_NAME}}` | Name of the current project | `my-awesome-project` | Display names, titles |
-| `{{PROJECT_VERSION}}` | Current APM version | `4.0.0` | Version displays, compatibility |
-| `{{APM_VERSION}}` | APM framework version | `4.0.0` | Framework version references |
+| Variable | Description | Example Value | Actual Usage |
+|----------|-------------|---------------|--------------|
+| `{{APM_ROOT}}` | Root directory of APM installation | `/path/to/project/.apm` | File paths in scripts and configs |
+| `{{PROJECT_ROOT}}` | Root directory of the project | `/path/to/project` | Base path references |
+| `{{PROJECT_VERSION}}` | Current framework version | `4.2.0` | Version displays, compatibility |
+| `{{CURRENT_DATE}}` | Current date | `2025-08-19` | Documentation timestamps |
 
 ### System Architecture
 
@@ -38,38 +36,23 @@ Complete reference for all template variables used in the Agentic Persona Mappin
 
 ---
 
-## 📁 Path Variables
+## 📁 Essential Path Variables
 
-### APM Directory Structure
+### Primary Directory Structure
 
-| Variable | Description | Full Path Example |
-|----------|-------------|-------------------|
-| `{{APM_ROOT}}` | APM installation root | `/path/to/project/.apm` |
-| `{{APM_AGENTS_PATH}}` | Agents directory | `{{APM_ROOT}}/agents` |
-| `{{APM_PERSONAS_PATH}}` | Personas directory | `{{APM_ROOT}}/agents/personas` |
-| `{{APM_VOICE_PATH}}` | Voice scripts directory | `{{APM_ROOT}}/agents/voice` |
-| `{{APM_SESSION_NOTES_PATH}}` | Session notes directory | `{{APM_ROOT}}/session_notes` |
-| `{{APM_RULES_PATH}}` | Rules directory | `{{APM_ROOT}}/rules` |
-| `{{APM_CONFIG_PATH}}` | Configuration directory | `{{APM_ROOT}}/config` |
+| Variable | Description | Actual Path | Usage Context |
+|----------|-------------|-------------|---------------|
+| `{{APM_ROOT}}` | APM installation root | `.apm/` | Script references, configuration |
+| `{{PROJECT_ROOT}}` | Project root directory | `/path/to/project` | Base path for all operations |
+| `{{PROJECT_DOCS_PATH}}` | Project documentation | `project_docs/` | Documentation references |
 
-### Project Directory Structure
+### Coherence Framework Paths
 
-| Variable | Description | Full Path Example |
-|----------|-------------|-------------------|
-| `{{PROJECT_ROOT}}` | Project root directory | `/path/to/project` |
-| `{{PROJECT_DOCS_PATH}}` | Project documentation | `{{PROJECT_ROOT}}/project_docs` |
-| `{{PROJECT_SRC_PATH}}` | Source code directory | `{{PROJECT_ROOT}}/src` |
-| `{{PROJECT_TESTS_PATH}}` | Tests directory | `{{PROJECT_ROOT}}/tests` |
-| `{{PROJECT_CONFIG_PATH}}` | Project configuration | `{{PROJECT_ROOT}}/config` |
-
-### Claude Code Integration Paths
-
-| Variable | Description | Full Path Example |
-|----------|-------------|-------------------|
-| `{{CLAUDE_ROOT}}` | Claude Code root directory | `{{PROJECT_ROOT}}/.claude` |
-| `{{CLAUDE_COMMANDS_PATH}}` | Claude commands directory | `{{CLAUDE_ROOT}}/commands` |
-| `{{CLAUDE_HOOKS_PATH}}` | Claude hooks directory | `{{CLAUDE_ROOT}}/hooks` |
-| `{{CLAUDE_SETTINGS_PATH}}` | Claude settings file | `{{CLAUDE_ROOT}}/settings.json` |
+| Variable | Description | Actual Path | Used In |
+|----------|-------------|-------------|---------|
+| `{{APM_ROOT}}/agents/voice/` | Voice scripts | `.apm/agents/voice/` | TTS system |
+| `{{APM_ROOT}}/agents/personas/` | Persona configs | `.apm/agents/personas/` | Agent definitions |
+| `{{PROJECT_ROOT}}/.claude/` | Claude integration | `.claude/` | Command system |
 
 ---
 
@@ -114,12 +97,30 @@ Complete reference for all template variables used in the Agentic Persona Mappin
 
 ### Persona Configuration Variables
 
-| Variable Pattern | Description | Example | Usage |
-|------------------|-------------|---------|-------|
-| `{{PERSONA_NAME}}` | Current persona name | `developer` | Persona identification |
-| `{{PERSONA_DISPLAY_NAME}}` | Human-readable name | `Developer Agent` | UI displays |
-| `{{PERSONA_VOICE_SCRIPT}}` | Voice script path | `speakDeveloper.sh` | Audio notifications |
-| `{{PERSONA_CAPABILITIES}}` | Comma-separated capabilities | `coding,testing,review` | Feature lists |
+| Variable | Description | Example | Actual Usage |
+|----------|-------------|---------|--------------|
+| `{{PERSONA_NAME}}` | Current persona name | `developer` | Script references |
+| `{{PERSONA_DISPLAY_NAME}}` | Human-readable name | `Developer Agent` | Documentation |
+| `{{PERSONA_VOICE_SCRIPT}}` | Voice script filename | `speakDeveloper.sh` | Audio notifications |
+
+---
+
+## 🔊 TTS Audio Variables
+
+### Enhanced Audio System (v4.2.0)
+
+| Variable | Description | Example Value | Usage Context |
+|----------|-------------|---------------|---------------|
+| `{{TTS_PROVIDER}}` | Active TTS provider | `piper` | Voice configuration |
+| `{{VOICE_ENABLED}}` | Voice notifications status | `true` | Feature toggles |
+| `{{PLATFORM_TTS}}` | Platform-specific TTS | `espeak` | Platform compatibility |
+
+### Voice Script Variables
+
+| Variable | Description | Example | Used In |
+|----------|-------------|---------|---------|
+| `{{VOICE_MESSAGE}}` | TTS message content | `Developer activated` | Voice scripts |
+| `{{SPEAKER_RATE}}` | Speech rate setting | `150` | TTS configuration |
 
 ---
 
@@ -349,6 +350,46 @@ These variables have sensible defaults:
 
 ---
 
-**Template Variable System Version**: {{PROJECT_VERSION}}  
-**Last Updated**: {{CURRENT_DATE}}  
-**Total Variables**: 75+ documented variables
+## ⌨️ Command Interface Variables
+
+### Slash Command System (67 Commands)
+
+| Variable | Description | Example Value | Usage |
+|----------|-------------|---------------|-------|
+| `{{COMMAND_COUNT}}` | Total available commands | `67` | Documentation references |
+| `{{COHERENCE_COMMAND}}` | Primary activation command | `/coherence` | Primary interface |
+| `{{LEGACY_ALIASES}}` | Backward compatibility aliases | `/ap, /ap_orchestrator` | Legacy support |
+
+### Command Categories
+
+| Variable | Description | Example | Context |
+|----------|-------------|---------|---------|
+| `{{PERSONA_COMMANDS}}` | Core persona commands | `9` | Persona activation |
+| `{{PLANNING_COMMANDS}}` | Planning workflow commands | `12` | Strategic planning |
+| `{{QA_COMMANDS}}` | QA framework commands | `8` | Quality assurance |
+
+---
+
+## 🎯 Actually Used Variables Summary
+
+### Critical Variables (Always Required)
+- `{{APM_ROOT}}` - Core framework path
+- `{{PROJECT_ROOT}}` - Project base path
+- `{{PROJECT_VERSION}}` - Version tracking
+- `{{CURRENT_DATE}}` - Timestamp references
+
+### Feature Variables (Configuration Dependent)
+- `{{VOICE_ENABLED}}` - TTS system toggle
+- `{{PERSONA_NAME}}` - Active persona identification
+- `{{COMMAND_COUNT}}` - Interface documentation
+
+### Documentation Variables
+- `{{PROJECT_DOCS_PATH}}` - Documentation organization
+- `{{PERSONA_DISPLAY_NAME}}` - Human-readable references
+
+---
+
+**Template Variable System Version**: v4.2.0 "Enhanced TTS Audio Experience"  
+**Last Updated**: August 19, 2025  
+**Framework**: Coherence - Agentic Persona Mapping  
+**Active Variables**: 15+ essential variables (removed unused aspirational variables)

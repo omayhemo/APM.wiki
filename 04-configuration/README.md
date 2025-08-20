@@ -15,22 +15,24 @@ The APM framework provides extensive configuration options to customize:
 ## Configuration File Locations
 
 ### Core Configuration
-- **Settings**: `{{APM_ROOT}}/settings.json`
-- **Environment**: `{{APM_ROOT}}/.env` (optional)
-- **Claude Configuration**: `{{APM_ROOT}}/CLAUDE.md`
+- **Claude Configuration**: `.claude/commands/coherence.md` (primary command)
+- **Claude Settings**: `.claude/settings.json` (optional)
+- **Project Root**: `CLAUDE.md` (project configuration)
 
 ### Persona Configuration
-- **Master Definitions**: `{{INSTALLER_ROOT}}/personas/_master/*.persona.json`
-- **Generated Templates**: `{{APM_ROOT}}/agents/personas/` (auto-generated)
+- **Master Definitions**: Installer templates in `payload/personas/_master/*.persona.json`
+- **Generated Commands**: `.claude/commands/` (persona command files)
+- **Voice Scripts**: `.apm/agents/voice/` (after installation)
 
 ### Voice Configuration
-- **Voice Scripts**: `{{APM_ROOT}}/agents/voice/`
-- **Audio Settings**: `{{APM_ROOT}}/config/voice-config.json`
+- **Voice Scripts**: `.apm/agents/voice/speakPersona.sh`
+- **TTS Providers**: `.apm/agents/scripts/tts-providers/`
+- **TTS Manager**: `.apm/agents/scripts/tts-manager.sh`
 
 ### Session Management
-- **Session Notes**: `{{APM_ROOT}}/session_notes/`
-- **Rules**: `{{APM_ROOT}}/rules/`
-- **Archive**: `{{APM_ROOT}}/session_notes/archive/`
+- **Session Notes**: `.apm/session_notes/` (if configured)
+- **Rules**: `.apm/rules/` (if configured)
+- **Archive**: `.apm/session_notes/archive/` (if configured)
 
 ## Configuration Guides
 
@@ -52,18 +54,18 @@ Customize directory structures and file locations.
 ## Quick Configuration Checklist
 
 ### Essential Setup
-- [ ] Run `./install.sh` to set up basic structure
-- [ ] Configure `{{APM_ROOT}}/settings.json` with your preferences
+- [ ] Run installer from distribution package
+- [ ] Verify `.apm/` and `.claude/` directories are created
 - [ ] Set up voice notifications (optional but recommended)
-- [ ] Verify persona definitions are correctly generated
-- [ ] Test configuration with `/ap` command
+- [ ] Test configuration with `coherence` or `/coherence` command
+- [ ] Verify TTS providers are properly configured
 
 ### Advanced Configuration
-- [ ] Set up MCP Plopdock integration
-- [ ] Configure custom environment variables
-- [ ] Customize persona behaviors
-- [ ] Set up session management preferences
-- [ ] Configure project-specific paths
+- [ ] Configure TTS provider preferences (piper, elevenlabs, system, discord, none)
+- [ ] Customize persona voice characteristics
+- [ ] Set up project-specific persona behaviors
+- [ ] Configure voice notification settings
+- [ ] Set up session management (if needed)
 
 ## Configuration Validation
 
@@ -71,33 +73,32 @@ To validate your configuration:
 
 ```bash
 # Test basic APM functionality
-cd {{PROJECT_ROOT}}
-# In Claude Code, run: /ap
+# In Claude Code, run: coherence
 
-# Verify voice notifications
-{{APM_ROOT}}/agents/voice/speakOrchestrator.sh "Configuration test"
+# Verify voice notifications (after installation)
+.apm/agents/voice/speakOrchestrator.sh "Configuration test"
 
-# Check persona generation
-{{INSTALLER_ROOT}}/generate-personas.sh
+# Check TTS system
+.apm/agents/scripts/tts-manager.sh test
 ```
 
 ## Common Configuration Issues
 
 ### Path Issues
 - **Symptom**: Commands fail with "file not found"
-- **Solution**: Check `APM_ROOT` in settings.json matches actual installation path
+- **Solution**: Verify `.apm/` and `.claude/` directories exist in project root
 
 ### Persona Loading Issues
 - **Symptom**: Personas don't activate properly
-- **Solution**: Regenerate persona templates with `generate-personas.sh`
+- **Solution**: Verify coherence command loads and persona files exist in `.claude/commands/`
 
 ### Voice Notification Issues
 - **Symptom**: No audio feedback from agents
-- **Solution**: Check voice script permissions and audio system configuration
+- **Solution**: Check TTS provider configuration and voice script permissions in `.apm/agents/voice/`
 
 ### Session Management Issues
 - **Symptom**: Session notes not saving or loading
-- **Solution**: Verify session_notes directory exists and has write permissions
+- **Solution**: Verify `.apm/session_notes/` directory exists and has write permissions
 
 ## Environment-Specific Configuration
 
@@ -120,18 +121,18 @@ cd {{PROJECT_ROOT}}
 
 For configuration support:
 
-1. **Check Configuration Logs**: Review `{{APM_ROOT}}/logs/configuration.log`
-2. **Validate Settings**: Use built-in validation tools
+1. **Check Installation**: Verify `.apm/` and `.claude/` directories exist
+2. **Test TTS System**: Use `.apm/agents/scripts/tts-manager.sh test`
 3. **Review Documentation**: Each configuration area has detailed guides
 4. **Test Incrementally**: Validate each configuration section separately
 
 ## Version Compatibility
 
-This configuration guide is for APM Framework v4.0.0+. Key changes:
+This configuration guide is for Coherence APM Framework v4.2.0. Key features:
 
-- **v4.0.0**: Native sub-agent architecture, unified persona system
-- **v3.5.0**: MCP Plopdock integration, enhanced session management
-- **v3.3.0**: Configurable prompt enhancement, voice notification improvements
+- **v4.2.0**: Enhanced TTS Audio Experience with multiple providers
+- **v4.1.5**: Unified coherence command system
+- **v4.0.0+**: Native sub-agent architecture, unified persona system
 
 ---
 

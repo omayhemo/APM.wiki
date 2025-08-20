@@ -5,25 +5,25 @@ The Orchestrator commands form the backbone of the APM framework, providing cent
 
 ---
 
-## 🎯 `/ap` or `/ap_orchestrator`
-### Launch AP Orchestrator - Central Command Hub
+## 🎯 `/coherence` or `/ap`
+### Launch Coherence Orchestrator - Central Command Hub
 
-**Purpose**: Activates the central AP Orchestrator persona that coordinates all other agents and provides access to the complete APM ecosystem.
+**Purpose**: Activates the central Coherence Orchestrator that coordinates all other agents and provides access to the complete APM ecosystem with unified context engineering.
 
 **What it does**:
-1. Initializes APM framework with full system context
+1. Initializes Coherence framework with unified context engineering
 2. Loads all agent configurations and personas
-3. Establishes session management
+3. Establishes enhanced session management
 4. Provides central coordination for multi-agent workflows
-5. Executes 5 parallel initialization tasks for rapid startup
+5. Executes coordinated initialization sequence for optimal startup
 
 **Initialization Sequence**:
 - Lists and reads session notes for context continuity
 - Lists rules directory for behavioral guidelines
 - Creates timestamped session note
-- Executes voice announcement
-- Runs 5 parallel initialization tasks:
-  - Load AP knowledge base
+- Executes voice announcement (with enhanced TTS support)
+- Loads unified context engineering system:
+  - Load Coherence knowledge base
   - Load orchestrator configuration
   - Load communication standards
   - Check project documentation

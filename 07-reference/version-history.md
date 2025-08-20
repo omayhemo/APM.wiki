@@ -4,7 +4,7 @@ Comprehensive version history, changelog, and migration procedures for the Agent
 
 ## 📋 Table of Contents
 
-1. [Current Version (v4.0.0)](#current-version-v400)
+1. [Current Version (v4.2.0)](#current-version-v420)
 2. [Version History](#version-history)
 3. [Migration Guides](#migration-guides)
 4. [Breaking Changes](#breaking-changes)
@@ -15,28 +15,61 @@ Comprehensive version history, changelog, and migration procedures for the Agent
 
 ---
 
-## 🚀 Current Version (v4.0.0)
+## 🚀 Current Version (v4.2.0)
 
-**Release Date**: {{CURRENT_DATE}}  
-**Codename**: "Native Modernization"  
+**Release Date**: August 19, 2025  
+**Codename**: "Unified Documentation & Enhanced TTS"  
 **Status**: Current Release
 
 ### Major Features
-- **Complete Native Sub-Agent Architecture**: 4-8x performance improvement
-- **Unified Persona System**: Single source of truth with JSON master definitions
-- **Massive Codebase Cleanup**: 25,599 lines removed, 141 files cleaned
-- **Template Consolidation**: Eliminated 3x duplication across directories
-- **Zero CLI Crashes**: Rock-solid integration with Claude Code
+- **Comprehensive Wiki Documentation**: Complete reorganization with 67 command documentation
+- **Enhanced TTS Audio Experience**: Unified cross-platform voice notification system
+- **67 Slash Commands**: Complete command interface for all development workflows
+- **11 Specialized Personas**: Unified context engineering with orchestrated intelligence
+- **Coherence Framework**: Centralized orchestration with intelligent agent coordination
+- **Native Sub-Agent Architecture**: Continued 4-8x performance improvements
 
-### Performance Metrics
-- **4.6x faster** parallel development workflows
-- **63% reduction** in QA test execution time
-- **92% accuracy** in ML-powered test prediction
-- **Zero crashes** with native sub-agent integration
+### Key Improvements
+- **Documentation Overhaul**: Professional wiki structure with navigation and examples
+- **Unified Voice System**: Streamlined TTS configuration across Linux, macOS, Windows, WSL
+- **Command Consolidation**: All 67 commands accessible through consistent slash interface
+- **Orchestrated Intelligence**: Enhanced context sharing between specialized personas
+- **Installation Reliability**: Improved installer with comprehensive error handling
+- **Cross-Platform Stability**: Enhanced compatibility and error recovery
 
 ---
 
 ## 📚 Version History
+
+### 🎯 Version 4.2.0 - "Unified Documentation & Enhanced TTS" (2025-08-19)
+
+#### 📚 Documentation Revolution
+- **Complete Wiki Reorganization**: Professional 8-section documentation structure with comprehensive navigation
+- **67 Command Documentation**: Every command fully documented with examples, use cases, and workflow integration
+- **Interactive Learning Resources**: Real-world project tutorials, examples, and workflow guides
+- **Consistent Cross-Referencing**: Professional linking throughout all documentation sections
+
+#### 🚀 Major Features
+- **Unified TTS System**: Comprehensive voice notification system with cross-platform support
+- **Coherence Framework**: Centralized orchestration with intelligent persona coordination
+- **67 Slash Commands**: Complete command interface covering all development workflows
+- **11 Specialized Personas**: Enhanced context engineering with orchestrated intelligence
+
+#### ✨ New Capabilities
+- **Enhanced Voice Experience**: Streamlined TTS configuration across all platforms with "Coherence, orchestrate your AI" branding
+- **Intelligent Orchestration**: Advanced context sharing and coordination between personas
+- **Professional Documentation**: Enterprise-grade wiki structure with tutorials and examples
+- **Command Interface**: Unified slash command system for consistent interaction
+- **Installation Improvements**: Enhanced installer reliability and error handling
+
+#### 🔧 Technical Improvements
+- **Voice System Unification**: Consolidated TTS providers and configuration with brand consistency
+- **Context Engineering**: Improved information flow between specialized agents
+- **Command Consistency**: Standardized interface across all 67 available commands
+- **Error Handling**: Enhanced installation and runtime error management
+- **Documentation Infrastructure**: Professional wiki organization with 8 major sections and comprehensive examples
+
+---
 
 ### 🎯 Version 4.0.0 - "Native Modernization" (2025-01-15)
 
@@ -213,6 +246,52 @@ Comprehensive version history, changelog, and migration procedures for the Agent
 ---
 
 ## 🔄 Migration Guides
+
+### 🚀 Migrating to v4.2.0 from v4.0.0/v4.1.x
+
+#### Prerequisites
+- **Backup Current Installation**: Create backup of `.apm/` and `.claude/` directories
+- **Claude Code v2.1+**: Ensure compatible Claude Code version
+- **System Requirements**: Verify platform TTS support
+
+#### Step-by-Step Migration
+
+##### 1. Backup Current Installation
+```bash
+# Create backup of current installation
+cp -r .apm .apm.backup.v4.1.x
+cp -r .claude .claude.backup.v4.1.x
+```
+
+##### 2. Install v4.2.0
+```bash
+# Download Coherence v4.2.0 installer
+curl -L https://github.com/coherence-apm/releases/v4.2.0/installer.tar.gz | tar -xz
+
+# Run installation with upgrade mode
+./installer/install.sh --upgrade --from-version 4.1.x
+```
+
+##### 3. Configuration Updates
+The installer automatically:
+- Updates TTS configuration to unified system
+- Migrates command references to slash interface
+- Updates persona configurations for enhanced context engineering
+- Preserves existing session notes and customizations
+
+##### 4. Validate Migration
+```bash
+# Test coherence activation
+echo "coherence" | claude-code
+
+# Verify TTS system
+echo "ap" | claude-code  # Should trigger voice notification
+
+# Test command interface
+echo "/qa-framework" | claude-code
+```
+
+---
 
 ### 🚀 Migrating from v3.5.0 to v4.0.0
 
@@ -439,6 +518,7 @@ Expected improvements after migration:
 
 | APM Version | Claude Code Version | Python Version | Node.js Version | OS Support |
 |-------------|-------------------|----------------|-----------------|------------|
+| **4.2.0** | 2.1.0+ | 3.8+ | 16+ | Linux, macOS, Windows, WSL |
 | **4.0.0** | 2.1.0+ | 3.8+ | 16+ | Linux, macOS, Windows, WSL |
 | **3.5.0** | 2.0.0+ | 3.7+ | 14+ | Linux, macOS, Windows, WSL |
 | **3.3.0** | 1.9.0+ | 3.7+ | 14+ | Linux, macOS, WSL |
@@ -450,16 +530,17 @@ Expected improvements after migration:
 
 ### Feature Compatibility
 
-| Feature | v4.0.0 | v3.5.0 | v3.3.0 | v3.2.0 | v3.1.0 | v3.0.0 |
-|---------|--------|--------|--------|--------|--------|--------|
-| **Native Sub-Agents** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| **QA Framework** | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| **Parallel Execution** | ✅ | 🔶 | 🔶 | ✅ | ❌ | ❌ |
-| **Voice Notifications** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Session Management** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Hook Integration** | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| **Design Architect** | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| **Backlog Automation** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Feature | v4.2.0 | v4.0.0 | v3.5.0 | v3.3.0 | v3.2.0 | v3.1.0 | v3.0.0 |
+|---------|--------|--------|--------|--------|--------|--------|--------|
+| **Native Sub-Agents** | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| **QA Framework** | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| **Parallel Execution** | ✅ | ✅ | 🔶 | 🔶 | ✅ | ❌ | ❌ |
+| **Voice Notifications** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Session Management** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Hook Integration** | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| **Design Architect** | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| **Backlog Automation** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| **Comprehensive Wiki** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 **Legend**: ✅ Full Support, 🔶 Partial Support, ❌ Not Available
 

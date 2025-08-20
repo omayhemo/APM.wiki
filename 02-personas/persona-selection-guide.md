@@ -1,6 +1,6 @@
 # Persona Selection Guide - Which Agent Should I Use?
 
-This guide helps you choose the right APM agent for your current task. Each agent is a specialist designed for specific aspects of software development.
+This guide helps you choose the right Coherence APM Framework v4.2.0 agent for your current task. Each of the 11 specialized agents is designed for specific aspects of software development and project management.
 
 ---
 
@@ -28,21 +28,21 @@ What do you need to do?
 │   └─ Use: /sm (Scrum Master)
 │
 ├─ 💻 "I need to write code"
-│   └─ Use: /dev (Developer)
+│   └─ Use: /dev (Developer) or /developer (Senior Developer)
 │
 ├─ 🔍 "I need to test/validate"
 │   └─ Use: /qa (Quality Assurance)
 │
 └─ 🎯 "I need coordination/guidance"
-    └─ Use: ap (Orchestrator)
+    └─ Use: /coherence (Coherence Orchestrator)
 ```
 
 ---
 
 ## 👥 Meet Your Agent Team
 
-### 🎯 AP Orchestrator
-**Command:** `ap` or `/ap_orchestrator`
+### 🎯 Coherence Orchestrator
+**Command:** `/coherence`
 
 **When to Use:**
 - Starting a new session
@@ -50,13 +50,17 @@ What do you need to do?
 - Coordinating multiple agents
 - Managing complex workflows
 - Getting project status updates
+- Unified context engineering
 
 **Specialties:**
-- Central coordination
-- Workflow management
-- Agent delegation
-- Context preservation
-- Project oversight
+- Unified context engineering
+- Native sub-agent coordination
+- Central workflow management
+- Agent delegation with seamless handoffs
+- Context preservation and session management
+- Project oversight with orchestrated intelligence
+
+**Voice Integration:** Uses `speakOrchestrator.sh` with configurable TTS providers
 
 **Example Scenarios:**
 ```
@@ -64,7 +68,17 @@ What do you need to do?
 "Which agent should I use for this task?"
 "Show me the project status"
 "Guide me through building an API"
+"Initialize unified context engineering"
 ```
+
+### 🔧 AP Orchestrator (Legacy)
+**Command:** `/ap_orchestrator`
+
+**When to Use:**
+- Legacy system compatibility
+- Backward compatibility requirements
+
+**Note:** Consider migrating to `/coherence` for enhanced capabilities
 
 ---
 
@@ -84,6 +98,8 @@ What do you need to do?
 - Market research
 - Feasibility analysis
 - Problem definition
+
+**Voice Integration:** Uses `speakAnalyst.sh` with TTS support
 
 **Example Scenarios:**
 ```
@@ -114,6 +130,8 @@ What do you need to do?
 - Success metrics definition
 - Roadmap planning
 
+**Voice Integration:** Uses `speakPm.sh` with TTS support
+
 **Example Scenarios:**
 ```
 "Create a PRD for our todo application"
@@ -142,6 +160,8 @@ What do you need to do?
 - Architecture patterns
 - Scalability planning
 - Security architecture
+
+**Voice Integration:** Uses `speakArchitect.sh` with TTS support
 
 **Example Scenarios:**
 ```
@@ -172,6 +192,8 @@ What do you need to do?
 - Design systems
 - Responsive layouts
 
+**Voice Integration:** Uses `speakDesignArchitect.sh` with TTS support
+
 **Example Scenarios:**
 ```
 "Design the UI for our dashboard"
@@ -200,6 +222,8 @@ What do you need to do?
 - Sprint planning
 - Prioritization
 - Stakeholder management
+
+**Voice Integration:** Uses `speakPo.sh` with TTS support
 
 **Example Scenarios:**
 ```
@@ -230,6 +254,8 @@ What do you need to do?
 - Team coordination
 - Agile coaching
 
+**Voice Integration:** Uses `speakSm.sh` with TTS support
+
 **Example Scenarios:**
 ```
 "Create user stories for authentication"
@@ -243,31 +269,60 @@ What do you need to do?
 ---
 
 ### 💻 Developer
-**Command:** `/dev` or `/developer`
+**Command:** `/dev`
 
 **When to Use:**
 - Writing code
 - Implementing features
 - Debugging issues
-- Code refactoring
-- Technical implementation
+- Basic code refactoring
+- Standard technical implementation
 
 **Specialties:**
 - Code implementation
-- Algorithm design
+- Basic algorithm design
 - Debugging
-- Performance optimization
+- Unit testing
 - Code review
+
+**Voice Integration:** Uses `speakDeveloper.sh` with TTS support
 
 **Example Scenarios:**
 ```
 "Implement user authentication"
 "Debug this error"
-"Refactor this code for better performance"
 "Write unit tests"
+"Implement this feature"
 ```
 
-**Note:** Can spawn multiple developers for parallel development
+### 💻 Senior Developer
+**Command:** `/developer`
+
+**When to Use:**
+- Complex code architecture
+- Advanced debugging
+- Performance optimization
+- Code refactoring for scalability
+- Technical leadership tasks
+
+**Specialties:**
+- Advanced architecture patterns
+- Performance optimization
+- Complex algorithm design
+- Code refactoring
+- Technical mentoring
+
+**Voice Integration:** Uses `speakDeveloper.sh` with TTS support
+
+**Example Scenarios:**
+```
+"Optimize this algorithm for performance"
+"Refactor this code for better architecture"
+"Design a complex data structure"
+"Lead technical implementation"
+```
+
+**Note:** Both developer personas can spawn multiple instances for parallel development
 
 ---
 
@@ -288,6 +343,8 @@ What do you need to do?
 - Bug detection (92-94% accuracy)
 - Performance testing
 
+**Voice Integration:** Uses `speakQa.sh` with TTS support
+
 **Example Scenarios:**
 ```
 "Create test plan for this feature"
@@ -304,13 +361,13 @@ What do you need to do?
 
 ### New Project Workflow
 ```
-1. ap → Initialize orchestrator
+1. /coherence → Initialize Coherence Orchestrator
 2. /analyst → Explore and research
 3. /pm → Create PRD
 4. /architect → Design system
 5. /po → Create backlog
 6. /sm → Generate stories
-7. /dev → Implement
+7. /dev or /developer → Implement
 8. /qa → Test and validate
 ```
 
@@ -363,8 +420,8 @@ Use parallel commands when you need:
 
 ## 💡 Best Practices
 
-### 1. Start with the Orchestrator
-Always begin with `ap` to initialize the system and get guidance.
+### 1. Start with the Coherence Orchestrator
+Always begin with `/coherence` to initialize the unified context engineering system and get guidance.
 
 ### 2. Follow the Natural Flow
 Idea → Research → Requirements → Design → Implementation → Testing
@@ -390,9 +447,9 @@ Agents share session notes - no need to repeat information.
 | Design UI | Design Arch | Architect | `/parallel-frontend-architecture` |
 | Manage backlog | PO | SM | `/parallel-stories` |
 | Create stories | SM | PO | `/parallel-next-story` |
-| Write code | Developer | - | Multiple developers |
+| Write code | Developer/Senior Dev | - | Multiple developers |
 | Test code | QA | Developer | `/parallel-qa-framework` |
-| Coordinate | Orchestrator | - | - |
+| Coordinate | Coherence Orchestrator | AP Orchestrator (legacy) | - |
 
 ---
 
@@ -486,7 +543,7 @@ Orchestrator coordinates multiple specialists.
 
 ## 🆘 Need Help?
 
-- Can't decide? Use `ap` and ask for guidance
+- Can't decide? Use `/coherence` and ask for guidance
 - Want details? Read the specific agent guide
 - Need examples? Check the examples directory
 - Still stuck? See troubleshooting guide

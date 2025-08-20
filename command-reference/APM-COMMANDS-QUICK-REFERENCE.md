@@ -1,5 +1,5 @@
 # APM Commands Quick Reference Guide
-## Version 4.0.0 - At-a-Glance Command Summary
+## Version 4.2.0 - At-a-Glance Command Summary
 
 Quick lookup for all APM commands with essential information. For detailed documentation, see the comprehensive guides.
 
@@ -9,14 +9,14 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Category | Commands | Key Feature |
 |----------|----------|-------------|
-| [Core Orchestrator](#core-orchestrator) | 6 | Central control & coordination |
-| [Persona Activation](#persona-activation) | 9 | Specialized agent activation |
-| [Parallel Execution](#parallel-execution) | 25 | 4-8x performance boost |
-| [QA Framework](#qa-framework) | 11 | AI/ML-powered testing |
-| [Project Management](#project-management) | 15 | Planning & tracking |
-| [Development](#development) | 8 | Implementation & coding |
-| [Documentation](#documentation) | 6 | Document processing |
-| [Utilities](#utilities) | 5 | Helper commands |
+| [Core Orchestrator](#core-orchestrator) | 7 | Central control & coordination |
+| [Persona Activation](#persona-activation) | 12 | Specialized agent activation |
+| [Parallel Execution](#parallel-execution) | 6 | Enhanced performance |
+| [QA Framework](#qa-framework) | 17 | Comprehensive testing |
+| [Project Management](#project-management) | 12 | Planning & tracking |
+| [Development](#development) | 7 | Implementation & coding |
+| [Documentation](#documentation) | 8 | Document processing |
+| [Utilities](#utilities) | 4 | Helper commands |
 
 ---
 
@@ -24,12 +24,13 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Command | Purpose | Key Options | Performance |
 |---------|---------|-------------|-------------|
-| `/ap` or `/ap_orchestrator` | Launch central orchestrator | `--resume`, `--status` | 2.3s init |
-| `/handoff <persona>` | Direct agent transition | `--notes`, `--task` | 0.8s |
-| `/switch <persona>` | Switch with compaction | `--compact-level` | 1.5s |
-| `/wrap` | Complete session | `--summary-level` | 1.2s |
-| `/session-note-setup` | Initialize session mgmt | `--reset`, `--template` | 0.5s |
-| `/personas` | List available personas | `--detailed`, `--filter` | 0.3s |
+| `/coherence` or `/ap` | Launch central orchestrator | `--resume`, `--status` | Fast init |
+| `/ap_orchestrator` | Legacy orchestrator access | `--resume`, `--status` | Fast init |
+| `/handoff <persona>` | Direct agent transition | `--notes`, `--task` | Quick |
+| `/switch <persona>` | Switch with compaction | `--compact-level` | Quick |
+| `/session-note-setup` | Initialize session mgmt | `--reset`, `--template` | Quick |
+| `/personas` | List available personas | `--detailed`, `--filter` | Quick |
+| `/version` | Show APM version info | Various options | Quick |
 
 ---
 
@@ -37,89 +38,52 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Command | Persona | Specialization | Parallel Cmds |
 |---------|---------|----------------|---------------|
-| `/analyst` | Analyst | Research & requirements | 4 |
-| `/pm` | Product Manager | PRDs & roadmaps | 3 |
-| `/architect` | Architect | System design | 2 |
-| `/design-architect` | Design Architect | UI/UX & frontend | 2 |
-| `/po` | Product Owner | Backlog management | 5 |
-| `/sm` | Scrum Master | Agile processes | 4 |
-| `/dev` or `/developer` | Developer | Code implementation | 1 |
-| `/qa` | QA Engineer | Testing & quality | 6 |
-| `/subtask` | Subtask Specialist | Task breakdown | 0 |
+| `/analyst` | Analyst | Research & requirements | Available |
+| `/pm` | Product Manager | PRDs & roadmaps | Available |
+| `/architect` | Architect | System design | Available |
+| `/design-architect` | Design Architect | UI/UX & frontend | Available |
+| `/po` | Product Owner | Backlog management | Available |
+| `/sm` | Scrum Master | Agile processes | Available |
+| `/dev` or `/developer` | Developer | Code implementation | Available |
+| `/qa` | QA Engineer | Testing & quality | Available |
+| `/subtask` | Subtask Specialist | Task breakdown | Available |
 
 ---
 
-## Parallel Execution (Native Sub-Agents)
+## Parallel Execution Commands
 
-### Requirements & Research
-| Command | Sub-Agents | Speedup | Use Case |
-|---------|------------|---------|----------|
-| `/parallel-requirements` | 4 | 3.8x | Multi-source requirements |
-| `/parallel-research-prompt` | 4 | 4.2x | Parallel research |
-| `/parallel-brainstorming` | 4 | 5.1x | Multi-perspective ideation |
-| `/parallel-stakeholder-review` | 4 | 3.5x | Stakeholder analysis |
-| `/parallel-prioritization` | 4 | 4.1x | Multi-criteria ranking |
-
-### Architecture & Design
-| Command | Sub-Agents | Speedup | Use Case |
-|---------|------------|---------|----------|
-| `/parallel-architecture` | 4 | 4.0x | System design |
-| `/parallel-frontend-architecture` | 4 | 3.7x | UI architecture |
-| `/parallel-ai-prompt` | 4 | 4.5x | AI-enhanced design |
-
-### Project Management
-| Command | Sub-Agents | Speedup | Use Case |
-|---------|------------|---------|----------|
-| `/parallel-prd` | 5 | 3.5x | PRD creation |
-| `/parallel-epic` | 4 | 4.2x | Epic development |
-| `/parallel-stories` | 4 | 5.3x | Batch story generation |
-| `/parallel-acceptance-criteria` | 4 | 3.9x | AC definition |
-| `/parallel-validation` | 4 | 3.6x | Multi-aspect validation |
-
-### Development
-| Command | Sub-Agents | Speedup | Use Case |
-|---------|------------|---------|----------|
-| `/parallel-sprint` | 4 | **4.6x** | Sprint execution |
-
-### Testing & Quality
-| Command | Sub-Agents | Speedup | Use Case |
-|---------|------------|---------|----------|
-| `/parallel-qa-framework` | 4 | 4.0x | Complete QA execution |
-| `/parallel-test-strategy` | 4 | 3.8x | Strategy development |
-| `/parallel-test-plan` | 4 | 4.3x | Test planning |
-| `/parallel-automation-plan` | 4 | 3.7x | Automation planning |
-| `/parallel-quality-review` | 4 | 4.5x | Quality review |
-| `/parallel-regression-suite` | 4 | 5.2x | Regression testing |
-
-### Documentation
-| Command | Sub-Agents | Speedup | Use Case |
-|---------|------------|---------|----------|
-| `/parallel-doc-sharding` | 4 | **6.7x** | Document processing |
-| `/parallel-library-indexing` | 5 | **7.1x** | Knowledge indexing |
-
-### Course Correction
-| Command | Sub-Agents | Speedup | Use Case |
-|---------|------------|---------|----------|
-| `/parallel-checklist` | 4 | 3.4x | Checklist generation |
-| `/parallel-course-correction` | 4 | 4.0x | Adjustment planning |
+| Command | Purpose | Use Case |
+|---------|---------|----------|
+| `/parallel-next-story` | Parallel story processing | Story development |
+| `/parallel-planning-checklist` | Parallel checklist creation | Planning activities |
+| `/parallel-planning-stories` | Parallel story planning | Story management |
+| `/parallel-qa-acceptance-criteria` | Parallel AC development | QA activities |
+| `/parallel-qa-framework` | Parallel QA execution | Quality assurance |
+| `/parallel-regression-suite` | Parallel regression testing | Test execution |
 
 ---
 
-## QA Framework (AI/ML-Powered)
+## QA Framework Commands
 
-| Command | Feature | Accuracy/Impact | Key Benefit |
-|---------|---------|-----------------|-------------|
-| `/qa-framework` | Complete QA system | - | Full testing access |
-| `/qa-predict` | Failure prediction | **92%** accuracy | 68% bug reduction |
-| `/qa-optimize` | Test optimization | **63%** time saved | 2.8x efficiency |
-| `/qa-anomaly` | Anomaly detection | **94%** precision | 45% earlier detection |
-| `/qa-insights` | AI insights | **88%** accuracy | 3.2x decision speed |
-| `/run-tests` | Test execution | - | Smart execution |
-| `/monitor-tests` | Real-time monitoring | - | Live updates |
-| `/show-test-status` | Status dashboard | - | Comprehensive view |
-| `/test-dashboard` | Interactive dashboard | - | Web-based UI |
-| `/test-metrics` | Metrics analysis | - | Trend analysis |
-| `/test-plan` | Test planning | - | Resource allocation |
+| Command | Purpose | Key Benefit |
+|---------|---------|-------------|
+| `/qa-framework` | Complete QA system | Full testing access |
+| `/qa-acceptance-criteria` | Acceptance criteria definition | Clear requirements |
+| `/qa-anomaly` | Anomaly detection | Issue identification |
+| `/qa-automation-plan` | Test automation planning | Automated testing |
+| `/qa-insights` | Quality insights | Decision support |
+| `/qa-optimize` | Test optimization | Improved efficiency |
+| `/qa-predict` | Test prediction | Proactive testing |
+| `/qa-quality-review` | Quality review process | Comprehensive review |
+| `/qa` | QA persona activation | Quality focus |
+| `/run-tests` | Test execution | Test running |
+| `/monitor-tests` | Test monitoring | Live monitoring |
+| `/show-test-status` | Status dashboard | Status overview |
+| `/test-dashboard` | Interactive dashboard | Visual interface |
+| `/test-metrics` | Metrics analysis | Performance tracking |
+| `/test-plan` | Test planning | Test organization |
+| `/test-strategy` | Test strategy | Strategic planning |
+| `/parallel-qa-acceptance-criteria` | Parallel AC creation | Enhanced AC development |
 
 ---
 
@@ -127,21 +91,18 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Command | Purpose | Output | Typical Time |
 |---------|---------|--------|--------------|
-| `/project-brief` | Project initialization | Brief document | 15 min |
-| `/prd` | PRD creation | Requirements doc | 45 min |
-| `/epic` | Epic management | Epic + stories | 30 min |
-| `/stories` | Story generation | User stories | 20 min |
-| `/groom` | Backlog grooming | Refined backlog | 25 min |
-| `/prioritization` | Feature ranking | Priority matrix | 15 min |
-| `/acceptance-criteria` | AC definition | Test criteria | 10 min |
-| `/validation` | Story validation | Validation report | 15 min |
-| `/next-story` | Story progression | Next story ready | 5 min |
-| `/checklist` | Task checklists | Checklist doc | 10 min |
-| `/course-correction` | Agile adjustments | Action plan | 20 min |
-| `/requirements` | Requirements gathering | Requirements doc | 30 min |
-| `/stakeholder-review` | Stakeholder feedback | Review summary | 25 min |
-| `/ux-spec` | UX specifications | UX document | 35 min |
-| `/release` | Release management | Release plan | 30 min |
+| `/planning-project-brief` | Project initialization | Brief document |
+| `/planning-prd` | PRD creation | Requirements doc |
+| `/planning-epic` | Epic management | Epic + stories |
+| `/user-stories` | Story generation | User stories |
+| `/planning-groom` | Backlog grooming | Refined backlog |
+| `/prioritization` | Feature ranking | Priority matrix |
+| `/qa-acceptance-criteria` | AC definition | Test criteria |
+| `/planning-validation` | Story validation | Validation report |
+| `/next-story` | Story progression | Next story ready |
+| `/planning-checklist` | Task checklists | Checklist doc |
+| `/course-correction` | Agile adjustments | Action plan |
+| `/planning-requirements` | Requirements gathering | Requirements doc |
 
 ---
 
@@ -149,14 +110,13 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Command | Purpose | Focus | Integration |
 |---------|---------|-------|-------------|
-| `/architecture` | System design | Technical | Backend |
-| `/frontend-architecture` | UI architecture | Frontend | UI/UX |
-| `/automation-plan` | Automation strategy | Testing | CI/CD |
-| `/ai-prompt` | AI integration | AI/ML | Various |
-| `/git-commit-all` | Version control | Git | Repository |
-| `/buildit` | Build distribution | Packaging | Release |
-| `/version` | Version management | Versioning | Release |
-| `/update-all-documentation` | Doc updates | Documentation | All |
+| `/planning-architecture` | System design | Technical |
+| `/frontend-architecture` | UI architecture | Frontend |
+| `/qa-automation-plan` | Automation strategy | Testing |
+| `/ai-prompt` | AI integration | AI/ML |
+| `/distribution-commit` | Version control | Git |
+| `/distribution-build` | Build distribution | Packaging |
+| `/version` | Version management | Versioning |
 
 ---
 
@@ -164,12 +124,14 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Command | Purpose | Processing | Speed |
 |---------|---------|------------|-------|
-| `/doc-sharding` | Document segmentation | Intelligent | Fast |
-| `/library-indexing` | Knowledge indexing | Comprehensive | Fast |
-| `/doc-compliance` | Compliance check | Standard | Medium |
-| `/doc-compliance-enhanced` | Advanced compliance | Deep | Slow |
-| `/organize-docs` | Document organization | Structural | Fast |
-| `/research-prompt` | Research documentation | Analytical | Medium |
+| `/documentation-shard` | Document segmentation | Intelligent |
+| `/implementation-library-indexing` | Knowledge indexing | Comprehensive |
+| `/doc-compliance` | Compliance check | Standard |
+| `/documentation-compliance` | Advanced compliance | Deep |
+| `/documentation-organize` | Document organization | Structural |
+| `/research-prompt` | Research documentation | Analytical |
+| `/distribution-wiki` | Wiki distribution | Publishing |
+| `/distribution-release` | Release documentation | Release management |
 
 ---
 
@@ -177,11 +139,10 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Command | Purpose | Scope | Frequency |
 |---------|---------|-------|-----------|
-| `/test-strategy` | Test strategy creation | Planning | Per release |
-| `/test` | General testing | Execution | Daily |
-| `/review` | Code/doc review | Quality | Per PR |
-| `/quality-review` | Quality assessment | Comprehensive | Sprint |
-| `/regression-suite` | Regression testing | Validation | Per release |
+| `/implementation-sprint` | Sprint implementation | Execution |
+| `/switch` | Context switching | Session management |
+| `/handoff` | Agent handoff | Coordination |
+| `/session-note-setup` | Session setup | Management |
 
 ---
 
@@ -296,7 +257,7 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Issue | Quick Fix | Command |
 |-------|-----------|---------|
-| Slow performance | Use parallel | Add `/parallel-` prefix |
+| Need guidance | Launch orchestrator | `/coherence` or `/ap` |
 | Test failures | Predict first | `/qa-predict` |
 | Context lost | Check notes | `/session-note-setup` |
 | Agent confusion | List personas | `/personas` |
@@ -320,12 +281,12 @@ Quick lookup for all APM commands with essential information. For detailed docum
 - [ ] Initialize session: `/session-note-setup`
 - [ ] Launch orchestrator: `/ap`
 - [ ] List personas: `/personas --detailed`
-- [ ] Try parallel command: `/parallel-brainstorming`
+- [ ] Try planning command: `/planning-brainstorming`
 - [ ] Check QA capabilities: `/qa-framework`
 - [ ] Review documentation: This guide
 
 ---
 
-*APM Commands Quick Reference - v4.0.0*
-*Native Sub-Agent Architecture | AI/ML-Powered*
+*APM Commands Quick Reference - v4.2.0*
+*Coherence Framework | Enhanced TTS Audio Experience*
 *For detailed documentation, see comprehensive guides*

@@ -1,35 +1,41 @@
-# Common APM Issues and Solutions
+# Common Coherence APM v4.2.0 Issues and Solutions
 
-This guide covers the most frequently encountered problems when using the Agentic Persona Mapping (APM) Framework and their proven solutions.
+This guide covers the most frequently encountered problems when using the Coherence - Agentic Persona Mapping (APM) Framework v4.2.0 and their proven solutions.
 
 ## 🚨 Most Common Issues
 
-### 1. Command Not Recognized
+### 1. Coherence Command Not Recognized
 
 **Symptoms:**
 ```
-bash: /ap: command not found
--bash: ap: command not found
-/ap: No such file or directory
+bash: /coherence: command not found
+-bash: coherence: command not found
+/coherence: No such file or directory
+/ap: command not found
 ```
 
-**Root Cause:** APM commands are not properly installed or configured.
+**Root Cause:** Coherence APM commands are not properly installed or not in correct project directory.
 
 **Solution:**
 ```bash
-# Check APM installation
-ls -la {{APM_ROOT}}/
+# Check Coherence APM installation
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/
 
-# Verify command files exist
-ls -la {{PROJECT_ROOT}}/.claude/commands/
+# Verify command files exist (67 total commands)
+ls -la /mnt/c/Code/agentic-persona-mapping/.claude/commands/
+ls /mnt/c/Code/agentic-persona-mapping/.claude/commands/ | wc -l  # Should show 67
 
-# Re-source your shell configuration
-source ~/.bashrc  # or ~/.zshrc for zsh
+# Check coherence command specifically
+ls -la /mnt/c/Code/agentic-persona-mapping/.claude/commands/coherence.md
+
+# Ensure you're in the correct directory
+cd /mnt/c/Code/agentic-persona-mapping
 ```
 
 **Prevention:**
-- Always run the APM installer from the correct directory
-- Ensure `.claude/commands/` directory exists in your project
+- Always run commands from /mnt/c/Code/agentic-persona-mapping directory
+- Ensure `.claude/commands/` directory contains all 67 command files
+- Use `/coherence` as the primary activation command (not `/ap`)
 
 ---
 
@@ -37,32 +43,38 @@ source ~/.bashrc  # or ~/.zshrc for zsh
 
 **Symptoms:**
 ```
-/dev command runs but persona doesn't activate
-No voice notification plays
+/developer command runs but persona doesn't activate
+/analyst command runs but persona doesn't activate
+No TTS voice notification plays
 Agent behaves like regular Claude instead of persona
 ```
 
-**Root Cause:** Session management files missing or corrupted.
+**Root Cause:** Session management files missing, TTS not configured, or missing persona files.
 
 **Solution:**
 ```bash
 # Check session notes directory
-ls -la {{APM_ROOT}}/session_notes/
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/
 
-# Create missing directories
-mkdir -p {{APM_ROOT}}/session_notes/
-mkdir -p {{APM_ROOT}}/session_notes/archive/
+# Check persona files (11 total personas)
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/
+ls /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/ | grep -E "\.(md)$" | wc -l
 
-# Check voice scripts
-ls -la {{APM_ROOT}}/agents/voice/
+# Check voice scripts for TTS
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/
 
-# Test voice script manually
-bash {{APM_ROOT}}/agents/voice/speakDeveloper.sh "Testing voice"
+# Test TTS voice script manually
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakDeveloper.sh "Testing voice"
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakOrchestrator.sh "Testing orchestrator"
+
+# Check TTS providers (5 available: system, piper, elevenlabs, discord, none)
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/
 ```
 
 **Prevention:**
-- Always use `/ap` first to initialize the system
+- Always use `/coherence` first to initialize the Coherence Orchestrator
 - Don't manually delete session files while agents are active
+- Ensure TTS provider is properly configured
 
 ---
 
@@ -70,75 +82,84 @@ bash {{APM_ROOT}}/agents/voice/speakDeveloper.sh "Testing voice"
 
 **Symptoms:**
 ```
-Permission denied: {{APM_ROOT}}/session_notes/
-bash: {{APM_ROOT}}/agents/voice/speak*.sh: Permission denied
+Permission denied: /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/
+bash: /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speak*.sh: Permission denied
 Cannot create file: Operation not permitted
 ```
 
-**Root Cause:** Incorrect file permissions on APM directories or files.
+**Root Cause:** Incorrect file permissions on Coherence APM directories or files.
 
 **Solution:**
 ```bash
 # Fix directory permissions
-chmod -R 755 {{APM_ROOT}}/
-chmod +x {{APM_ROOT}}/agents/voice/*.sh
+chmod -R 755 /mnt/c/Code/agentic-persona-mapping/.apm/
+chmod +x /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/*.sh
 
 # Fix session notes permissions
-chmod 755 {{APM_ROOT}}/session_notes/
-chmod 644 {{APM_ROOT}}/session_notes/*.md
+chmod 755 /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/
+chmod 644 /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/*.md
 
-# Fix project permissions (if needed)
-chmod 755 {{PROJECT_ROOT}}/.apm/
+# Fix command permissions
+chmod 644 /mnt/c/Code/agentic-persona-mapping/.claude/commands/*.md
+
+# Fix TTS provider scripts
+chmod +x /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/*.sh
 ```
 
 **Prevention:**
-- Run the APM installer with appropriate permissions
-- Don't use `sudo` unless specifically required
+- Run Coherence APM commands from proper directory with appropriate permissions
+- Don't use `sudo` unless specifically required in WSL environment
 
 ---
 
-### 4. Voice Notifications Not Working
+### 4. TTS Voice Notifications Not Working
 
 **Symptoms:**
 ```
 Commands execute but no audio feedback
 Silent operation when voice should play
-"espeak not found" or "say not found" errors
+"espeak not found" or TTS provider errors
+Persona activation without voice confirmation
 ```
 
-**Root Cause:** Text-to-speech software not installed or configured.
+**Root Cause:** TTS provider not properly configured or installed.
 
 **Solution:**
 
-**Linux:**
+**Check TTS Provider Configuration (5 providers available):**
 ```bash
-# Install espeak
-sudo apt-get install espeak
-# or
-sudo yum install espeak
+# Check available TTS providers
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/
+# Should show: discord.sh, elevenlabs.sh, none.sh, piper.sh, system.sh
 
-# Test espeak
-espeak "Testing voice"
+# Test system TTS provider (default)
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/system.sh "Test message"
+
+# Test specific voice scripts
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakOrchestrator.sh "Orchestrator test"
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakDeveloper.sh "Developer test"
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakAnalyst.sh "Analyst test"
 ```
 
-**macOS:**
+**Configure TTS System:**
 ```bash
-# Test built-in say command
+# For Linux/WSL - Install espeak
+sudo apt-get install espeak espeak-data
+
+# For macOS - Test built-in say command
 say "Testing voice"
 
-# If not working, check System Preferences > Accessibility > Speech
-```
+# For Windows/WSL - Use Piper TTS or configure system TTS
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/piper.sh "Test"
 
-**Windows/WSL:**
-```bash
-# Install Windows Subsystem for Linux sound support
-# Or disable voice notifications in configuration
-export VOICE_ENABLED=false
+# If TTS fails, use none provider to disable
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/none.sh
 ```
 
 **Prevention:**
-- Test voice capabilities during initial setup
-- Configure fallback options for silent environments
+- Test TTS providers during Coherence APM setup
+- Configure fallback to 'none' provider for silent environments
+- Use Piper TTS for reliable cross-platform audio
 
 ---
 
@@ -149,29 +170,35 @@ export VOICE_ENABLED=false
 Cannot read session notes
 Session context lost between commands
 "No such file or directory" for session files
+Coherence orchestrator fails to initialize
 ```
 
 **Root Cause:** Session management directory structure missing or corrupted.
 
 **Solution:**
 ```bash
-# Recreate session structure
-mkdir -p {{APM_ROOT}}/session_notes/
-mkdir -p {{APM_ROOT}}/session_notes/archive/
+# Check session structure
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/
 
-# Check for hidden files
-ls -la {{APM_ROOT}}/session_notes/
+# Check for existing sessions
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/*.md
 
-# Create initial session note
-echo "# APM Session Recovery - $(date)" > {{APM_ROOT}}/session_notes/recovery-session.md
+# Check pre-compact archives
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/pre_compact_archive/
 
-# Test session creation
-/ap
+# Create new session with proper timestamp format
+echo "# Coherence APM Session Recovery - $(date '+%Y-%m-%d %H:%M:%S')" > \
+  "/mnt/c/Code/agentic-persona-mapping/.apm/session_notes/$(date '+%Y-%m-%d-%H-%M-%S')-Recovery-Session.md"
+
+# Test Coherence initialization
+cd /mnt/c/Code/agentic-persona-mapping
+/coherence
 ```
 
 **Prevention:**
 - Don't manually delete session directories
-- Use `/wrap` command to properly close sessions
+- Use proper commands to manage sessions
+- Sessions are automatically archived by Coherence system
 
 ---
 
@@ -179,30 +206,37 @@ echo "# APM Session Recovery - $(date)" > {{APM_ROOT}}/session_notes/recovery-se
 
 **Symptoms:**
 ```
-/handoff dev command doesn't switch personas
+/handoff command doesn't switch personas
+/developer, /analyst, /architect commands fail to activate
 Agents don't preserve context during handoffs
 Multiple agents responding simultaneously
 ```
 
-**Root Cause:** Session state corruption or incomplete handoff process.
+**Root Cause:** Session state corruption, improper persona activation, or missing persona files.
 
 **Solution:**
 ```bash
-# Clear session state
-rm -f {{APM_ROOT}}/state/*.lock
-rm -f {{APM_ROOT}}/session_notes/current_session.md
+# Check available personas (11 total)
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/
+ls /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/*.md | wc -l  # Should be 11+
 
-# Start fresh session
-/ap
+# Check command availability (67 total commands)
+ls /mnt/c/Code/agentic-persona-mapping/.claude/commands/*.md | wc -l  # Should be 67
 
-# Use proper handoff sequence
-/handoff dev
-# Wait for confirmation before continuing
+# Test specific persona commands
+cd /mnt/c/Code/agentic-persona-mapping
+/developer  # Should activate Developer persona
+/analyst    # Should activate Analyst persona
+/architect  # Should activate Architect persona
+
+# If handoff fails, restart Coherence
+/coherence  # Primary orchestrator activation
 ```
 
 **Prevention:**
-- Always wait for handoff confirmation before issuing new commands
-- Use `/switch` for complex handoffs requiring session compaction
+- Always use `/coherence` to initialize the orchestrator first
+- Use direct persona commands (/developer, /analyst, etc.) instead of /handoff
+- Ensure you're in the correct project directory
 
 ---
 
@@ -409,5 +443,5 @@ Contact support or check advanced troubleshooting if:
 
 ---
 
-*Last Updated: {{TIMESTAMP}}*
-*APM Framework v{{VERSION}}*
+*Last Updated: 2025-08-19*
+*Coherence APM Framework v4.2.0 - Enhanced TTS Audio Experience*

@@ -2,16 +2,17 @@
 
 ## Overview
 
-Effective session management is crucial for maintaining context, preserving work progress, and ensuring seamless collaboration across personas and time. This workflow ensures no information is lost and every session builds upon previous work.
+Effective session management in Coherence APM Framework v4.2.0 maintains unified context through the `.apm/session_notes/` directory, preserving work progress and ensuring seamless collaboration across the 11 specialized personas. This workflow ensures no information is lost and every session builds upon previous work through the actual session management features.
 
 ## 🧠 Session Management Philosophy
 
 ### Core Principles
-1. **Continuous Documentation**: Every significant action is documented in real-time
-2. **Context Preservation**: Work context is maintained across sessions and persona transitions
-3. **Knowledge Transfer**: Information flows seamlessly between personas and team members
-4. **Progress Tracking**: All work progress is visible and trackable
-5. **Recovery Capability**: Ability to resume work from any point without information loss
+1. **Unified Context Engineering**: Every action documented in `.apm/session_notes/` directory
+2. **Persistent Context**: Work context maintained across sessions and persona transitions using `/switch` and `/handoff` commands
+3. **Seamless Knowledge Transfer**: Information flows between personas through session notes
+4. **Voice Integration**: Audio notifications confirm session milestones using TTS system
+5. **Recovery Capability**: Resume work from any point using session note history
+6. **Automatic Session Management**: Framework automatically creates and manages session files
 
 ### Session Types
 - **Work Sessions**: Active development, analysis, or planning work
@@ -89,13 +90,29 @@ Session Type: [Work/Handoff/Review/Planning]
 - **Blocker Resolution**: [Issues resolved vs. new issues created]
 ```
 
-### Session Note Naming Convention
-**Format**: `YYYY-MM-DD-HH-mm-ss-[Persona]-[Brief-Description].md`
+## 📁 Actual Session Directory Structure
 
-**Examples**:
-- `2025-08-10-09-30-00-Developer-UserAuth-Implementation.md`
-- `2025-08-10-14-15-00-Architect-Database-Schema-Design.md`  
-- `2025-08-10-16-45-00-QA-Test-Framework-Setup.md`
+### `.apm/session_notes/` Directory
+The Coherence framework automatically manages session notes in:
+```
+.apm/session_notes/
+├── session_notes.md                    # Current active session
+├── YYYY-MM-DD-HH-mm-ss-Persona-Action.md  # Specific session files
+└── pre_compact_archive/                # Archived sessions
+    └── YYYY-MM-DDTHH-mm-ss.nnnnnn/    # Timestamped archives
+        └── [archived session files]
+```
+
+### Automatic Session Note Creation
+**Framework-Created Files:**
+- `session_notes.md` - Main session file, continuously updated
+- `YYYY-MM-DD-HH-mm-ss-Coherence-Orchestrator-Activation.md` - Orchestrator sessions
+- Archive files in `pre_compact_archive/` when sessions reach capacity
+
+**Naming Convention Examples (Actual):**
+- `2025-08-16-19-42-03-AP-Orchestrator-Activation.md`
+- `session_notes.md`
+- Pre-compact archives with timestamp directories
 
 ## 🔄 Session Lifecycle Management
 
@@ -106,20 +123,29 @@ Session Type: [Work/Handoff/Review/Planning]
 3. **Objective Setting**: Define clear objectives for the session
 4. **Previous Work Review**: Understand what was accomplished previously
 
-**APM Session Initialization Pattern:**
+**Coherence Session Initialization Pattern:**
 ```bash
-# 1. Check for existing session context
-LS /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/
+# 1. Initialize Coherence Orchestrator
+/coherence
 
-# 2. Read latest relevant session note (if exists)
-Read [latest-session-file]
+# 2. Automatic session note creation in .apm/session_notes/
+# Framework automatically creates: YYYY-MM-DD-HH-mm-ss-Coherence-Orchestrator-Activation.md
 
-# 3. Create new session note
-Write /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/[timestamp-description].md
+# 3. Check existing session context
+LS .apm/session_notes/
 
-# 4. Use voice notification for session start
-bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speak[Persona].sh "Starting new session..."
+# 4. Read current session note (automatically managed)
+Read .apm/session_notes/session_notes.md
+
+# 5. Voice notification automatically provided
+# Audio: "Coherence Orchestrator activated. Loading unified context engineering system."
 ```
+
+**Available Session Commands:**
+- `/session-note-setup` - Initialize session management
+- `/coherence` - Launch with automatic session creation
+- `/switch <persona>` - Transition with session continuity
+- `/handoff <persona>` - Transfer with session documentation
 
 ### 2. Continuous Documentation During Session
 **Document in real-time when:**

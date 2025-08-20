@@ -2,16 +2,17 @@
 
 ## Overview
 
-Effective handoff patterns ensure seamless transitions between APM personas, preserving context, maintaining momentum, and enabling continuous progress. This workflow provides structured approaches for different types of transitions and context preservation scenarios.
+Effective handoff patterns ensure seamless transitions between Coherence APM personas using `/switch` and `/handoff` commands, preserving unified context, maintaining momentum, and enabling continuous progress. This workflow provides structured approaches for different types of transitions and context preservation scenarios using the actual Coherence framework capabilities.
 
 ## 🔄 Handoff Philosophy & Principles
 
 ### Core Handoff Principles
-1. **Context Continuity**: No information is lost during persona transitions
+1. **Unified Context Continuity**: Session notes in `.apm/session_notes/` preserve information during persona transitions
 2. **Clear Accountability**: Receiving persona understands exactly what they're responsible for
-3. **Actionable Information**: Handoff includes specific next steps and priorities
+3. **Actionable Information**: Handoff includes specific next steps and priorities using actual commands
 4. **Quality Preservation**: Work quality standards are maintained across transitions
-5. **Efficient Transitions**: Minimal time lost in transition overhead
+5. **Efficient Transitions**: Minimal time lost using `/switch` and `/handoff` commands
+6. **Voice Notifications**: Audio feedback confirms handoff completion using TTS system
 
 ### Types of Handoffs
 
@@ -29,6 +30,64 @@ Effective handoff patterns ensure seamless transitions between APM personas, pre
 - **Urgent Escalation**: Critical issues requiring immediate attention
 - **Blocking Issues**: Transitions due to unexpected obstacles
 - **Resource Availability**: Transitions due to team member availability
+
+## 🚀 Coherence Handoff Commands
+
+### Available Handoff Commands
+
+#### `/switch <persona>` - Context-Preserving Persona Change
+```bash
+# Change to specific persona with context preservation
+/switch analyst     # Switch to analyst persona
+/switch architect   # Switch to architect persona
+/switch qa         # Switch to QA persona
+/switch dev        # Switch to developer persona
+```
+
+**Features:**
+- Preserves current session context
+- Updates session notes automatically
+- Maintains unified context engineering
+- Provides voice notification of switch
+
+#### `/handoff <persona>` - Direct Transfer with Context Handoff
+```bash
+# Direct transfer with seamless context handoff
+/handoff developer  # Hand off current work to developer
+/handoff qa        # Hand off for quality assurance
+/handoff po        # Hand off to product owner
+```
+
+**Features:**
+- Creates explicit handoff documentation
+- Transfers responsibility clearly
+- Maintains work continuity
+- Provides audio confirmation
+
+### Session Management Integration
+
+#### Automatic Session Notes
+All handoffs are automatically documented in:
+```
+.apm/session_notes/YYYY-MM-DD-HH-mm-ss-Persona-Handoff.md
+```
+
+#### Session Note Template
+```markdown
+# HANDOFF TO: [Target Persona]
+**Date**: YYYY-MM-DD HH:MM:SS
+**From**: [Current Persona]
+**To**: [Target Persona]
+**Command Used**: /switch or /handoff
+
+## Context Preserved
+- Current work state
+- Session notes continuation
+- Unified context maintenance
+
+## Next Steps
+- [Specific actions for receiving persona]
+```
 
 ## 📋 Handoff Documentation Standards
 

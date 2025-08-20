@@ -1,32 +1,43 @@
-# APM Glossary
+# Coherence APM Framework v4.2.0 - Glossary
 
-Comprehensive terminology and definitions for the Agentic Persona Mapping (APM) framework.
+Comprehensive terminology and definitions for the Coherence - Agentic Persona Mapping (APM) framework.
 
 ## 📋 Table of Contents
 
-1. [Core APM Concepts](#core-apm-concepts)
-2. [Persona System](#persona-system)
-3. [Session Management](#session-management)
-4. [Parallel Execution](#parallel-execution)
-5. [QA Framework](#qa-framework)
-6. [Technical Architecture](#technical-architecture)
-7. [Integration Terms](#integration-terms)
-8. [Development Workflow](#development-workflow)
+1. [Core Coherence Concepts](#core-coherence-concepts)
+2. [Specialized Agent System](#specialized-agent-system)
+3. [Enhanced TTS Audio System](#enhanced-tts-audio-system)
+4. [Slash Command Interface](#slash-command-interface)
+5. [Unified Context Engineering](#unified-context-engineering)
+6. [Native Sub-Agent Integration](#native-sub-agent-integration)
+7. [Directory Structure](#directory-structure)
+8. [Framework Integration](#framework-integration)
 
 ---
 
-## 🏗️ Core APM Concepts
+## 🏗️ Core Coherence Concepts
+
+### **C**
+
+**Coherence**
+The primary orchestration system that provides unified context engineering and intelligent coordination across all specialized personas. Activated via the `/coherence` command.
+
+**Coherence Framework**
+The unified system architecture that coordinates specialized agents with enhanced context sharing and orchestrated intelligence.
+
+**Coherence Orchestrator**
+The central coordination agent that manages all 11 specialized personas with unified context engineering. Primary activation via `/coherence` command with legacy aliases.
+
+**Context Engineering**
+The advanced system for sharing information and context between specialized personas to enable orchestrated intelligence and coordinated responses.
 
 ### **A**
 
-**Agent**
-A software entity that acts autonomously to perform tasks. In APM, agents are implemented as persona-specific AI assistants that handle different aspects of software development.
+**Agent Coordination**
+The intelligent system that manages interaction and information flow between multiple specialized personas to ensure coherent and non-conflicting work.
 
 **Agentic Persona Mapping (APM)**
-A framework that maps distinct AI personas to specific roles in software development teams, enabling specialized and coordinated development workflows.
-
-**AP Orchestrator**
-The central coordination agent that manages persona activation, task delegation, and workflow orchestration. Activated via `/ap` or `/ap_orchestrator` commands.
+A framework that maps distinct AI personas to specific roles in software development teams, now enhanced with Coherence orchestration and unified context engineering.
 
 **APM Root (`{{APM_ROOT}}`)**
 The base directory containing all APM framework files, typically located at `{{PROJECT_ROOT}}/.apm`.
@@ -61,9 +72,94 @@ The sequence of operations executed when an APM command is invoked, including se
 
 ---
 
-## 👥 Persona System
+## 👥 Specialized Agent System
+
+### **S**
+
+**Specialized Personas**
+The 11 distinct AI agents that handle different aspects of software development: Analyst, Architect, Developer, Project Manager, Product Owner, QA Engineer, Scrum Master, Design Architect, plus the Coherence Orchestrator.
+
+**Slash Command Activation**
+The unified system for activating personas using slash commands (e.g., `/developer`, `/qa`, `/architect`) integrated with Claude Code's command interface.
+
+---
+
+## 🔊 Enhanced TTS Audio System
+
+### **T**
+
+**TTS Manager**
+The unified Text-to-Speech management system that coordinates voice notifications across all platforms and personas.
+
+**TTS Providers**
+The multiple voice synthesis systems supported by Coherence: Discord TTS, ElevenLabs, Piper TTS, and System TTS.
+
+### **U**
+
+**Unified Voice System**
+The streamlined voice notification architecture that provides consistent audio feedback across Linux, macOS, Windows, and WSL platforms.
+
+### **V**
+
+**Voice Scripts**
+Platform-specific shell scripts (e.g., `speakDeveloper.sh`) located in `.apm/agents/voice/` that provide persona-specific audio notifications.
+
+**Voice Notification**
+Audio feedback system that confirms persona activation and provides audible updates during development workflows.
+
+---
+
+## ⌨️ Slash Command Interface
+
+### **S**
+
+**Slash Commands**
+The 67 available commands accessible through Claude Code's slash command interface, covering all development workflows and persona activations.
+
+**Slash Command Router**
+The intelligent system that processes and routes the 67 available slash commands to appropriate persona or workflow handlers.
+
+### **C**
+
+**Command Interface**
+The unified system providing access to all 67 Coherence commands through consistent slash command syntax.
+
+**Command Consistency**
+The standardized interface ensuring all commands follow uniform patterns and provide predictable functionality.
+
+---
+
+## 🧠 Unified Context Engineering
+
+### **O**
+
+**Orchestrated Intelligence**
+The coordinated AI responses enabled by enhanced context sharing between specialized personas, ensuring coherent and intelligent interactions.
+
+### **C**
+
+**Context Sharing**
+The advanced information flow system that allows specialized personas to share knowledge and maintain coherent understanding across sessions.
+
+**Context Preservation**
+The system that maintains persona-specific knowledge and project context across session boundaries and persona transitions.
+
+### **I**
+
+**Intelligent Coordination**
+The advanced system that manages interactions between multiple personas to ensure coherent responses and avoid conflicts.
+
+**Information Flow**
+The enhanced system for sharing context and knowledge between specialized personas to enable coordinated responses.
+
+---
+
+## 📁 Directory Structure
 
 ### **D**
+
+**Dual Directory System**
+The separation of concerns between `.apm/` (core framework) and `.claude/` (Claude Code integration) directories for clear organization.
 
 **Design Architect**
 An APM persona specializing in user interface design, user experience architecture, and design system creation. Activated with `/design-architect`.
@@ -463,6 +559,7 @@ The use of APM to automate repetitive development tasks and enforce consistent p
 
 ---
 
-**Glossary Version**: {{PROJECT_VERSION}}  
-**Last Updated**: {{CURRENT_DATE}}  
-**Total Terms**: 150+ comprehensive definitions
+**Glossary Version**: v4.2.0 "Enhanced TTS Audio Experience"  
+**Last Updated**: August 19, 2025  
+**Framework**: Coherence - Agentic Persona Mapping  
+**Total Terms**: 150+ comprehensive definitions updated for v4.2.0

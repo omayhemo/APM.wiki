@@ -3,6 +3,8 @@
 **Persona**: QA Engineer - Testing & Quality Assurance Expert  
 **Command**: `/qa`  
 **Voice Script**: `speakQa.sh`  
+**Voice Character**: HFC Female (configurable via TTS providers)
+**TTS Providers**: Piper, ElevenLabs, Discord, System TTS
 **Specialization**: Test Strategy, Automation, Quality Frameworks, Bug Detection & Prevention
 
 ---

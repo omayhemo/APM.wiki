@@ -3,6 +3,8 @@
 **Persona**: Product Owner (PO) - Backlog Management & Sprint Planning Expert  
 **Command**: `/po`  
 **Voice Script**: `speakPo.sh`  
+**Voice Character**: Ryan (configurable via TTS providers)
+**TTS Providers**: Piper, ElevenLabs, Discord, System TTS
 **Specialization**: Backlog Management, Epic Creation, Story Grooming, Sprint Planning
 
 ---

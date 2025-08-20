@@ -40,7 +40,7 @@ ap
 
 **What happens:**
 - The Orchestrator initializes the APM system
-- Loads all 9 agent personas
+- Loads all 11 agent personas
 - Prepares parallel execution capabilities
 - You'll hear a voice notification (if TTS is enabled)
 
@@ -48,7 +48,7 @@ ap
 ```
 ✓ AP Orchestrator initialized with comprehensive APM system knowledge
 
-Welcome to the Agentic Persona Mapping Framework v{{APM_VERSION}}!
+Welcome to the Agentic Persona Mapping Framework v4.2.0!
 I'm your AP Orchestrator, ready to coordinate your development workflow.
 ```
 
@@ -85,7 +85,7 @@ This runs multiple analysis tasks simultaneously:
 - Technical feasibility
 - Competitive analysis
 
-**Result:** 4x faster than sequential execution!
+**Result:** Enhanced efficiency with parallel processing!
 
 ### Minute 5: Explore Available Commands
 
@@ -122,10 +122,10 @@ Agents are specialized AI personas, each expert in their domain:
 - **PM** - Product management
 - **Architect** - System design
 - **Developer** - Code implementation
-- And 5 more specialists!
+- And 6 more specialists!
 
 ### Why Use APM?
-- **4-8x Faster Development** - Parallel execution
+- **Enhanced Development Speed** - Efficient parallel execution
 - **Higher Quality** - Specialized expertise
 - **Better Organization** - Structured workflows
 - **Reduced Errors** - AI-powered validation
@@ -205,7 +205,7 @@ Each agent specializes in specific tasks:
 - **Writing code?** → Use `/dev`
 
 ### 2. Leverage Parallel Commands
-Parallel commands are 4-8x faster:
+Parallel commands provide enhanced efficiency:
 - `/parallel-prd` instead of `/pm` for faster PRD
 - `/parallel-architecture` for rapid design
 - `/parallel-qa-framework` for comprehensive testing
@@ -255,7 +255,7 @@ APM tracks your work automatically:
 ### Performance Gains
 - **Sequential Development:** 1 task at a time
 - **APM Parallel:** 4-8 tasks simultaneously
-- **Result:** 4-8x faster delivery
+- **Result:** Enhanced delivery speed
 
 ### Quality Improvements
 - **Without APM:** Generic AI responses
@@ -265,10 +265,10 @@ APM tracks your work automatically:
 ### Example Metrics
 | Task | Traditional | With APM | Improvement |
 |------|------------|----------|-------------|
-| PRD Creation | 2 hours | 30 mins | 4x faster |
-| Architecture Design | 4 hours | 1 hour | 4x faster |
-| Story Generation | 1 hour | 15 mins | 4x faster |
-| Complete Project | 2 weeks | 3 days | 4.6x faster |
+| PRD Creation | Manual process | AI-assisted | Faster |
+| Architecture Design | Individual work | Expert persona | Enhanced |
+| Story Generation | Manual creation | Automated | Efficient |
+| Complete Project | Traditional flow | Structured workflow | Streamlined |
 
 ---
 
@@ -313,9 +313,9 @@ Now that you're up and running:
 - `/qa` - Quality assurance
 
 ### Parallel Commands (Faster)
-- `/parallel-brainstorming` - 4x faster ideation
-- `/parallel-prd` - 70% faster PRD
-- `/parallel-architecture` - 75% faster design
+- `/parallel-brainstorming` - Enhanced ideation process
+- `/parallel-prd` - Comprehensive PRD creation
+- `/parallel-architecture` - Structured design process
 - `/parallel-stories` - Batch story creation
 
 ### Session Commands

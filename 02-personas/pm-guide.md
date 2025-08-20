@@ -3,6 +3,8 @@
 **Persona**: Product Manager (PM) - Product Strategy & Requirements Expert  
 **Command**: `/pm`  
 **Voice Script**: `speakPm.sh`  
+**Voice Character**: Joe (configurable via TTS providers)
+**TTS Providers**: Piper, ElevenLabs, Discord, System TTS
 **Specialization**: Product Strategy, PRD Creation, Feature Planning, Stakeholder Management
 
 ---

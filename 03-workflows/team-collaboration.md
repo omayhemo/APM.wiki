@@ -2,55 +2,85 @@
 
 ## Overview
 
-Effective team collaboration using the APM framework requires coordination across multiple developers, clear communication protocols, and shared understanding of progress and priorities. This workflow ensures seamless teamwork while maximizing the benefits of APM's persona-based approach.
+Effective team collaboration using the Coherence APM Framework v4.2.0 requires coordination across multiple developers using the 11 specialized personas, voice notifications for real-time feedback, and shared context through the `.apm/session_notes/` directory. This workflow ensures seamless teamwork while maximizing the benefits of unified context engineering.
 
 ## 🤝 Team Collaboration Philosophy
 
 ### Core Principles
-1. **Unified Context**: All team members share the same project context and understanding
-2. **Clear Ownership**: Defined responsibilities and accountability for each team member
-3. **Continuous Communication**: Regular updates and transparent progress sharing
-4. **Conflict Resolution**: Structured approaches to resolve disagreements or conflicts
-5. **Collective Ownership**: Shared responsibility for project success and quality
+1. **Unified Context Engineering**: All team members share context through `.apm/session_notes/` directory
+2. **Clear Persona Ownership**: Defined responsibilities using 11 specialized personas
+3. **Voice-Enhanced Communication**: Audio notifications provide real-time progress updates
+4. **Session-Based Coordination**: Session notes maintain team coordination and handoffs
+5. **Collective Context Preservation**: Shared responsibility for maintaining unified project context
+6. **Command-Driven Workflows**: Consistent use of 67 available commands across team
 
 ### Collaboration Models
 
 #### Model 1: Persona-Based Team Structure
 ```
-Team Lead (AP Orchestrator) 
-├── Frontend Developer (Developer Persona)
-├── Backend Developer (Developer Persona)  
-├── QA Engineer (QA Persona)
-├── System Architect (Architect Persona)
-└── Product Owner (PO Persona)
+Team Lead (Coherence Orchestrator) 
+├── Frontend Developer (/design-architect + /dev personas)
+├── Backend Developer (/developer persona)  
+├── QA Engineer (/qa persona)
+├── System Architect (/architect persona)
+├── Product Owner (/po persona)
+├── Scrum Master (/sm persona)
+├── Business Analyst (/analyst persona)
+└── Product Manager (/pm persona)
 ```
 
 #### Model 2: Rotating Persona Leadership
 ```
-Sprint 1: Developer leads with /parallel-sprint
-Sprint 2: QA leads with /qa-framework focus
-Sprint 3: Architect leads with /parallel-architecture
-Sprint 4: Product Owner leads with /prioritization
+Sprint 1: Developer leads with /dev and /parallel-planning-stories
+Sprint 2: QA leads with /qa and /parallel-qa-framework
+Sprint 3: Architect leads with /architect and system design
+Sprint 4: Product Owner leads with /po and /planning-groom
 ```
 
-#### Model 3: Swarm Development
+#### Model 3: Coordinated Development
 ```
-Complex Feature: All team members collaborate using different personas
-- 2-3 Developers using /dev persona
-- 1 QA using /qa persona
-- 1 Architect providing /architect guidance
-- Product Owner providing /po oversight
+Complex Feature: Team uses parallel commands for coordination
+- Multiple Developers using /dev and /developer personas
+- QA coordination using /parallel-qa-acceptance-criteria
+- Architecture guidance using /architect persona
+- Product oversight using /po and /planning-validation
+- Voice notifications keep team synchronized
 ```
 
 ## 👥 Multi-User APM Workflows
 
 ### Workflow 1: Coordinated Sprint Development
 ```
-Team Lead: /ap → Project coordination
-├── Developer 1: /parallel-sprint (Frontend stream)
-├── Developer 2: /parallel-sprint (Backend stream)  
-├── QA Engineer: /parallel-test-plan (Testing stream)
-└── Architect: /parallel-architecture (Review stream)
+Team Lead: /coherence → Unified context coordination
+├── Developer 1: /dev → Frontend implementation
+├── Developer 2: /developer → Backend implementation  
+├── QA Engineer: /parallel-qa-framework → Testing coordination
+├── Product Owner: /parallel-planning-stories → Story management
+└── Scrum Master: /parallel-next-story → Sprint progression
+```
+
+**Voice Coordination:**
+- Audio notifications keep team synchronized
+- `/switch` and `/handoff` commands preserve context
+- Session notes in `.apm/session_notes/` shared across team
+
+### Workflow 2: Quality-Focused Development
+```
+QA Lead: /parallel-qa-framework → Testing strategy
+├── Developer 1: /dev → Implementation with quality focus
+├── Developer 2: /developer → Code review and validation
+├── QA Engineer: /parallel-qa-acceptance-criteria → Criteria validation
+└── Architect: /architect → Quality architecture review
+```
+
+### Workflow 3: Planning and Design Coordination
+```
+Product Manager: /pm → Product strategy
+├── Business Analyst: /analyst → Requirements gathering
+├── Product Owner: /parallel-planning-stories → Story creation
+├── Architect: /architect → System design
+├── Design Architect: /design-architect → UI/UX design
+└── Scrum Master: /parallel-planning-checklist → Planning validation
 ```
 
 **Coordination Mechanisms:**

@@ -1,23 +1,23 @@
-# APM Workflow Patterns Overview
+# Coherence APM Framework v4.2.0 - Workflow Patterns Overview
 
 ## Introduction
 
-The Agentic Persona Mapping (APM) framework provides structured workflows for software development, project management, and team collaboration. This directory contains comprehensive workflow documentation for maximizing APM effectiveness.
+The Coherence - Agentic Persona Mapping (APM) framework provides unified context engineering workflows for software development, project management, and team collaboration. This directory contains comprehensive workflow documentation for maximizing Coherence effectiveness through orchestrated AI intelligence.
 
 ## Available Workflow Patterns
 
 ### 📋 Core Development Workflows
-- **[Typical Project Flow](typical-project-flow.md)** - Standard software development lifecycle
-- **[Idea to Implementation](idea-to-implementation.md)** - Complete journey from concept to deployed code
-- **[Parallel Development](parallel-development.md)** - Leveraging native sub-agents for 4-8x performance gains
+- **[Typical Project Flow](typical-project-flow.md)** - Standard software development lifecycle using actual 67 commands
+- **[Idea to Implementation](idea-to-implementation.md)** - Complete journey from concept to deployed code with 11 specialized personas
+- **[Parallel Development](parallel-development.md)** - Leveraging 6 actual parallel commands for coordinated execution
 
 ### 🔄 Session & Continuity Management
-- **[Session Management](session-management.md)** - Work session handling, notes, and context preservation
-- **[Handoff Patterns](handoff-patterns.md)** - Agent transition protocols and best practices
+- **[Session Management](session-management.md)** - Work session handling with `.apm/session_notes/` functionality
+- **[Handoff Patterns](handoff-patterns.md)** - Agent transition protocols using `/switch` and `/handoff` commands
 
 ### 📊 Project Management Workflows
-- **[Backlog Workflow](backlog-workflow.md)** - Backlog management patterns and maintenance
-- **[Team Collaboration](team-collaboration.md)** - Multi-user coordination and communication patterns
+- **[Backlog Workflow](backlog-workflow.md)** - Backlog management with `project_docs/backlog/backlog.md` integration
+- **[Team Collaboration](team-collaboration.md)** - Multi-user coordination with voice notifications and unified context
 
 ## Workflow Selection Guide
 
@@ -38,21 +38,24 @@ The Agentic Persona Mapping (APM) framework provides structured workflows for so
 - **High-Performance Needs**: Implement Parallel Development patterns (4-8x speedup)
 - **Critical Timelines**: Combine parallel execution with aggressive session management
 
-## Performance Optimization Strategy
+## Coherence Framework Architecture (v4.2.0)
 
-### Native Sub-Agent Architecture (v4.0.0)
-APM v4.0.0 delivers revolutionary performance through native sub-agent parallelism:
+### Unified Context Engineering
+Coherence v4.2.0 provides orchestrated AI intelligence through:
 
-- **4-8x Performance Improvement**: Native execution eliminates CLI bottlenecks
-- **True Concurrency**: Multiple personas execute simultaneously
-- **Zero CLI Crashes**: Rock-solid integration with Claude Code
-- **Intelligent Coordination**: Automatic dependency resolution between parallel streams
+- **67 Available Commands**: Complete command coverage for all development phases
+- **11 Specialized Personas**: Expert agents with unified context integration
+- **6 Parallel Commands**: Coordinated execution for specific workflow patterns
+- **Voice Notifications**: Audio feedback using TTS system integration
+- **Session Management**: Persistent context with `.apm/session_notes/` directory
 
-### When to Use Parallel Patterns
-- **Complex User Stories**: Stories with multiple acceptance criteria
-- **Multi-Component Features**: Frontend + Backend + Database work
-- **Cross-Cutting Concerns**: Security, performance, testing requirements
-- **Time-Critical Deliverables**: Tight deadlines requiring maximum throughput
+### When to Use Parallel Commands
+- **Planning Stories**: Use `/parallel-planning-stories` for batch story creation
+- **QA Frameworks**: Use `/parallel-qa-framework` for comprehensive testing setup
+- **Regression Testing**: Use `/parallel-regression-suite` for coordinated test execution
+- **Next Story Planning**: Use `/parallel-next-story` for sprint continuation
+- **Acceptance Criteria**: Use `/parallel-qa-acceptance-criteria` for quality validation
+- **Planning Checklists**: Use `/parallel-planning-checklist` for coordinated verification
 
 ## Common Anti-Patterns to Avoid
 
@@ -81,43 +84,70 @@ APM v4.0.0 delivers revolutionary performance through native sub-agent paralleli
 
 ### Example 1: Feature Development
 ```
-User Story → /parallel-stories → /parallel-test-plan → /parallel-validation
-Performance: 4-6x faster than sequential execution
+/coherence → /po → /parallel-planning-stories → /architect → /dev → /parallel-qa-acceptance-criteria
+Integration: Unified context preserved across persona transitions
 ```
 
 ### Example 2: Bug Investigation
 ```
 /qa → Investigate → /analyst → Root cause → /dev → Fix → /qa → Verify
-Session Management: Continuous notes preserve debugging context
+Session Management: Continuous notes in .apm/session_notes/ preserve debugging context
 ```
 
 ### Example 3: Architecture Planning
 ```
-/ap → Plan → /architect → Design → /design-architect → UI → /parallel-validation
+/coherence → /architect → Design → /design-architect → UI → /parallel-planning-checklist
 Coordination: Orchestrator ensures alignment across design disciplines
 ```
 
 ## Success Metrics
 
 ### Performance Indicators
-- **Development Velocity**: Story completion rate per sprint
-- **Parallel Efficiency**: Speedup ratio (target: 4-8x for complex features)
-- **Context Continuity**: Session handoff success rate
-- **Quality Metrics**: Defect density, test coverage improvements
+- **Development Velocity**: Story completion rate per sprint using unified context
+- **Command Utilization**: Effective use of 67 available commands
+- **Context Continuity**: Session handoff success rate with `/switch` and `/handoff`
+- **Quality Metrics**: Defect density, test coverage using QA persona workflows
 
 ### Process Health
-- **Session Note Quality**: Completeness and continuity scores
-- **Backlog Currency**: How current backlog.md reflects actual work
-- **Agent Utilization**: Optimal persona selection rate
-- **Collaboration Effectiveness**: Multi-user coordination success
+- **Session Note Quality**: Completeness in `.apm/session_notes/` directory
+- **Backlog Currency**: How current `project_docs/backlog/backlog.md` reflects actual work
+- **Persona Utilization**: Optimal selection from 11 available personas
+- **Voice Integration**: Effective use of TTS notifications for workflow coordination
 
 ## Support and Resources
 
-- **Command Reference**: `/installer/templates/documentation/command-reference/`
-- **Persona Guides**: `/installer/templates/documentation/02-personas/`
-- **Getting Started**: `/installer/templates/documentation/01-getting-started/`
-- **Live Support**: Use `/ap` to access AP Orchestrator for workflow guidance
+- **Command Reference**: All 67 commands available in `.claude/commands/` directory
+- **Persona Guides**: 11 personas documented in `.apm/agents/personas/` directory
+- **Getting Started**: Use `/coherence` to access Coherence Orchestrator for workflow guidance
+- **Session Management**: Automatic session notes saved to `.apm/session_notes/`
+
+## Available Commands Summary
+
+### Core Personas (11 total)
+- `/coherence` - Coherence Orchestrator for unified context engineering
+- `/analyst` - Research and requirements gathering
+- `/pm` - Product management and strategy
+- `/architect` - System design and technical architecture
+- `/design-architect` - UI/UX design and frontend architecture
+- `/po` - Product owner and backlog management
+- `/sm` - Scrum master and sprint coordination
+- `/dev` or `/developer` - Code implementation
+- `/qa` - Quality assurance and testing
+
+### Parallel Commands (6 total)
+- `/parallel-planning-stories` - Batch story creation
+- `/parallel-qa-framework` - Comprehensive testing setup
+- `/parallel-regression-suite` - Coordinated test execution
+- `/parallel-next-story` - Sprint continuation planning
+- `/parallel-qa-acceptance-criteria` - Quality validation
+- `/parallel-planning-checklist` - Coordinated verification
+
+### Workflow Commands
+- `/switch <persona>` - Change to specific persona with context preservation
+- `/handoff <persona>` - Direct transfer with seamless context handoff
+- `/session-note-setup` - Initialize session management
+- `/version` - Display framework version information
 
 ---
 
-*APM Framework v4.0.0 - Workflow patterns for maximum development velocity*
+*Coherence APM Framework v4.2.0 - Unified Context Engineering for Maximum Development Velocity*

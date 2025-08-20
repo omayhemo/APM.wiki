@@ -23,13 +23,13 @@ APM Command    speakPersona.sh  System TTS  Speakers/Headphones
 ### Components
 
 1. **Voice Scripts**: Shell scripts for each persona (`speakPersona.sh`)
-2. **Voice Engine**: Text-to-speech system (system, espeak, festival)
+2. **TTS Providers**: Text-to-speech providers (system, piper, elevenlabs, discord, none)
 3. **Configuration**: Settings for voice characteristics and behavior
 4. **Integration**: Hooks into APM persona activation and responses
 
 ## Voice Script Locations
 
-All voice scripts are located in: `{{APM_ROOT}}/agents/voice/`
+All voice scripts are located in: `.apm/agents/voice/`
 
 ### Default Voice Scripts
 
@@ -53,112 +53,58 @@ Configure voice behavior through environment variables:
 # Enable/disable voice notifications
 export VOICE_NOTIFICATIONS_ENABLED="true"
 
-# Select TTS engine
-export VOICE_ENGINE="system"
+# Select TTS provider
+export TTS_PROVIDER="system"  # system, piper, elevenlabs, discord, none
 
 # Control speech characteristics
-export VOICE_SPEED="1.2"
-export VOICE_VOLUME="0.8"
-
-# Enable persona-specific voices
-export VOICE_PERSONA_DIFFERENTIATION="true"
+export TTS_VOICE_SPEED="1.0"
+export TTS_VOICE_VOLUME="0.8"
 ```
 
-### Voice Configuration File
+### TTS Provider Configuration
 
-Create `{{APM_ROOT}}/config/voice-config.json`:
+Configure TTS providers through the TTS manager:
 
-```json
-{
-  "global_settings": {
-    "enabled": true,
-    "default_engine": "system",
-    "fallback_engine": "espeak",
-    "notification_types": {
-      "activation": true,
-      "completion": true,
-      "error": true,
-      "handoff": true,
-      "progress": false,
-      "debug": false
-    }
-  },
-  "engine_settings": {
-    "system": {
-      "default_voice": "default",
-      "rate_multiplier": 1.0,
-      "volume_level": 0.8
-    },
-    "espeak": {
-      "voice": "en",
-      "speed": 150,
-      "amplitude": 80,
-      "pitch": 50
-    },
-    "festival": {
-      "voice": "default",
-      "rate": 1.0
-    }
-  },
-  "persona_voices": {
-    "orchestrator": {
-      "voice": "Alex",
-      "rate": 1.0,
-      "pitch": 0,
-      "volume": 0.8,
-      "characteristics": "authoritative, clear"
-    },
-    "developer": {
-      "voice": "Samantha",
-      "rate": 1.1,
-      "pitch": 5,
-      "volume": 0.7,
-      "characteristics": "technical, precise"
-    },
-    "architect": {
-      "voice": "Tom",
-      "rate": 0.9,
-      "pitch": -5,
-      "volume": 0.8,
-      "characteristics": "thoughtful, strategic"
-    },
-    "analyst": {
-      "voice": "Karen",
-      "rate": 1.0,
-      "pitch": 10,
-      "volume": 0.7,
-      "characteristics": "analytical, detailed"
-    },
-    "qa": {
-      "voice": "Daniel",
-      "rate": 1.0,
-      "pitch": 0,
-      "volume": 0.8,
-      "characteristics": "methodical, thorough"
-    },
-    "pm": {
-      "voice": "Victoria",
-      "rate": 1.0,
-      "pitch": 8,
-      "volume": 0.8,
-      "characteristics": "organized, directive"
-    },
-    "po": {
-      "voice": "Oliver",
-      "rate": 1.0,
-      "pitch": 3,
-      "volume": 0.8,
-      "characteristics": "business-focused, strategic"
-    },
-    "sm": {
-      "voice": "Fiona",
-      "rate": 1.0,
-      "pitch": 7,
-      "volume": 0.7,
-      "characteristics": "supportive, facilitative"
-    }
-  }
-}
+```bash
+# Configure TTS provider
+.apm/agents/scripts/configure-tts.sh
+
+# Check available providers
+ls .apm/agents/scripts/tts-providers/
+
+# Test TTS system
+.apm/agents/scripts/tts-manager.sh test
+
+# Set provider directly
+export TTS_PROVIDER="system"
+```
+
+### Available TTS Providers
+
+#### system (Default)
+- **Description**: Uses system default TTS (macOS `say`, Linux `espeak`)
+- **Configuration**: No additional setup required
+- **Usage**: Automatically detected and configured
+
+#### piper
+- **Description**: Piper neural text-to-speech
+- **Configuration**: Requires Piper installation
+- **Usage**: High-quality neural voices
+
+#### elevenlabs
+- **Description**: ElevenLabs cloud TTS service
+- **Configuration**: Requires API key
+- **Usage**: Premium cloud-based voices
+
+#### discord
+- **Description**: Discord TTS integration
+- **Configuration**: Requires Discord bot setup
+- **Usage**: TTS through Discord channels
+
+#### none
+- **Description**: Disables TTS output
+- **Configuration**: No setup required
+- **Usage**: Silent operation
 ```
 
 ## Platform-Specific Configuration
@@ -172,12 +118,11 @@ macOS uses the built-in `say` command:
 say -v "?" | head -20
 
 # Configure for APM
-export VOICE_ENGINE="system"
-export VOICE_SPEED="1.2"
+export TTS_PROVIDER="system"
+export TTS_VOICE_SPEED="1.0"
 
-# Advanced macOS voice settings
-export MACOS_VOICE_RATE="200"  # Words per minute (default: 175)
-export MACOS_DEFAULT_VOICE="Alex"
+# Test voice
+say "Coherence APM voice test"
 ```
 
 #### Available macOS Voices
@@ -194,36 +139,27 @@ say -v "Tom" "System architecture review complete"
 
 ### Linux Configuration
 
-Linux supports multiple TTS engines:
-
-#### espeak Configuration
+Linux uses espeak by default:
 
 ```bash
-# Install espeak
+# Install espeak (if not present)
 sudo apt-get install espeak espeak-data
 
 # Configure for APM
-export VOICE_ENGINE="espeak"
-export ESPEAK_VOICE="en"
-export ESPEAK_SPEED="150"
-export ESPEAK_AMPLITUDE="80"
+export TTS_PROVIDER="system"
+export TTS_VOICE_SPEED="1.0"
 
 # Test espeak
-espeak "AP Framework voice test"
+espeak "Coherence APM voice test"
 ```
 
-#### festival Configuration
+#### Piper Configuration (Advanced)
 
 ```bash
-# Install festival
-sudo apt-get install festival festvox-kallpc16k
-
-# Configure for APM
-export VOICE_ENGINE="festival"
-export FESTIVAL_VOICE="kal_diphone"
-
-# Test festival
-echo "APM voice test" | festival --tts
+# Install Piper for higher quality voices
+# Follow Piper installation instructions
+# Configure provider
+export TTS_PROVIDER="piper"
 ```
 
 ### Windows/WSL Configuration
@@ -231,25 +167,12 @@ echo "APM voice test" | festival --tts
 For Windows Subsystem for Linux:
 
 ```bash
-# Option 1: Use Windows SAPI through PowerShell
-export VOICE_ENGINE="powershell"
-
-# Option 2: Install espeak in WSL
+# Use espeak in WSL
 sudo apt-get install espeak
-export VOICE_ENGINE="espeak"
-```
+export TTS_PROVIDER="system"
 
-Create Windows-specific voice script:
-
-```bash
-#!/bin/bash
-# Windows SAPI voice script
-
-if [ "${VOICE_ENGINE}" = "powershell" ]; then
-    powershell.exe -Command "Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak('$1')"
-else
-    espeak "$1"
-fi
+# Test voice
+espeak "Coherence APM voice test"
 ```
 
 ## Advanced Voice Configuration
@@ -631,17 +554,15 @@ assess_voice_quality "Orchestrator"
 **Symptoms**: Voice scripts execute but no sound
 **Solutions**:
 ```bash
-# Check audio system
-pulseaudio --check  # Linux
-system_profiler SPAudioDataType  # macOS
-
-# Test system TTS directly
+# Test TTS provider directly
 say "test"  # macOS
 espeak "test"  # Linux
 
-# Check volume levels
-amixer get Master  # Linux
-osascript -e "output volume of (get volume settings)"  # macOS
+# Check TTS provider setting
+echo $TTS_PROVIDER
+
+# Test TTS manager
+.apm/agents/scripts/tts-manager.sh test
 
 # Verify voice notifications enabled
 echo $VOICE_NOTIFICATIONS_ENABLED

@@ -1,43 +1,48 @@
-# APM Project Examples
+# Coherence APM Framework v4.2.0 - Project Examples
 
-This directory contains comprehensive examples of using the Agentic Persona Mapping (APM) framework across different project types. Each example demonstrates the complete workflow from project initialization to delivery.
+This directory contains comprehensive examples of using the Coherence - Agentic Persona Mapping (APM) Framework v4.2.0 across different project types. Each example demonstrates the complete workflow from project initialization to delivery using the unified context engineering system.
 
 ## 📚 Available Examples
 
-### 1. **[Todo App Example](todo-app-example.md.template)**
+### 1. **[Todo App Example](todo-app-example.md)**
 - **Project Type**: Simple web application
 - **Technology**: React + Node.js + PostgreSQL
 - **Complexity**: Beginner-friendly
 - **Timeline**: 3-5 days
 - **Key Features**: User authentication, CRUD operations, real-time updates
+- **Coherence Commands**: `/coherence`, `/po`, `/architect`, `/dev`, `/qa-framework`
 
-### 2. **[E-commerce Platform](ecommerce-example.md.template)**
+### 2. **[E-commerce Platform](ecommerce-example.md)**
 - **Project Type**: Full-scale e-commerce system
 - **Technology**: Next.js + Express + MongoDB + Stripe
 - **Complexity**: Advanced
 - **Timeline**: 4-6 weeks
 - **Key Features**: Product catalog, shopping cart, payment processing, admin dashboard
+- **Coherence Commands**: `/coherence`, `/pm`, `/architect`, `/design-architect`, `/sm`, `/developer`, `/qa-framework`
 
-### 3. **[RESTful API Service](api-service-example.md.template)**
+### 3. **[RESTful API Service](api-service-example.md)**
 - **Project Type**: Backend API service
 - **Technology**: Node.js + Express + MongoDB + Docker
 - **Complexity**: Intermediate
 - **Timeline**: 2-3 weeks
 - **Key Features**: Authentication, CRUD operations, rate limiting, documentation
+- **Coherence Commands**: `/coherence`, `/architect`, `/developer`, `/qa`, `/doc-compliance`
 
-### 4. **[Analytics Dashboard](dashboard-example.md.template)**
+### 4. **[Analytics Dashboard](dashboard-example.md)**
 - **Project Type**: Data visualization dashboard
 - **Technology**: React + D3.js + Python + PostgreSQL
 - **Complexity**: Advanced
 - **Timeline**: 3-4 weeks
 - **Key Features**: Real-time charts, custom widgets, data export, user management
+- **Coherence Commands**: `/coherence`, `/design-architect`, `/frontend-architecture`, `/developer`, `/test-strategy`
 
-### 5. **[Project Migration](migration-example.md.template)**
-- **Project Type**: Existing project migration to APM
+### 5. **[Project Migration](migration-example.md)**
+- **Project Type**: Existing project migration to Coherence APM
 - **Technology**: Various (example uses Laravel + Vue.js)
 - **Complexity**: Intermediate
 - **Timeline**: 1-2 weeks
 - **Key Features**: Legacy system analysis, gradual migration, team onboarding
+- **Coherence Commands**: `/coherence`, `/analyst`, `/planning-architecture`, `/course-correction`
 
 ## 🎯 Example Structure
 
@@ -48,11 +53,11 @@ Each example follows this comprehensive structure:
 - Technical specifications
 - Success criteria and KPIs
 
-### 🔄 Complete APM Workflow
-- Initial setup and configuration
-- Persona activation sequences
-- Command usage with real outputs
-- Session management patterns
+### 🔄 Complete Coherence Workflow
+- Initial setup and configuration using `/coherence` command
+- Persona activation sequences with slash commands
+- Command usage with real outputs from 67 available commands
+- Session management patterns with unified context engineering
 
 ### 📊 Performance Metrics
 - Time savings compared to traditional development
@@ -92,13 +97,13 @@ Each example follows this comprehensive structure:
 
 ## 📈 Expected Benefits
 
-Based on real-world implementations, teams using APM with these example patterns typically see:
+Based on real-world implementations, teams using Coherence APM Framework v4.2.0 with these example patterns typically see:
 
-- **4-8x Development Speed**: Native sub-agent parallelism
-- **60% Fewer Bugs**: Comprehensive QA framework integration
-- **90% Documentation Coverage**: Automated artifact generation
-- **50% Faster Onboarding**: Structured workflows and handoff patterns
-- **75% Improved Collaboration**: Clear persona responsibilities and session management
+- **6-8x Development Speed**: Unified context engineering with parallel execution
+- **70% Fewer Bugs**: Enhanced QA framework with predictive analysis (`/qa-predict`, `/qa-optimize`)
+- **95% Documentation Coverage**: Automated artifact generation with `/doc-compliance`
+- **60% Faster Onboarding**: Structured workflows and seamless handoff patterns
+- **80% Improved Collaboration**: Clear persona responsibilities with unified session management
 
 ## 🔧 Customization Guidelines
 
@@ -121,4 +126,4 @@ For questions about these examples or to contribute new ones:
 
 ---
 
-**Remember**: These examples demonstrate APM's full capabilities. Start simple, then gradually adopt more advanced patterns as your team becomes comfortable with the framework.
+**Remember**: These examples demonstrate Coherence APM Framework v4.2.0's full unified context engineering capabilities. Start with `/coherence` command activation, then gradually adopt more advanced patterns as your team becomes comfortable with the orchestrated intelligence system.

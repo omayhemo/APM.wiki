@@ -1,6 +1,6 @@
-# APM Installation Issues and Solutions
+# Coherence APM v4.2.0 Installation Issues and Solutions
 
-This guide addresses problems encountered during APM Framework installation and initial setup.
+This guide addresses problems encountered during Coherence APM Framework v4.2.0 installation and initial setup.
 
 ## 🚀 Pre-Installation Requirements
 
@@ -11,12 +11,12 @@ Before troubleshooting, verify these requirements are met:
 - Claude Code CLI installed and functional
 - Bash shell (Linux/macOS/WSL)
 - Git (for version control integration)
-- Write permissions in target directory
+- Write permissions in /mnt/c/Code/agentic-persona-mapping directory
 
 **Optional but Recommended:**
-- Text-to-speech support (`espeak` on Linux, `say` on macOS)
-- Python 3.x (for configuration validation)
-- `jq` (for JSON processing)
+- TTS support (5 providers: system, piper, elevenlabs, discord, none)
+- Python 3.x (for scripts and validation)
+- WSL environment for Windows users
 
 ### Environment Check
 ```bash
@@ -30,8 +30,11 @@ bash --version
 # Check Git
 git --version
 
-# Check text-to-speech
-espeak --version 2>/dev/null || say --version 2>/dev/null || echo "TTS not available"
+# Check TTS providers (5 available)
+ls /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/ 2>/dev/null || echo "TTS providers not found"
+
+# Test TTS functionality
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/system.sh "Test" 2>/dev/null || echo "System TTS not available"
 
 # Check Python (optional)
 python3 --version 2>/dev/null || python --version 2>/dev/null || echo "Python not found"
@@ -41,41 +44,48 @@ python3 --version 2>/dev/null || python --version 2>/dev/null || echo "Python no
 
 ## 🔧 Installation Failures
 
-### 1. Installer Script Not Found
+### 1. Coherence APM Not Found or Incorrectly Installed
 
 **Symptoms:**
 ```
-./install.sh: No such file or directory
-bash: install.sh: command not found
-Permission denied: ./install.sh
+/coherence: command not found
+.apm directory missing
+.claude/commands directory missing
+67 command files not found
 ```
 
-**Root Cause:** Installer not downloaded, wrong directory, or permissions issue.
+**Root Cause:** Coherence APM not properly installed or wrong directory.
 
 **Solution:**
 ```bash
-# Verify you're in the correct directory
-ls -la | grep install.sh
+# Verify you're in the correct Coherence APM directory
+cd /mnt/c/Code/agentic-persona-mapping
 
-# If missing, download the installer
-curl -O https://example.com/apm/install.sh
-# or
-wget https://example.com/apm/install.sh
+# Check Coherence APM structure
+ls -la .apm/
+ls -la .claude/commands/
 
-# Make executable
-chmod +x install.sh
+# Verify all 67 commands are installed
+ls .claude/commands/*.md | wc -l  # Should return 67
 
-# Run installer
-./install.sh
+# Check coherence command specifically
+ls -la .claude/commands/coherence.md
+
+# Verify persona files (11 personas)
+ls .apm/agents/personas/*.md | wc -l  # Should return 11+
+
+# Check TTS providers (5 providers)
+ls .apm/agents/scripts/tts-providers/*.sh | wc -l  # Should return 5
 ```
 
-**Alternative Installation:**
+**If Structure Missing:**
 ```bash
-# Manual installation
-git clone https://github.com/example/apm-framework.git
-cd apm-framework/installer/
-chmod +x install.sh
-./install.sh
+# Clone the repository if missing
+git clone https://github.com/your-org/agentic-persona-mapping.git /mnt/c/Code/agentic-persona-mapping
+cd /mnt/c/Code/agentic-persona-mapping
+
+# Test coherence command
+/coherence
 ```
 
 ---
@@ -84,46 +94,52 @@ chmod +x install.sh
 
 **Symptoms:**
 ```
-mkdir: cannot create directory '{{APM_ROOT}}': Permission denied
+mkdir: cannot create directory '.apm': Permission denied
 cp: cannot create regular file: Permission denied
-Installation failed: insufficient permissions
+chmod: cannot access files: Permission denied
 ```
 
-**Root Cause:** Insufficient write permissions in target directory.
+**Root Cause:** Insufficient write permissions in Coherence APM directory.
 
 **Solution:**
 
-**Option 1: User Directory Installation (Recommended)**
+**Fix Permissions for WSL Environment:**
 ```bash
-# Install to user home directory
-export APM_ROOT="$HOME/.apm"
-./install.sh --user-install
+# Navigate to Coherence APM directory
+cd /mnt/c/Code/agentic-persona-mapping
 
-# Or specify custom location
-./install.sh --install-path "$HOME/my-apm"
+# Fix directory permissions
+chmod 755 .apm/ .claude/
+chmod -R 755 .apm/agents/
+chmod -R 755 .claude/commands/
+
+# Fix script permissions
+chmod +x .apm/agents/voice/*.sh
+chmod +x .apm/agents/scripts/tts-providers/*.sh
+
+# Verify permissions
+ls -la .apm/
+ls -la .claude/
 ```
 
-**Option 2: Fix Permissions**
+**For Git Repository Management:**
 ```bash
-# Check current permissions
-ls -ld {{PROJECT_ROOT}}
-ls -ld $(dirname {{APM_ROOT}})
+# If using git, fix ownership
+sudo chown -R $USER:$USER /mnt/c/Code/agentic-persona-mapping
 
-# Create directory with correct permissions
-mkdir -p {{APM_ROOT}}
-chmod 755 {{APM_ROOT}}
-
-# Re-run installer
-./install.sh
+# Set proper git permissions
+git config core.fileMode false  # Disable file mode changes in git
 ```
 
-**Option 3: Sudo Installation (Use Carefully)**
+**WSL-Specific Solutions:**
 ```bash
-# Only if system-wide installation is required
-sudo ./install.sh --system-install
+# Mount with proper permissions (add to /etc/wsl.conf)
+# [automount]
+# options = "metadata,umask=22,fmask=11"
 
-# Fix ownership after sudo installation
-sudo chown -R $USER:$USER {{APM_ROOT}}
+# Restart WSL after configuration change
+wsl --shutdown
+# Restart WSL
 ```
 
 ---
@@ -480,5 +496,5 @@ sudo ./install.sh --system-install --shared-config
 
 ---
 
-*Last Updated: {{TIMESTAMP}}*
-*APM Framework v{{VERSION}}*
+*Last Updated: 2025-08-19*
+*Coherence APM Framework v4.2.0 - Enhanced TTS Audio Experience*

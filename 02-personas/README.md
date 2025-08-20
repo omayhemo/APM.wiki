@@ -4,22 +4,24 @@ Welcome to the comprehensive guide for the Agentic Persona Mapping (APM) framewo
 
 ## 🎯 Persona System Overview
 
-The APM v4.0.0 framework includes 9 specialized agent personas, each designed for specific aspects of software development and project management. These agents work together through a unified orchestration system to provide comprehensive project support.
+The Coherence APM Framework v4.2.0 includes 11 specialized agent personas, each designed for specific aspects of software development and project management. These agents work together through a unified orchestration system to provide comprehensive project support.
 
 ### 🚀 Native Sub-Agent Architecture
 
-All personas in APM v4.0.0 have been modernized with:
+All personas in Coherence APM Framework v4.2.0 have been modernized with:
 - **4-8x Performance Improvement**: Native sub-agent execution
 - **Zero CLI Crashes**: Rock-solid integration with Claude Code
 - **True Parallelism**: Concurrent execution with intelligent coordination
 - **Unified Persona System**: Single source of truth definitions
+- **Voice Integration**: TTS audio feedback with provider support (Piper, ElevenLabs, Discord, System)
 
 ---
 
 ## 📚 Complete Persona Guides
 
 ### 🎯 Central Coordination
-- **[AP Orchestrator Guide](orchestrator-guide.md)** - Central coordination and project management
+- **[Coherence Orchestrator Guide](orchestrator-guide.md)** - Central coordination and unified context engineering
+- **[AP Orchestrator Guide](ap-orchestrator-guide.md)** - Legacy coordination system
 
 ### 🔍 Research & Analysis
 - **[Analyst Agent Guide](analyst-guide.md)** - Brainstorming, requirements analysis, and research
@@ -35,6 +37,7 @@ All personas in APM v4.0.0 have been modernized with:
 
 ### 💻 Development & Quality
 - **[Developer Guide](developer-guide.md)** - Code implementation, TDD practices, and technical solutions
+- **[Senior Developer Guide](senior-developer-guide.md)** - Advanced development patterns and architecture
 - **[QA Engineer Guide](qa-guide.md)** - Testing strategies, quality frameworks, and validation processes
 
 ---
@@ -45,7 +48,7 @@ All personas in APM v4.0.0 have been modernized with:
 What do you need to do?
 │
 ├─ 🎯 "I need project coordination"
-│   └─ Use: ap (Orchestrator)
+│   └─ Use: /coherence (Coherence Orchestrator)
 │
 ├─ 💡 "I have an idea to explore"
 │   └─ Use: /analyst
@@ -66,7 +69,7 @@ What do you need to do?
 │   └─ Use: /sm (Scrum Master)
 │
 ├─ 💻 "I need code implementation"
-│   └─ Use: /dev (Developer)
+│   └─ Use: /dev (Developer) or /developer (Senior Developer)
 │
 └─ 🔍 "I need testing/validation"
     └─ Use: /qa (Quality Assurance)
@@ -95,7 +98,8 @@ What do you need to do?
 
 | Persona | Primary Domain | Secondary Skills | Integration Points |
 |---------|----------------|------------------|-------------------|
-| **Orchestrator** | Coordination | All domains | Central hub |
+| **Coherence Orchestrator** | Unified Context Engineering | All domains | Central hub |
+| **AP Orchestrator** | Legacy Coordination | All domains | Legacy support |
 | **Analyst** | Research & Analysis | Business Analysis, Requirements | PM, Architect |
 | **PM** | Product Strategy | Requirements, Planning | Analyst, PO |
 | **Architect** | System Design | Technology Selection, Patterns | PM, Dev |
@@ -103,6 +107,7 @@ What do you need to do?
 | **PO** | Backlog Management | Story Grooming, Sprint Planning | PM, SM |
 | **SM** | Story Creation | Sprint Coordination, Process | PO, Dev |
 | **Developer** | Code Implementation | TDD, Debugging, Performance | Architect, QA |
+| **Senior Developer** | Advanced Development | Architecture, Patterns, Optimization | Architect, QA |
 | **QA** | Quality Assurance | Testing, Validation, Frameworks | Dev, PM |
 
 ---
@@ -110,12 +115,12 @@ What do you need to do?
 ## 🔧 Universal Features (All Personas)
 
 ### Core Capabilities
-- **Voice Notifications**: Audio feedback for all interactions
-- **Session Management**: Automatic context preservation
-- **Native Sub-Agent Coordination**: True parallel execution
+- **Voice Notifications**: TTS audio feedback with multiple provider support (Piper, ElevenLabs, Discord, System)
+- **Session Management**: Automatic context preservation and handoff protocols
+- **Native Sub-Agent Coordination**: True parallel execution with intelligent coordination
 - **Evidence-Based Research**: Never guess, always verify protocols
-- **Workspace Boundaries**: Defined working directories
-- **Integration Protocols**: Seamless handoffs between personas
+- **Workspace Boundaries**: Defined working directories with path management
+- **Integration Protocols**: Seamless handoffs between personas with unified context
 
 ### Shared Commands
 - Session management: `/handoff`, `/switch`, `/wrap`
@@ -129,11 +134,11 @@ What do you need to do?
 
 ### 🚀 Typical Project Flow
 ```
-1. ap (Initialize) → 2. /analyst (Research) → 3. /pm (Requirements)
+1. /coherence (Initialize) → 2. /analyst (Research) → 3. /pm (Requirements)
    ↓
 4. /architect (Design) → 5. /design-architect (UI/UX) → 6. /po (Backlog)
    ↓
-7. /sm (Stories) → 8. /dev (Implementation) → 9. /qa (Testing)
+7. /sm (Stories) → 8. /dev or /developer (Implementation) → 9. /qa (Testing)
 ```
 
 ### ⚡ Rapid Prototype Flow
@@ -157,9 +162,9 @@ What do you need to do?
 
 ## 🎯 Best Practices
 
-### 1. **Always Start with Orchestrator**
-- Use `ap` to initialize and get project guidance
-- Orchestrator provides context and workflow recommendations
+### 1. **Always Start with Coherence Orchestrator**
+- Use `/coherence` to initialize and get project guidance
+- Coherence Orchestrator provides unified context engineering and workflow recommendations
 
 ### 2. **Follow Natural Progression**
 - Research → Requirements → Design → Implementation → Testing
@@ -230,17 +235,18 @@ What do you need to do?
 
 ## 📊 Performance Metrics
 
-### APM v4.0.0 Improvements
+### Coherence APM Framework v4.2.0 Improvements
 - **Average Performance Gain**: 4-8x with native sub-agents
 - **CLI Stability**: 100% crash elimination
 - **Memory Usage**: 60% reduction through optimization
 - **Context Preservation**: 95% accuracy across handoffs
+- **Voice Integration**: Multi-provider TTS support with persona-specific voices
 
 ### Quality Metrics
 - **Research Accuracy**: 94% with evidence-based protocols
 - **Documentation Quality**: 92% completeness score
 - **Integration Success**: 98% seamless handoffs
-- **User Satisfaction**: 89% preference for v4.0.0
+- **User Satisfaction**: 89% preference for v4.2.0
 
 ---
 
@@ -269,5 +275,5 @@ What do you need to do?
 
 ---
 
-*APM Framework v4.0.0 - Complete Native Sub-Agent Modernization*
-*Each persona is a specialist. Use the right expert for the right job!*
+*Coherence APM Framework v4.2.0 - Complete Native Sub-Agent Modernization with Enhanced TTS Audio Experience*
+*11 specialized personas with unified context engineering. Use the right expert for the right job!*

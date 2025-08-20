@@ -1,21 +1,24 @@
-# APM Agent-Specific Issues and Solutions
+# Coherence APM v4.2.0 Agent-Specific Issues and Solutions
 
-This guide addresses problems specific to APM agent personas, their activation, behavior, and interactions.
+This guide addresses problems specific to Coherence APM agent personas, their activation, behavior, and interactions.
 
 ## 🤖 Agent System Overview
 
-### APM v4.0.0 Native Sub-Agent Architecture
-- **Native Integration**: All agents use Claude Code's native sub-agent system
-- **True Parallelism**: Multiple agents can execute concurrently
-- **4-8x Performance**: Massive improvement over Task-based system
-- **Zero CLI Crashes**: Rock-solid integration with native architecture
+### Coherence APM v4.2.0 Architecture
+- **Unified Context Engineering**: All agents use coherence orchestrator system
+- **Enhanced TTS Audio Experience**: 5 TTS providers (system, piper, elevenlabs, discord, none)
+- **Native Sub-Agent Integration**: Built on Claude Code's native architecture
+- **67 Available Commands**: Complete command suite for all personas
+- **Session Management**: Automatic session archiving and recovery
 
-### Available Agents
-- **AP Orchestrator** (`/ap`): Central coordination and delegation
-- **Developer** (`/dev`): Code implementation and technical tasks
+### Available Agents (11 Personas)
+- **Coherence Orchestrator** (`/coherence`): Primary unified context engineering activation
+- **AP Orchestrator** (`/ap`): Legacy central coordination (redirects to coherence)
+- **Analyst** (`/analyst`): Research and data analysis
 - **Architect** (`/architect`): System architecture and design
 - **Design Architect** (`/design-architect`): UI/UX architecture
-- **Analyst** (`/analyst`): Research and data analysis
+- **Developer** (`/developer`): Code implementation and technical tasks
+- **Dev** (`/dev`): Legacy developer command
 - **Project Manager** (`/pm`): Project coordination and planning
 - **Product Owner** (`/po`): Product requirements and priorities
 - **QA Engineer** (`/qa`): Quality assurance and testing
@@ -45,38 +48,45 @@ Agent doesn't follow persona-specific behavior patterns
 
 **Immediate Diagnosis:**
 ```bash
-# Check if APM is properly initialized
-ls -la {{APM_ROOT}}/session_notes/
+# Check if Coherence APM is properly initialized
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/
 
-# Verify persona configuration exists
-ls -la {{APM_ROOT}}/agents/personas/
+# Verify persona files exist (11 personas)
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/
+ls /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/*.md | wc -l  # Should be 11+
 
-# Test voice system
-bash {{APM_ROOT}}/agents/voice/speakDeveloper.sh "Test message"
+# Test TTS voice system (5 providers available)
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakDeveloper.sh "Test message"
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakOrchestrator.sh "Orchestrator test"
 
-# Check session state
-ls -la {{APM_ROOT}}/state/
+# Check TTS providers
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/
+# Should show: discord.sh, elevenlabs.sh, none.sh, piper.sh, system.sh
 ```
 
 **Resolution Steps:**
 ```bash
-# 1. Initialize APM properly
-/ap  # This MUST be run first
+# 1. Initialize Coherence Orchestrator properly
+cd /mnt/c/Code/agentic-persona-mapping
+/coherence  # Primary initialization command
 
 # 2. Verify session creation
-ls -lt {{APM_ROOT}}/session_notes/ | head -3
+ls -lt /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/ | head -3
 
 # 3. Then activate specific agent
-/dev  # or other agent command
+/developer  # Developer persona
+/analyst    # Analyst persona
+/architect  # Architect persona
 
-# 4. Verify persona activation with voice
-# Should hear: "Developer Agent activated..."
+# 4. Verify persona activation with TTS voice
+# Should hear appropriate persona activation message
 ```
 
 **Prevention:**
-- Always use `/ap` first in new sessions
-- Don't skip the initialization sequence
-- Verify voice system during APM setup
+- Always use `/coherence` first to initialize the unified context engineering system
+- Don't skip the orchestrator initialization sequence
+- Verify TTS system during Coherence APM setup
+- Use direct persona commands (/developer, /analyst, etc.)
 
 ---
 
@@ -616,5 +626,5 @@ cp -r {{APM_ROOT}}/agents/personas.backup.YYYYMMDD/* {{APM_ROOT}}/agents/persona
 
 ---
 
-*Last Updated: {{TIMESTAMP}}*
-*APM Framework v{{VERSION}}*
+*Last Updated: 2025-08-19*
+*Coherence APM Framework v4.2.0 - Enhanced TTS Audio Experience*

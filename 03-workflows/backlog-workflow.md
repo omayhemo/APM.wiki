@@ -2,16 +2,17 @@
 
 ## Overview
 
-The backlog workflow ensures systematic tracking of all project work, from epic planning through story completion. This workflow integrates with all APM personas to maintain accurate, real-time project status and progress tracking.
+The backlog workflow in Coherence APM Framework v4.2.0 ensures systematic tracking of all project work through the `project_docs/backlog/backlog.md` integration. This workflow works with all 11 specialized personas and uses unified context engineering to maintain accurate, real-time project status and progress tracking.
 
 ## 🎯 Backlog Management Philosophy
 
 ### Core Principles
-1. **Single Source of Truth**: backlog.md is the authoritative project status
-2. **Continuous Updates**: Status reflects real-time work progress
-3. **Acceptance Criteria Driven**: Stories completed only when all criteria met
-4. **Transparent Progress**: All stakeholders can see current project status
-5. **Data-Driven Decisions**: Velocity and progress metrics guide planning
+1. **Single Source of Truth**: `project_docs/backlog/backlog.md` is the authoritative project status
+2. **Unified Context Updates**: Status updated through session notes and persona workflows
+3. **Command-Driven Management**: Use actual 67 commands for backlog operations
+4. **Voice-Enhanced Tracking**: Audio notifications confirm backlog updates
+5. **Session-Based Progress**: All updates captured in `.apm/session_notes/` directory
+6. **Persona-Specific Responsibilities**: Each of the 11 personas has defined backlog roles
 
 ### Backlog Hierarchy
 ```
@@ -108,14 +109,36 @@ The backlog workflow ensures systematic tracking of all project work, from epic 
 - **Risk Items**: [High-risk stories or dependencies]
 ```
 
+## 🚀 Coherence Backlog Management Commands
+
+### Available Backlog Commands
+
+#### Core Backlog Commands
+- **`/po`** - Product Owner for backlog prioritization and management
+- **`/planning-groom`** - Structured backlog grooming and refinement
+- **`/planning-epic`** - Epic creation and management
+- **`/planning-stories`** - Individual story creation and management
+- **`/user-stories`** - User story development and formatting
+- **`/prioritization`** - Story and epic prioritization
+
+#### Parallel Backlog Commands (Coordinated Operations)
+- **`/parallel-planning-stories`** - Batch story creation with unified context
+- **`/parallel-planning-checklist`** - Coordinated verification of backlog items
+- **`/parallel-qa-acceptance-criteria`** - Quality validation of acceptance criteria
+
+#### Supporting Commands
+- **`/planning-validation`** - Validation of backlog items and criteria
+- **`/planning-checklist`** - Systematic verification of backlog quality
+- **`/sm`** - Scrum Master for sprint and story coordination
+
 ### Backlog Update Triggers
 
-**🔴 MANDATORY UPDATES - Update backlog.md immediately when:**
-- ✅ Story status changes (Ready → In Progress → Done)
-- ✅ Acceptance criteria are completed (check off individual criteria)  
-- ✅ Epic progress updates (story completion affects epic progress)
-- ✅ Sprint assignments or capacity changes
-- ✅ Dependencies discovered, resolved, or changed
+**🔴 MANDATORY UPDATES - Update `project_docs/backlog/backlog.md` immediately when:**
+- ✅ Story status changes using `/po` or `/planning-groom`
+- ✅ Acceptance criteria completed using `/parallel-qa-acceptance-criteria`  
+- ✅ Epic progress updates using `/planning-epic`
+- ✅ Sprint assignments using `/sm` persona
+- ✅ Dependencies discovered using session notes documentation
 - ✅ Story points estimates updated
 - ✅ Blockers identified or resolved
 - ✅ Any work item creation, modification, or deletion

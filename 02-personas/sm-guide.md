@@ -3,6 +3,8 @@
 **Persona**: Scrum Master (SM) - Sprint Coordination & Story Management Expert  
 **Command**: `/sm`  
 **Voice Script**: `speakSm.sh`  
+**Voice Character**: Joe (configurable via TTS providers)
+**TTS Providers**: Piper, ElevenLabs, Discord, System TTS
 **Specialization**: Sprint Management, Story Creation, Process Optimization, Team Facilitation
 
 ---

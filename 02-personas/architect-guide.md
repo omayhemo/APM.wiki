@@ -3,6 +3,8 @@
 **Persona**: System Architect - Architecture & Technology Expert  
 **Command**: `/architect`  
 **Voice Script**: `speakArchitect.sh`  
+**Voice Character**: Ryan (configurable via TTS providers)
+**TTS Providers**: Piper, ElevenLabs, Discord, System TTS
 **Specialization**: System Architecture, Technology Selection, Design Patterns, Scalability Planning
 
 ---

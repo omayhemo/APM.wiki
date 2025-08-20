@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document outlines the standard software development lifecycle using the APM framework, from initial requirements gathering through deployment and maintenance.
+This document outlines the standard software development lifecycle using the Coherence APM Framework v4.2.0, utilizing the actual 67 available commands and 11 specialized personas for unified context engineering.
 
 ## 🔄 Complete Project Lifecycle
 
@@ -10,14 +10,15 @@ This document outlines the standard software development lifecycle using the APM
 
 #### 1.1 Requirements Gathering
 ```
-/ap → Project analysis → /analyst → Requirements discovery
+/coherence → Project analysis → /analyst → Requirements discovery
 ```
 
 **Process:**
-1. **Launch AP Orchestrator**: `/ap` for project coordination
+1. **Launch Coherence Orchestrator**: `/coherence` for unified context engineering
 2. **Business Analysis**: `/analyst` to gather and document requirements
-3. **Stakeholder Review**: `/stakeholder-review` for requirement validation
-4. **Requirements Documentation**: Create comprehensive requirements.md
+3. **Requirements Planning**: `/planning-requirements` for structured requirement gathering
+4. **Stakeholder Review**: `/planning-stakeholder-review` for requirement validation
+5. **Research Prompt**: `/research-prompt` for deep analysis when needed
 
 **Deliverables:**
 - ✅ Requirements document with acceptance criteria
@@ -33,8 +34,9 @@ This document outlines the standard software development lifecycle using the APM
 **Process:**
 1. **System Architecture**: `/architect` for technical design
 2. **Design Architecture**: `/design-architect` for user experience
-3. **Architecture Review**: `/parallel-architecture` for comprehensive validation
-4. **Technology Stack**: Finalize frameworks, databases, deployment strategy
+3. **Architecture Planning**: `/planning-architecture` for structured design process
+4. **Frontend Architecture**: `/frontend-architecture` for UI/UX technical planning
+5. **Technology Stack**: Document decisions using session notes
 
 **Deliverables:**
 - ✅ System architecture diagrams
@@ -49,10 +51,11 @@ This document outlines the standard software development lifecycle using the APM
 ```
 
 **Process:**
-1. **Project Management**: `/pm` for timeline and resource planning
-2. **Product Ownership**: `/po` for backlog creation and prioritization
-3. **Sprint Planning**: Break down features into manageable sprints
-4. **Capacity Planning**: Allocate resources and set realistic timelines
+1. **Product Requirements**: `/planning-prd` for comprehensive product requirements
+2. **Product Management**: `/pm` for timeline and resource planning
+3. **Product Ownership**: `/po` for backlog creation and prioritization
+4. **Epic Creation**: `/planning-epic` for high-level feature planning
+5. **Project Brief**: `/planning-project-brief` for project overview documentation
 
 **Deliverables:**
 - ✅ Project timeline with milestones
@@ -64,14 +67,15 @@ This document outlines the standard software development lifecycle using the APM
 
 #### 2.1 Sprint Setup & Story Grooming
 ```
-/po → Backlog grooming → /groom → Story refinement
+/po → Backlog grooming → /planning-groom → Story refinement
 ```
 
 **Weekly Process:**
-1. **Backlog Grooming**: `/groom` for story refinement
-2. **Story Estimation**: Size stories with story points
-3. **Acceptance Criteria**: Define clear completion criteria
-4. **Sprint Planning**: Assign stories to sprints based on capacity
+1. **Backlog Grooming**: `/planning-groom` for story refinement
+2. **Story Creation**: `/planning-stories` or `/user-stories` for story development
+3. **Acceptance Criteria**: `/qa-acceptance-criteria` for clear completion criteria
+4. **Sprint Planning**: `/sm` for sprint coordination and story assignment
+5. **Validation Planning**: `/planning-validation` for acceptance criteria verification
 
 **Success Criteria:**
 - ✅ All stories have clear acceptance criteria
@@ -81,30 +85,33 @@ This document outlines the standard software development lifecycle using the APM
 
 #### 2.2 Parallel Development Execution
 ```
-/parallel-sprint → Multiple dev streams → /parallel-test-plan → Quality assurance
+/parallel-planning-stories → Story creation → /dev → Implementation → /parallel-qa-acceptance-criteria
 ```
 
-**High-Performance Development:**
-1. **Parallel Sprint Launch**: `/parallel-sprint` for 4-6x speedup
-2. **Multiple Dev Streams**: Frontend, Backend, Database work in parallel
-3. **Continuous Integration**: Regular code integration and testing
-4. **Quality Gates**: Automated testing at each integration point
+**Coordinated Development:**
+1. **Parallel Story Planning**: `/parallel-planning-stories` for batch story creation
+2. **Development Work**: `/dev` or `/developer` for implementation
+3. **Quality Framework**: `/parallel-qa-framework` for comprehensive testing setup
+4. **Continuous Integration**: Regular code integration and testing
+5. **Next Story Planning**: `/parallel-next-story` for sprint continuation
 
-**Performance Targets:**
-- 🚀 **4-6x Development Speedup** with parallel execution
-- 🚀 **Zero Integration Conflicts** with intelligent dependency management
-- 🚀 **Continuous Quality** with parallel testing streams
+**Coordination Benefits:**
+- 🚀 **Unified Context**: Consistent story development across parallel work streams
+- 🚀 **Quality Integration**: Coordinated QA processes with parallel execution
+- 🚀 **Session Continuity**: Persistent context in .apm/session_notes/ directory
 
 #### 2.3 Quality Assurance & Testing
 ```
-/qa-framework → Comprehensive testing → /qa-predict → Risk assessment
+/qa → Quality planning → /parallel-qa-framework → Test execution → /test-strategy
 ```
 
 **QA Process:**
-1. **Test Framework**: `/qa-framework` for comprehensive test coverage
-2. **Predictive Testing**: `/qa-predict` for ML-powered test optimization
-3. **Security Testing**: `/security-scan` for vulnerability assessment
-4. **Performance Testing**: Load testing and optimization
+1. **Quality Assurance**: `/qa` for quality planning and coordination
+2. **QA Framework**: `/parallel-qa-framework` for comprehensive test setup
+3. **Test Strategy**: `/test-strategy` for structured testing approach
+4. **Test Planning**: `/test-plan` for detailed test case development
+5. **Quality Review**: `/qa-quality-review` for test result validation
+6. **Automation Planning**: `/qa-automation-plan` for test automation strategy
 
 **Quality Metrics:**
 - ✅ 90%+ test coverage
@@ -246,29 +253,35 @@ Production deployment → Monitoring setup → Support handoff
 
 ## 🛠️ Tools & Commands Summary
 
-### Essential APM Commands for Each Phase
+### Essential Coherence Commands for Each Phase
 
 **Planning Phase:**
-- `/ap` - Project coordination
+- `/coherence` - Unified context engineering coordination
 - `/analyst` - Requirements gathering
 - `/architect` - System design
 - `/pm` - Project planning
+- `/planning-requirements` - Structured requirements gathering
+- `/planning-prd` - Product requirements documentation
 
 **Development Phase:**
-- `/parallel-sprint` - High-performance development
-- `/dev` - Individual development work
-- `/qa-framework` - Comprehensive testing
-- `/groom` - Backlog management
+- `/parallel-planning-stories` - Batch story creation
+- `/dev` or `/developer` - Individual development work
+- `/parallel-qa-framework` - Comprehensive testing setup
+- `/planning-groom` - Backlog management
+- `/user-stories` - Story development
 
-**Deployment Phase:**
-- `/parallel-validation` - End-to-end testing
-- `/security-scan` - Security validation
-- `/monitor-tests` - Deployment monitoring
+**Quality Assurance Phase:**
+- `/qa` - Quality coordination
+- `/test-strategy` - Testing approach
+- `/test-plan` - Detailed test planning
+- `/parallel-regression-suite` - Comprehensive testing
+- `/qa-quality-review` - Quality validation
 
 **Support Phase:**
-- `/qa-anomaly` - Issue detection
-- `/parallel-course-correction` - Rapid problem resolution
+- `/qa` - Issue detection and analysis
+- `/course-correction` - Problem resolution
 - `/analyst` - Post-launch analysis
+- `/monitor-tests` - System monitoring
 
 ## 📚 Related Workflows
 

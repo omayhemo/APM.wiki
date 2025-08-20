@@ -1,139 +1,158 @@
-# APM Architecture Diagrams & Technical Specifications
+# Coherence APM Framework v4.2.0 - Architecture Diagrams & Technical Specifications
 
-System architecture diagrams, data flow visualizations, and technical explanations for the Agentic Persona Mapping (APM) framework.
+System architecture diagrams, data flow visualizations, and technical explanations for the Coherence - Agentic Persona Mapping (APM) framework.
 
 ## 📋 Table of Contents
 
-1. [System Architecture Overview](#system-architecture-overview)
-2. [Native Sub-Agent Architecture](#native-sub-agent-architecture)
-3. [Persona Activation Flow](#persona-activation-flow)
-4. [Session Management Architecture](#session-management-architecture)
-5. [Parallel Execution Architecture](#parallel-execution-architecture)
-6. [QA Framework Architecture](#qa-framework-architecture)
-7. [Integration Architecture](#integration-architecture)
-8. [Data Flow Diagrams](#data-flow-diagrams)
+1. [Coherence Framework Architecture](#coherence-framework-architecture)
+2. [Unified Context Engineering](#unified-context-engineering)
+3. [Slash Command Interface](#slash-command-interface)
+4. [Enhanced TTS Audio Architecture](#enhanced-tts-audio-architecture)
+5. [Native Sub-Agent Integration](#native-sub-agent-integration)
+6. [Orchestrated Intelligence Flow](#orchestrated-intelligence-flow)
+7. [Directory Structure Integration](#directory-structure-integration)
+8. [Performance Architecture](#performance-architecture)
 
 ---
 
-## 🏗️ System Architecture Overview
+## 🏗️ Coherence Framework Architecture
 
-### High-Level Architecture Diagram
+### High-Level Architecture Diagram (v4.2.0)
 
 ```mermaid
 graph TB
     subgraph "User Interface Layer"
-        CLI[Claude Code CLI]
-        USER[User Commands]
+        CLI[Claude Code CLI with Slash Commands]
+        USER[User: coherence, /ap, /qa-framework]
     end
 
-    subgraph "APM Framework Core"
-        ORCH[AP Orchestrator]
-        CMD[Command Router]
-        SESS[Session Manager]
-        VOICE[Voice System]
+    subgraph "Coherence Orchestration Core"
+        COHERENCE[Coherence Orchestrator]
+        CONTEXT[Unified Context Engineering]
+        CMD[67 Slash Command Router]
+        COORD[Intelligent Agent Coordination]
     end
 
-    subgraph "Persona Layer"
-        DEV[Developer Agent]
-        ARCH[Architect Agent]
-        QA[QA Agent]
+    subgraph "Specialized Agent Layer (11 Personas)"
+        ANALYST[Business Analyst]
+        ARCH[System Architect]
+        DEV[Developer]
         PM[Project Manager]
         PO[Product Owner]
+        QA[QA Engineer]
         SM[Scrum Master]
-        ANA[Analyst Agent]
         DA[Design Architect]
+        ORCH_AGENT[Orchestrator Agent]
+        DEV_ALIAS[Dev (alias)]
+        AP_LEGACY[AP (legacy alias)]
     end
 
-    subgraph "Execution Layer"
-        NSA[Native Sub-Agents]
-        PAR[Parallel Coordinator]
-        DEP[Dependency Manager]
+    subgraph "Enhanced TTS Audio System"
+        TTS[Unified TTS Manager]
+        VOICE_SCRIPTS[Voice Scripts (.apm/agents/voice/)]
+        PROVIDERS[TTS Providers (Discord, ElevenLabs, Piper, System)]
+        PLATFORM[Cross-Platform Support]
     end
 
-    subgraph "Integration Layer"
-        HOOKS[Hook System]
-        MCP[MCP Plopdock]
-        GIT[Git Integration]
-        CI[CI/CD Integration]
+    subgraph "Native Sub-Agent Integration"
+        NSA[Claude Code Native Sub-Agents]
+        PARALLEL[Parallel Execution Engine]
+        DEPENDENCY[Intelligent Dependency Management]
     end
 
-    subgraph "Data Layer"
-        CONFIG[Configuration]
-        SESSIONS[Session Notes]
-        BACKLOG[Project Backlog]
-        RULES[Behavioral Rules]
+    subgraph "Directory Structure Integration"
+        APM_DIR[.apm/ Directory]
+        CLAUDE_DIR[.claude/ Directory]
+        HOOKS[Integration Hooks]
+        OUTPUT_STYLES[Output Styles]
+    end
+
+    subgraph "Data & Configuration Layer"
+        CONFIG[APM Configuration]
+        SESSIONS[Session Management]
+        SCRIPTS[TTS & Utility Scripts]
+        DOCS[Documentation & Reports]
     end
 
     USER --> CLI
     CLI --> CMD
-    CMD --> ORCH
-    ORCH --> SESS
-    ORCH --> VOICE
+    CMD --> COHERENCE
+    COHERENCE --> CONTEXT
+    COHERENCE --> COORD
     
-    ORCH --> DEV
-    ORCH --> ARCH
-    ORCH --> QA
-    ORCH --> PM
-    ORCH --> PO
-    ORCH --> SM
-    ORCH --> ANA
-    ORCH --> DA
+    COORD --> ANALYST
+    COORD --> ARCH
+    COORD --> DEV
+    COORD --> PM
+    COORD --> PO
+    COORD --> QA
+    COORD --> SM
+    COORD --> DA
+    COORD --> ORCH_AGENT
+    
+    COHERENCE --> TTS
+    TTS --> VOICE_SCRIPTS
+    TTS --> PROVIDERS
+    TTS --> PLATFORM
 
     DEV --> NSA
     ARCH --> NSA
     QA --> NSA
     PM --> NSA
+    NSA --> PARALLEL
+    PARALLEL --> DEPENDENCY
 
-    NSA --> PAR
-    PAR --> DEP
+    CMD --> APM_DIR
+    CMD --> CLAUDE_DIR
+    CLAUDE_DIR --> HOOKS
+    CLAUDE_DIR --> OUTPUT_STYLES
 
-    CMD --> HOOKS
-    HOOKS --> MCP
-    HOOKS --> GIT
-    HOOKS --> CI
+    COHERENCE --> CONFIG
+    COHERENCE --> SESSIONS
+    TTS --> SCRIPTS
+    COORD --> DOCS
 
-    SESS --> SESSIONS
-    ORCH --> CONFIG
-    ORCH --> BACKLOG
-    ORCH --> RULES
-
-    style ORCH fill:#ff9900,stroke:#333,stroke-width:4px
+    style COHERENCE fill:#ff6600,stroke:#333,stroke-width:4px
+    style CONTEXT fill:#9933cc,stroke:#333,stroke-width:4px
+    style TTS fill:#3366ff,stroke:#333,stroke-width:4px
     style NSA fill:#00cc66,stroke:#333,stroke-width:4px
-    style PAR fill:#0066cc,stroke:#333,stroke-width:4px
 ```
 
-### Architecture Layers
+### Coherence Framework Layers (v4.2.0)
 
 #### 1. User Interface Layer
-- **Claude Code CLI**: Primary interface for user interaction
-- **Command Recognition**: Interprets user commands and routes to appropriate handlers
+- **Claude Code CLI with Slash Commands**: Primary interface supporting 67 slash commands
+- **Coherence Activation**: Primary activation via `coherence` command with legacy aliases
+- **Command Recognition**: Unified slash command system with intelligent routing
 
-#### 2. APM Framework Core
-- **AP Orchestrator**: Central coordination and delegation engine
-- **Command Router**: Routes commands to appropriate persona or system function
-- **Session Manager**: Handles session lifecycle and context preservation
-- **Voice System**: Provides audio feedback and notifications
+#### 2. Coherence Orchestration Core
+- **Coherence Orchestrator**: Central intelligence coordination with unified context engineering
+- **67 Slash Command Router**: Comprehensive command interface for all workflows
+- **Unified Context Engineering**: Enhanced information flow and context sharing
+- **Intelligent Agent Coordination**: Advanced coordination between specialized personas
 
-#### 3. Persona Layer
-- **9 Specialized Agents**: Each with distinct capabilities and responsibilities
-- **Dynamic Activation**: On-demand persona instantiation based on user commands
-- **Context Preservation**: Maintains persona-specific knowledge and state
+#### 3. Specialized Agent Layer (11 Personas)
+- **11 Specialized Personas**: Complete team coverage with orchestrated intelligence
+- **Enhanced Context Sharing**: Improved information flow between personas
+- **Dynamic Activation**: On-demand persona instantiation with context preservation
+- **Orchestrated Intelligence**: Coordinated responses with unified context
 
-#### 4. Execution Layer
-- **Native Sub-Agents**: Claude Code's native parallel execution system
-- **Parallel Coordinator**: Manages concurrent agent execution
-- **Dependency Manager**: Resolves conflicts and ensures proper execution order
+#### 4. Enhanced TTS Audio System
+- **Unified TTS Manager**: Centralized voice notification system
+- **Cross-Platform Support**: Linux, macOS, Windows, WSL compatibility
+- **Multiple TTS Providers**: Discord, ElevenLabs, Piper, System TTS integration
+- **Voice Script Management**: Persona-specific voice notifications
 
-#### 5. Integration Layer
-- **Hook System**: Integration points with Claude Code lifecycle
-- **MCP Plopdock**: Development server management
-- **External Integrations**: Git, CI/CD, and third-party tool connections
+#### 5. Native Sub-Agent Integration
+- **Claude Code Native Sub-Agents**: Direct integration with Claude Code's native system
+- **Parallel Execution Engine**: 4-8x performance improvements
+- **Intelligent Dependency Management**: Advanced coordination and conflict resolution
 
-#### 6. Data Layer
-- **Configuration Files**: System and persona configurations
-- **Session Notes**: Historical context and decision tracking
-- **Project Backlog**: Centralized work item tracking
-- **Behavioral Rules**: Persona behavior and workflow rules
+#### 6. Directory Structure Integration
+- **Dual Directory System**: `.apm/` and `.claude/` separation of concerns
+- **Integration Hooks**: Pre/post tool use hooks and notifications
+- **Output Styles**: Custom formatting and orchestrator output styles
+- **Template System**: Unified template and configuration management
 
 ---
 
@@ -928,6 +947,8 @@ graph LR
 
 ---
 
-**Architecture Documentation Version**: {{PROJECT_VERSION}}  
-**Last Updated**: {{CURRENT_DATE}}  
-**Diagrams**: 15 comprehensive architecture diagrams
+**Architecture Documentation Version**: v4.2.0 "Enhanced TTS Audio Experience"  
+**Last Updated**: August 19, 2025  
+**Framework**: Coherence - Agentic Persona Mapping  
+**Architecture**: Native Sub-Agent with Unified Context Engineering  
+**Diagrams**: 15+ comprehensive architecture diagrams updated for v4.2.0

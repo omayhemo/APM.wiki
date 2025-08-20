@@ -117,7 +117,7 @@ Open Claude Code and test core commands:
 **Manual Test:**
 ```bash
 # Check TTS configuration
-cat {{PROJECT_ROOT}}/.apm/config/tts-config.yaml
+ls .apm/agents/scripts/tts-manager.sh
 ```
 
 **Audio Test:**
@@ -267,7 +267,7 @@ Run this test to validate optimal performance:
 time /parallel-qa-framework
 ```
 
-**Expected Results (APM v4.0.0):**
+**Expected Results (APM v4.2.0):**
 - **Native Execution**: 4-8x faster than v3.x
 - **Memory Efficiency**: 60% less RAM usage
 - **Concurrent Agents**: 2-4 agents running simultaneously

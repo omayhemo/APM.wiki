@@ -1,61 +1,65 @@
-# APM Configuration Schema Reference
+# Coherence APM Framework v4.2.0 - Configuration Schema Reference
 
-Comprehensive JSON schemas and configuration specifications for the Agentic Persona Mapping (APM) framework.
+Comprehensive configuration schemas and specifications for the Coherence - Agentic Persona Mapping (APM) framework.
 
 ## 📋 Table of Contents
 
-1. [Core Configuration Schemas](#core-configuration-schemas)
-2. [Persona Configuration](#persona-configuration)
-3. [Hook System Configuration](#hook-system-configuration)
-4. [Voice Notification Configuration](#voice-notification-configuration)
-5. [Session Management Configuration](#session-management-configuration)
-6. [Parallel Execution Configuration](#parallel-execution-configuration)
+1. [Coherence Framework Configuration](#coherence-framework-configuration)
+2. [Enhanced TTS Audio Configuration](#enhanced-tts-audio-configuration)
+3. [Slash Command Interface Configuration](#slash-command-interface-configuration)
+4. [Unified Context Engineering Configuration](#unified-context-engineering-configuration)
+5. [Native Sub-Agent Integration](#native-sub-agent-integration)
+6. [Directory Structure Configuration](#directory-structure-configuration)
 7. [Claude Code Integration](#claude-code-integration)
 8. [Validation Rules](#validation-rules)
 
 ---
 
-## 🏗️ Core Configuration Schemas
+## 🏗️ Coherence Framework Configuration
 
-### APM System Configuration
+### Core Coherence Configuration
 
-**File**: `{{APM_ROOT}}/config/apm-config.json`
+**File**: `.apm/config/coherence-config.json`
 
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "APM System Configuration",
+  "title": "Coherence APM Framework Configuration",
   "type": "object",
   "properties": {
     "version": {
       "type": "string",
-      "pattern": "^\\d+\\.\\d+\\.\\d+$",
-      "description": "APM framework version (semantic versioning)"
+      "pattern": "^4\\.2\\.\\d+$",
+      "description": "Coherence framework version v4.2.x"
     },
-    "system": {
+    "coherence": {
       "type": "object",
       "properties": {
-        "execution_mode": {
+        "orchestration_mode": {
           "type": "string",
-          "enum": ["native_subagents", "legacy_task"],
-          "default": "native_subagents",
-          "description": "Execution architecture mode"
+          "enum": ["unified_context", "legacy_isolated"],
+          "default": "unified_context",
+          "description": "Coherence orchestration mode"
         },
-        "performance_mode": {
-          "type": "string",
-          "enum": ["optimal", "compatibility", "debug"],
-          "default": "optimal",
-          "description": "Performance optimization level"
+        "context_engineering": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable unified context engineering"
         },
-        "max_parallel_agents": {
+        "intelligent_coordination": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable intelligent agent coordination"
+        },
+        "specialized_personas": {
           "type": "integer",
           "minimum": 1,
           "maximum": 16,
-          "default": 8,
-          "description": "Maximum number of parallel sub-agents"
+          "default": 11,
+          "description": "Number of specialized personas"
         }
       },
-      "required": ["execution_mode"]
+      "required": ["orchestration_mode"]
     },
     "paths": {
       "type": "object",
@@ -550,32 +554,40 @@ Each hook script can have its own configuration:
 
 ---
 
-## 🔊 Voice Notification Configuration
+## 🔊 Enhanced TTS Audio Configuration
 
-### Voice System Configuration
+### Unified TTS System Configuration
 
-**File**: `{{APM_ROOT}}/config/voice-config.json`
+**File**: `.apm/config/tts-config.json`
 
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "APM Voice Notification Configuration",
+  "title": "Coherence Enhanced TTS Audio Configuration",
   "type": "object",
   "properties": {
-    "voice_system": {
+    "tts_system": {
       "type": "object",
       "properties": {
         "enabled": {"type": "boolean", "default": true},
-        "platform": {
-          "type": "string",
-          "enum": ["linux", "macos", "windows", "wsl"],
-          "description": "Target platform for voice scripts"
+        "unified_manager": {"type": "boolean", "default": true},
+        "cross_platform": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["linux", "macos", "windows", "wsl"]
+          },
+          "default": ["linux", "macos", "windows", "wsl"],
+          "description": "Supported platforms"
         },
-        "voice_engine": {
-          "type": "string",
-          "enum": ["espeak", "say", "powershell", "auto"],
-          "default": "auto",
-          "description": "Text-to-speech engine"
+        "providers": {
+          "type": "object",
+          "properties": {
+            "discord": {"type": "boolean", "default": false},
+            "elevenlabs": {"type": "boolean", "default": false},
+            "piper": {"type": "boolean", "default": true},
+            "system": {"type": "boolean", "default": true}
+          }
         },
         "timeout": {
           "type": "integer",
@@ -1055,6 +1067,7 @@ APM validates all configuration files during startup:
 
 ---
 
-**Configuration Schema Version**: {{PROJECT_VERSION}}  
-**Last Updated**: {{CURRENT_DATE}}  
-**Total Schemas**: 12 comprehensive configuration schemas
+**Configuration Schema Version**: v4.2.0 "Enhanced TTS Audio Experience"  
+**Last Updated**: August 19, 2025  
+**Framework**: Coherence - Agentic Persona Mapping  
+**Total Schemas**: 12+ comprehensive configuration schemas for v4.2.0

@@ -1,4 +1,4 @@
-# Existing Project Migration to APM Framework
+# Existing Project Migration to Coherence APM Framework v4.2.0
 
 ## 📋 Project Overview
 
@@ -6,7 +6,7 @@
 - **Project Name**: Legacy ERP System → ModernERP with APM
 - **Original System**: Laravel 8 + Vue.js 2 monolith (3 years old)
 - **Target Users**: 200+ internal employees across 5 departments
-- **Migration Goals**: Modernize codebase, improve performance, implement APM workflows
+- **Migration Goals**: Modernize codebase, improve performance, implement Coherence APM workflows with unified context engineering
 - **Timeline**: 1-2 weeks migration + 3-4 weeks enhancement (40-80 hours total effort)
 
 ### Current System Analysis
@@ -19,7 +19,7 @@
 ### Migration Targets
 - **New Backend**: Laravel 10 with API-first architecture
 - **New Frontend**: Vue.js 3 with Composition API and TypeScript
-- **APM Integration**: Full persona-based development workflow
+- **Coherence Integration**: Full persona-based development workflow with orchestrated intelligence
 - **Performance**: 70% improvement in page load times
 - **Quality**: 95%+ test coverage with comprehensive QA framework
 
@@ -28,34 +28,35 @@
 - ✅ <2 hours system downtime
 - ✅ All existing functionality preserved
 - ✅ 70% performance improvement
-- ✅ APM framework fully operational
-- ✅ Team trained on APM workflows
+- ✅ Coherence APM framework fully operational with unified context engineering
+- ✅ Team trained on Coherence workflows with orchestrated intelligence
 - ✅ 95%+ user satisfaction with new system
 
-## 🚀 Complete APM Migration Workflow
+## 🚀 Complete Coherence Migration Workflow
 
 ### Phase 1: Discovery & Migration Planning (Days 1-2)
 
-#### 1.1 AP Orchestrator & System Analysis
+#### 1.1 Coherence Orchestrator & System Analysis
 ```bash
 # User input
-/ap
+/coherence
 
 # Claude Response (with voice notification)
-[Voice: "AP Orchestrator activated. Initializing legacy system migration analysis..."]
+[Voice: "Coherence Orchestrator activated. Initializing legacy system migration analysis with unified context engineering..."]
 
 ✅ Session note created: 2025-01-15-08-00-00-ModernERP-Migration-Init.md
-✅ Migration-specific APM configuration loaded
-✅ Analysis and migration personas activated
+✅ Migration-specific Coherence configuration loaded with unified context engineering
+✅ Analysis and migration personas activated with orchestrated intelligence
+✅ All 67 commands available for comprehensive migration analysis
 
-🎯 **AP Orchestrator - Legacy Migration Mode**
+🎯 **Coherence Orchestrator - Legacy Migration Mode**
 
 Migration complexity: **High**
 Legacy system analysis: **Required**
-Recommended approach: **Phased Migration with APM Integration**
+Recommended approach: **Phased Migration with Coherence Integration**
 Estimated timeline: **5-6 weeks total**
 
-Initiating comprehensive legacy system analysis and migration planning...
+Initiating comprehensive legacy system analysis and migration planning with seamless coordination...
 ```
 
 #### 1.2 Legacy System Analysis
@@ -152,7 +153,7 @@ Using parallel migration planning with 7 native sub-agents:
 #### 2.1 Parallel Migration Development
 ```bash
 # User input
-/parallel-sprint
+/implementation-sprint
 
 # Claude Response (with voice notifications)
 [Voice: "Launching parallel migration development. Initializing 8 specialized native sub-agents for system migration."]
@@ -361,7 +362,7 @@ Week 2 Results: ✅ 100% migration complete, ready for production deployment
 #### 4.2 Parallel Enhancement Development
 ```bash
 # User input
-/parallel-sprint
+/implementation-sprint
 
 # Claude Response (with voice notifications)
 [Voice: "Launching enhancement development with full APM orchestration."]

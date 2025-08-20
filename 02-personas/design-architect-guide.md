@@ -3,6 +3,8 @@
 **Persona**: Design Architect - UI/UX & Frontend Architecture Expert  
 **Command**: `/design-architect`  
 **Voice Script**: `speakDesignArchitect.sh`  
+**Voice Character**: Kusal (configurable via TTS providers)
+**TTS Providers**: Piper, ElevenLabs, Discord, System TTS
 **Specialization**: UI/UX Design, Frontend Architecture, Design Systems, Component Libraries
 
 ---

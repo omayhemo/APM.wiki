@@ -1,63 +1,67 @@
 # APM Environment Variables Configuration Guide
 
-This guide provides comprehensive documentation for all environment variables used in the Agentic Persona Mapping (APM) framework.
+This guide provides comprehensive documentation for all environment variables used in the Coherence APM Framework v4.2.0.
 
 ## Environment Variable Overview
 
-APM supports environment variables through multiple mechanisms:
+Coherence APM supports environment variables through:
 
 1. **System Environment Variables**: Set in your shell or system configuration
-2. **`.env` Files**: Local environment files in APM root directory
-3. **Settings.json**: JSON-based configuration with environment variable references
-4. **Claude Code Integration**: Variables that affect Claude Code behavior
+2. **TTS Configuration**: Variables controlling text-to-speech behavior
+3. **Voice Notifications**: Variables controlling audio feedback
+4. **Debug Settings**: Variables for troubleshooting and development
 
-## Core Framework Variables
+## Core TTS Variables
 
-### APM_ROOT
-**Description**: Root directory path for APM installation  
-**Default**: Auto-detected during installation  
-**Example**: `/home/user/project/.apm`  
-**Usage**: Used by all APM components to locate configuration files, personas, and resources  
-
-```bash
-export APM_ROOT="/path/to/project/.apm"
-```
-
-### PROJECT_ROOT
-**Description**: Root directory of the project using APM  
-**Default**: Auto-detected as parent of APM_ROOT  
-**Example**: `/home/user/project`  
-**Usage**: Referenced in templates and path resolution  
+### TTS_PROVIDER
+**Description**: Text-to-speech provider selection  
+**Values**: `system`, `piper`, `elevenlabs`, `discord`, `none`  
+**Default**: `system`  
+**Usage**: Determines which TTS provider voice scripts use  
 
 ```bash
-export PROJECT_ROOT="/path/to/project"
+# Use system default TTS (macOS say, Linux espeak)
+export TTS_PROVIDER="system"
+
+# Use Piper neural TTS
+export TTS_PROVIDER="piper"
+
+# Use ElevenLabs cloud TTS
+export TTS_PROVIDER="elevenlabs"
+
+# Disable TTS
+export TTS_PROVIDER="none"
 ```
 
-### INSTALLER_ROOT
-**Description**: Directory containing APM installer and templates  
-**Default**: Auto-detected relative to installation location  
-**Example**: `/home/user/project/installer`  
-**Usage**: Used for persona generation and template processing  
+### TTS_VOICE_SPEED
+**Description**: Speech rate control  
+**Values**: `0.5` to `2.0` (decimal)  
+**Default**: `1.0`  
+**Usage**: Controls speaking speed for voice notifications  
 
 ```bash
-export INSTALLER_ROOT="/path/to/project/installer"
+# Slower speech
+export TTS_VOICE_SPEED="0.8"
+
+# Faster speech
+export TTS_VOICE_SPEED="1.5"
 ```
 
-## Feature Control Variables
-
-### APM_ENVIRONMENT
-**Description**: Deployment environment designation  
-**Values**: `development`, `staging`, `production`  
-**Default**: `development`  
-**Usage**: Controls logging levels, debug features, and performance optimizations  
+### TTS_VOICE_VOLUME
+**Description**: Audio volume level  
+**Values**: `0.0` to `1.0` (decimal)  
+**Default**: `0.8`  
+**Usage**: Controls volume of voice notifications  
 
 ```bash
-# Development environment with debug features
-export APM_ENVIRONMENT="development"
+# Quieter notifications
+export TTS_VOICE_VOLUME="0.5"
 
-# Production environment with optimized performance
-export APM_ENVIRONMENT="production"
+# Louder notifications
+export TTS_VOICE_VOLUME="1.0"
 ```
+
+## Voice Control Variables
 
 ### VOICE_NOTIFICATIONS_ENABLED
 **Description**: Global toggle for voice notification system  
@@ -73,125 +77,64 @@ export VOICE_NOTIFICATIONS_ENABLED="true"
 export VOICE_NOTIFICATIONS_ENABLED="false"
 ```
 
-### PARALLEL_EXECUTION_ENABLED
-**Description**: Enable native sub-agent parallel execution  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Controls whether APM uses native sub-agents for parallel commands  
-
-```bash
-# Enable parallel execution (recommended)
-export PARALLEL_EXECUTION_ENABLED="true"
-
-# Disable for sequential operation
-export PARALLEL_EXECUTION_ENABLED="false"
-```
-
-### DEBUG_LOGGING_ENABLED
-**Description**: Enable detailed debug logging  
+### APM_DEBUG
+**Description**: Enable debug mode for troubleshooting  
 **Values**: `true`, `false`  
 **Default**: `false`  
-**Usage**: Controls verbosity of APM logging output  
+**Usage**: Controls debug output from APM components  
 
 ```bash
-# Enable debug logging
-export DEBUG_LOGGING_ENABLED="true"
+# Enable debug mode
+export APM_DEBUG="true"
+
+# Disable debug mode
+export APM_DEBUG="false"
 ```
 
-## Voice System Variables
+## ElevenLabs TTS Variables (Optional)
 
-### VOICE_ENGINE
-**Description**: Text-to-speech engine selection  
-**Values**: `system`, `espeak`, `festival`, `custom`  
-**Default**: `system`  
-**Usage**: Determines which TTS engine voice scripts use  
+### ELEVENLABS_API_KEY
+**Description**: API key for ElevenLabs TTS service  
+**Values**: Your ElevenLabs API key  
+**Default**: None (required for ElevenLabs provider)  
+**Usage**: Enables ElevenLabs cloud TTS functionality  
 
 ```bash
-# Use system default TTS
-export VOICE_ENGINE="system"
-
-# Use espeak on Linux
-export VOICE_ENGINE="espeak"
+export ELEVENLABS_API_KEY="your_api_key_here"
+export TTS_PROVIDER="elevenlabs"
 ```
 
-### VOICE_SPEED
-**Description**: Speech rate multiplier  
-**Values**: `0.5` to `2.0` (decimal)  
-**Default**: `1.0`  
-**Usage**: Controls speaking speed for voice notifications  
+### ELEVENLABS_VOICE_ID
+**Description**: Voice ID for ElevenLabs TTS  
+**Values**: ElevenLabs voice ID  
+**Default**: Default voice  
+**Usage**: Selects specific voice for ElevenLabs TTS  
 
 ```bash
-# Slower speech
-export VOICE_SPEED="0.8"
-
-# Faster speech
-export VOICE_SPEED="1.3"
+export ELEVENLABS_VOICE_ID="voice_id_here"
 ```
 
-### VOICE_VOLUME
-**Description**: Audio volume level  
-**Values**: `0.0` to `1.0` (decimal)  
-**Default**: `0.8`  
-**Usage**: Controls volume of voice notifications  
+## Piper TTS Variables (Optional)
+
+### PIPER_VOICE_MODEL
+**Description**: Piper voice model selection  
+**Values**: Piper voice model name  
+**Default**: Default Piper voice  
+**Usage**: Selects voice model for Piper TTS  
 
 ```bash
-# Quieter notifications
-export VOICE_VOLUME="0.5"
-
-# Louder notifications
-export VOICE_VOLUME="1.0"
+export PIPER_VOICE_MODEL="en_US-lessac-medium"
+export TTS_PROVIDER="piper"
 ```
 
-### VOICE_PERSONA_DIFFERENTIATION
-**Description**: Use different voices for different personas  
-**Values**: `true`, `false`  
-**Default**: `false`  
-**Usage**: Enables persona-specific voice characteristics  
+### PIPER_MODEL_PATH
+**Description**: Path to Piper voice models  
+**Values**: Directory path  
+**Default**: System default  
+**Usage**: Specifies location of Piper voice models  
 
 ```bash
-export VOICE_PERSONA_DIFFERENTIATION="true"
-```
-
-## Session Management Variables
-
-### AUTO_ARCHIVE_ENABLED
-**Description**: Automatically archive completed sessions  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Controls automatic session archival  
-
-```bash
-export AUTO_ARCHIVE_ENABLED="true"
-```
-
-### SESSION_BACKUP_ENABLED
-**Description**: Create backups of session notes  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Enables session note backup functionality  
-
-```bash
-export SESSION_BACKUP_ENABLED="true"
-```
-
-### MAX_SESSION_HISTORY
-**Description**: Maximum number of session notes to retain  
-**Values**: Positive integer  
-**Default**: `50`  
-**Usage**: Controls session history cleanup  
-
-```bash
-export MAX_SESSION_HISTORY="100"
-```
-
-### SESSION_TIMEOUT_HOURS
-**Description**: Hours after which sessions are considered inactive  
-**Values**: Positive integer  
-**Default**: `8`  
-**Usage**: Used for session cleanup and archival decisions  
-
-```bash
-export SESSION_TIMEOUT_HOURS="12"
+export PIPER_MODEL_PATH="/path/to/piper/models"
 ```
 
 ## Development Integration Variables
@@ -226,132 +169,83 @@ export MCP_DEBUG_PORT="3001"
 export AUTO_DETECT_SERVERS="true"
 ```
 
-## Persona System Variables
 
-### PERSONA_AUTO_REGENERATE
-**Description**: Automatically regenerate persona templates  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Controls automatic template regeneration after persona definition changes  
+## Discord TTS Variables (Optional)
+
+### DISCORD_BOT_TOKEN
+**Description**: Discord bot token for TTS integration  
+**Values**: Your Discord bot token  
+**Default**: None (required for Discord provider)  
+**Usage**: Enables Discord TTS functionality  
 
 ```bash
-export PERSONA_AUTO_REGENERATE="false"
+export DISCORD_BOT_TOKEN="your_bot_token_here"
+export TTS_PROVIDER="discord"
 ```
 
-### MAX_CONCURRENT_AGENTS
-**Description**: Maximum number of concurrent native sub-agents  
-**Values**: Positive integer (1-8 recommended)  
-**Default**: `4`  
-**Usage**: Controls parallel execution concurrency  
+### DISCORD_CHANNEL_ID  
+**Description**: Discord channel ID for TTS output  
+**Values**: Discord channel ID  
+**Default**: None  
+**Usage**: Specifies channel for Discord TTS messages  
 
 ```bash
-export MAX_CONCURRENT_AGENTS="6"
+export DISCORD_CHANNEL_ID="your_channel_id_here"
 ```
 
-### COORDINATION_TIMEOUT_SECONDS
-**Description**: Timeout for parallel agent coordination  
-**Values**: Positive integer (seconds)  
-**Default**: `300`  
-**Usage**: Maximum time to wait for parallel agent coordination  
+## Quick Setup Examples
 
+### Basic Configuration
 ```bash
-export COORDINATION_TIMEOUT_SECONDS="600"
+# Enable voice notifications with system TTS
+export VOICE_NOTIFICATIONS_ENABLED="true"
+export TTS_PROVIDER="system"
+export TTS_VOICE_SPEED="1.0"
+export TTS_VOICE_VOLUME="0.8"
 ```
 
-## Claude Code Integration Variables
-
-### HOOK_PRE_TOOL_USE_ENABLED
-**Description**: Enable pre-tool-use hooks  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Enables APM pre-processing of Claude Code tool usage  
-
+### Silent Operation
 ```bash
-export HOOK_PRE_TOOL_USE_ENABLED="true"
+# Disable all voice notifications
+export VOICE_NOTIFICATIONS_ENABLED="false"
+export TTS_PROVIDER="none"
 ```
 
-### HOOK_POST_TOOL_USE_ENABLED
-**Description**: Enable post-tool-use hooks  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Enables APM post-processing of Claude Code tool results  
-
+### ElevenLabs Setup
 ```bash
-export HOOK_POST_TOOL_USE_ENABLED="true"
+# Use ElevenLabs cloud TTS
+export VOICE_NOTIFICATIONS_ENABLED="true"
+export TTS_PROVIDER="elevenlabs"
+export ELEVENLABS_API_KEY="your_api_key_here"
+export TTS_VOICE_SPEED="1.0"
 ```
 
-### HOOK_USER_PROMPT_SUBMIT_ENABLED
-**Description**: Enable user prompt submission hooks  
-**Values**: `true`, `false`  
-**Default**: `false`  
-**Usage**: Enables automatic prompt enhancement (v3.3.0+)  
-
+### Development Mode
 ```bash
-export HOOK_USER_PROMPT_SUBMIT_ENABLED="true"
+# Enable debug output
+export APM_DEBUG="true"
+export VOICE_NOTIFICATIONS_ENABLED="true"
+export TTS_PROVIDER="system"
 ```
 
-### PROMPT_APPEND_TEXT
-**Description**: Text to append to all user prompts  
-**Values**: Any string  
-**Default**: Empty  
-**Usage**: Automatically appends context to user prompts  
+## Environment Configuration Files
 
+### Shell Configuration
+Add to `~/.bashrc` or `~/.zshrc`:
 ```bash
-export PROMPT_APPEND_TEXT="[Remember: Update backlog.md after story work]"
+# Coherence APM Configuration
+export VOICE_NOTIFICATIONS_ENABLED="true"
+export TTS_PROVIDER="system"
+export TTS_VOICE_SPEED="1.0"
 ```
 
-## Performance and Resource Variables
-
-### ENABLE_PERFORMANCE_MONITORING
-**Description**: Enable performance metrics collection  
-**Values**: `true`, `false`  
-**Default**: `false`  
-**Usage**: Collects timing and resource usage metrics  
-
+### Project-Specific Configuration
+Create `.env` file in project root:
 ```bash
-export ENABLE_PERFORMANCE_MONITORING="true"
-```
-
-### MEMORY_LIMIT_MB
-**Description**: Memory limit for APM operations  
-**Values**: Positive integer (MB)  
-**Default**: `1024`  
-**Usage**: Controls memory usage limits  
-
-```bash
-export MEMORY_LIMIT_MB="2048"
-```
-
-### CACHE_ENABLED
-**Description**: Enable APM caching systems  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Enables persona and template caching  
-
-```bash
-export CACHE_ENABLED="true"
-```
-
-## Security Variables
-
-### APM_SECURITY_MODE
-**Description**: Security mode for APM operations  
-**Values**: `strict`, `standard`, `permissive`  
-**Default**: `standard`  
-**Usage**: Controls security checks and validations  
-
-```bash
-export APM_SECURITY_MODE="strict"
-```
-
-### DISABLE_REMOTE_TEMPLATES
-**Description**: Disable remote template loading  
-**Values**: `true`, `false`  
-**Default**: `true`  
-**Usage**: Security feature to prevent remote template execution  
-
-```bash
-export DISABLE_REMOTE_TEMPLATES="true"
+# Project-specific APM settings
+TTS_PROVIDER=system
+TTS_VOICE_SPEED=1.2
+VOICE_NOTIFICATIONS_ENABLED=true
 ```
 
 ## Environment Variable Configuration Methods

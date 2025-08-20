@@ -1,51 +1,64 @@
-# APM Reference Documentation
+# Coherence APM Framework v4.2.0 - Reference Documentation
 
-This directory contains comprehensive technical reference documentation for the Agentic Persona Mapping (APM) framework.
+This directory contains comprehensive technical reference documentation for the Coherence - Agentic Persona Mapping (APM) framework.
 
 ## 📚 Reference Documentation Index
 
 ### Core References
-- **[API Reference](api-reference.md)** - Complete API documentation with endpoints, schemas, and examples
-- **[Template Variables](template-variables.md)** - Comprehensive list of all template variables and their usage
-- **[File Structure](file-structure.md)** - Complete directory and file organization reference
-- **[Configuration Schema](configuration-schema.md)** - JSON schemas for all configuration files
+- **[API Reference](api-reference.md)** - Complete slash command interface with 67 available commands
+- **[Template Variables](template-variables.md)** - Template variables for installation and configuration
+- **[File Structure](file-structure.md)** - Actual .apm/ and .claude/ directory organization
+- **[Configuration Schema](configuration-schema.md)** - Configuration options and schemas
 
 ### Technical References
-- **[Architecture Diagrams](architecture-diagrams.md)** - System architecture diagrams and technical explanations
-- **[Glossary](glossary.md)** - Comprehensive APM terminology and definitions
-- **[Version History](version-history.md)** - Version history, changelog, and migration guides
+- **[Architecture Diagrams](architecture-diagrams.md)** - Current framework architecture and native sub-agent design
+- **[Glossary](glossary.md)** - APM terminology and definitions
+- **[Version History](version-history.md)** - Version history including v4.2.0 current release
 
-## 🎯 Purpose
+## 🎯 Framework Overview (v4.2.0)
 
-This reference documentation provides:
-- **Complete Technical Specifications** for all APM components
-- **API Contracts** and interface definitions
-- **Schema Definitions** for configuration and data structures
-- **Architecture Documentation** with diagrams and flow charts
-- **Migration Procedures** for version upgrades
-- **Comprehensive Glossary** of APM terminology
+Coherence APM provides:
+- **11 Specialized Personas** with unified context engineering
+- **67 Slash Commands** for comprehensive development workflows
+- **Native Sub-Agent Architecture** with 4-8x performance improvements
+- **Unified Installation Structure** with .apm/ and .claude/ directories
+- **Enhanced TTS Audio Experience** with cross-platform voice notifications
+
+## 🏗️ System Architecture
+
+### Installation Structure
+- **`.apm/`** - Core APM framework with agents, scripts, and configurations
+- **`.claude/`** - Claude Code integration with commands, hooks, and output styles
+- **Unified Context** - Orchestrated intelligence across all personas
+
+### Core Capabilities
+- **Coherence Orchestrator** - Central coordination with intelligent delegation
+- **Specialized Agents** - Analyst, PM, Architect, Developer, QA, SM, and more
+- **Session Management** - Intelligent context preservation and handoffs
+- **Parallel Execution** - Native sub-agent coordination with dependency management
 
 ## 🔧 For Developers
 
-If you're extending or customizing APM:
-1. Start with [Architecture Diagrams](architecture-diagrams.md) to understand system design
-2. Review [API Reference](api-reference.md) for integration points
-3. Check [Configuration Schema](configuration-schema.md) for customization options
-4. Use [Template Variables](template-variables.md) for template development
+System integration and customization:
+1. Start with [Architecture Diagrams](architecture-diagrams.md) for current native sub-agent design
+2. Review [API Reference](api-reference.md) for 67 available slash commands
+3. Check [File Structure](file-structure.md) for actual .apm/ and .claude/ organization
+4. Use [Configuration Schema](configuration-schema.md) for environment setup
 
 ## 📋 For System Administrators
 
-For deployment and configuration:
-1. Reference [File Structure](file-structure.md) for system organization
-2. Use [Configuration Schema](configuration-schema.md) for environment setup
-3. Follow [Version History](version-history.md) for upgrade procedures
+Deployment and operation:
+1. Reference [File Structure](file-structure.md) for complete directory layout
+2. Follow [Version History](version-history.md) for v4.2.0 upgrade procedures
+3. Use [Configuration Schema](configuration-schema.md) for system configuration
 
-## 🔍 Quick Reference
+## 🔍 Quick Reference (v4.2.0)
 
-- **Project Version**: {{PROJECT_VERSION}}
-- **Last Updated**: {{CURRENT_DATE}}
-- **APM Root Path**: {{APM_ROOT}}
-- **Documentation Path**: {{PROJECT_DOCS_PATH}}
+- **Framework Version**: v4.2.0 "Enhanced TTS Audio Experience"
+- **Total Commands**: 67 slash commands available
+- **Personas**: 11 specialized agents with orchestrated intelligence
+- **Architecture**: Native sub-agent with unified context engineering
+- **Performance**: 4-8x improvement over previous versions
 
 ## 📖 Related Documentation
 

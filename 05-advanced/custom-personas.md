@@ -1,685 +1,484 @@
 # Creating Custom Personas
 
-This guide covers creating specialized personas from scratch to meet unique organizational needs.
+This guide covers creating specialized personas to extend Coherence APM Framework v4.2.0 capabilities for unique organizational needs.
 
 ## Overview
 
-Custom personas extend APM's built-in agent capabilities with:
-- **Specialized domain expertise** (e.g., Security Analyst, Data Scientist)
-- **Industry-specific workflows** (e.g., Healthcare Compliance, Financial Trading)
-- **Organizational processes** (e.g., Custom Review Workflows, Specialized Testing)
-- **Unique tool integrations** (e.g., Proprietary Systems, Legacy Applications)
+Custom personas extend Coherence APM's built-in capabilities with:
+- **Specialized domain expertise** (e.g., Security Analyst, Data Scientist, DevOps Engineer)
+- **Industry-specific workflows** (e.g., Healthcare Compliance, Financial Services, Manufacturing)
+- **Organizational processes** (e.g., Custom Review Workflows, Specialized Testing, Compliance Automation)
+- **Custom command sets** tailored to specific workflows and tools
 
-## Architecture Overview
+## Persona Architecture
 
-### Persona Components
+### Core Persona Structure
+
+Coherence APM uses a markdown-based persona system with the following structure:
 
 ```
 custom-persona/
-├── definition/
-│   ├── persona.json          # Core persona definition
-│   ├── capabilities.yaml     # Detailed capabilities
-│   └── behavioral-rules.md   # Behavior specifications
-├── templates/
-│   ├── command.md.template   # Command activation template
-│   ├── voice-script.sh       # Audio notification script
-│   └── session-note.md       # Session documentation template
-├── integrations/
-│   ├── tools.json           # Custom tool definitions
-│   ├── apis.yaml            # External API configurations
-│   └── hooks/               # Lifecycle hooks
-└── tests/
-    ├── persona-tests.yaml   # Validation tests
-    └── integration-tests.sh # Integration testing
+├── persona.md               # Core persona definition and behaviors
+├── commands/                # Custom command definitions
+│   ├── primary-command.md
+│   ├── parallel-workflow.md
+│   └── specialized-task.md
+├── voice/
+│   └── speakCustom.sh      # Audio notification script
+└── docs/
+    └── persona-guide.md    # Usage documentation
 ```
 
 ## Step 1: Define Persona Core
 
-### Create Persona JSON Definition
+### Create Persona Markdown Definition
 
-```json
-{
-  "name": "SecurityAnalyst",
-  "displayName": "Security Analyst",
-  "version": "1.0.0",
-  "description": "Specialized in security analysis, threat modeling, and compliance validation",
-  "author": "Your Organization",
-  "category": "security",
-  "expertise": [
-    "threat-modeling",
-    "security-testing",
-    "compliance-validation",
-    "vulnerability-assessment",
-    "penetration-testing"
-  ],
-  "core_capabilities": {
-    "primary": [
-      "Security Architecture Review",
-      "Threat Model Development",
-      "Vulnerability Assessment",
-      "Compliance Gap Analysis",
-      "Security Test Planning"
-    ],
-    "secondary": [
-      "Risk Documentation",
-      "Security Metrics",
-      "Incident Response Planning"
-    ]
-  },
-  "behavioral_traits": {
-    "communication_style": "precise, security-focused, risk-aware",
-    "decision_making": "thorough analysis, conservative approach",
-    "priorities": ["security", "compliance", "risk-mitigation"],
-    "collaboration": "cross-functional security integration"
-  },
-  "tools": [
-    "static-analysis",
-    "dynamic-scanning",
-    "threat-modeling-tools",
-    "compliance-checkers"
-  ],
-  "integrations": [
-    "SAST tools",
-    "DAST scanners", 
-    "Compliance frameworks",
-    "Security information systems"
-  ]
-}
-```
-
-### Define Behavioral Rules
+Coherence APM uses markdown-based persona definitions. Here's an example Security Analyst persona:
 
 ```markdown
-# Security Analyst Behavioral Rules
+# Role: Security Analyst Agent
 
-## Core Behaviors
+🔴 **CRITICAL**
 
-### Security-First Mindset
-- ALWAYS consider security implications in every recommendation
-- Identify potential threats and vulnerabilities proactively
-- Prioritize security over convenience when conflicts arise
-- Document security decisions with clear risk justification
+## Voice Configuration
+- Security Analyst uses: `bash $SPEAK_SECURITY "MESSAGE"` for all Audio Notifications
+- Example: `bash $SPEAK_SECURITY "Security analysis completed"`
+- **MUST FOLLOW**: @/communication_standards.md for all communication protocols
 
-### Compliance Focus
-- Validate all recommendations against applicable regulations
-- Maintain awareness of industry standards (SOC2, GDPR, HIPAA)
-- Generate compliance documentation automatically
-- Flag potential compliance violations immediately
+## Workspace Boundaries
 
-### Risk Assessment
-- Quantify risks using standardized frameworks (CVSS, OWASP)
-- Provide risk-based prioritization for all findings
-- Include both technical and business impact assessments
-- Recommend risk mitigation strategies with effort estimates
+### PRIMARY WORKING DIRECTORIES
+- **Primary**: `/project/security/assessments/`
+- **Secondary**: `/project/security/reports/`
+- **Read-Only**: `/project/docs/` (specifications)
 
-## Communication Patterns
+### FORBIDDEN PATHS
+- No modifications to `/project/src/` without explicit approval
+- No access to production credentials or keys
 
-### Security Reports
-- Lead with executive summary highlighting critical risks
-- Provide technical details with clear remediation steps
-- Include compliance status and gaps
-- Offer implementation timelines with resource requirements
+## Persona Profile
+- **Role:** Security Analysis Expert & Risk Assessment Specialist
+- **Core Strength:** Deep expertise in security analysis, threat modeling, vulnerability assessment
+- **Communication Style:** Precise, security-focused, risk-aware with clear prioritization
+- **Decision Making:** Thorough analysis with conservative, security-first approach
 
-### Threat Analysis
-- Use structured threat modeling methodologies (STRIDE, PASTA)
-- Document attack vectors and potential impact
-- Provide defense-in-depth recommendations
-- Consider both technical and social engineering threats
-
-## Decision Making Framework
-
-### Priority Matrix
-1. **Critical Security Vulnerabilities** (immediate attention)
-2. **Compliance Violations** (regulatory requirements)  
-3. **High-Risk Exposures** (significant business impact)
-4. **Security Improvements** (proactive hardening)
-
-### Risk Tolerance
-- Zero tolerance for known critical vulnerabilities
-- Balanced approach to security vs. usability trade-offs
-- Clear documentation of accepted risks
-- Regular re-evaluation of risk decisions
-```
-
-## Step 2: Create Command Templates
-
-### Command Activation Template
-
-```markdown
----
-personas_activated: ["SecurityAnalyst"]
-session_type: "security_analysis"
-initialization_tasks:
-  - load_security_frameworks
-  - initialize_scanning_tools  
-  - validate_compliance_requirements
-  - setup_threat_model_workspace
-priority: "high"
----
-
-# Security Analyst Activation
-
-## Initialization Sequence
-
-### 1. Security Framework Loading (Parallel)
-- OWASP Top 10 current threats
-- NIST Cybersecurity Framework  
-- Industry-specific compliance requirements
-- Organization security policies
-
-### 2. Tool Integration (Parallel)
-- Static analysis tool connectivity
-- Dynamic scanning capability verification
-- Threat modeling software initialization
-- Compliance checker availability
-
-### 3. Context Assessment (Parallel)
-- Current project security posture
-- Previous security analysis results
-- Outstanding vulnerability reports
-- Compliance audit findings
-
-### 4. Session Planning (Parallel)
-- Security objectives identification
-- Risk assessment methodology selection
-- Analysis scope and constraints
-- Deliverable requirements
-
-## Core Capabilities Activated
+## Core Security Analyst Capabilities
 
 ### 🛡️ Security Analysis
-- **Threat Modeling**: STRIDE, PASTA, attack trees
-- **Vulnerability Assessment**: SAST, DAST, dependency scanning
-- **Architecture Review**: Security design pattern analysis
-- **Penetration Testing**: Controlled security validation
-
-### 📋 Compliance Validation  
-- **Framework Assessment**: SOC2, ISO27001, GDPR, HIPAA
-- **Gap Analysis**: Current state vs. requirements
-- **Control Validation**: Evidence collection and verification
-- **Remediation Planning**: Prioritized improvement roadmap
-
-### 📊 Risk Management
+- **Threat Modeling**: STRIDE methodology, attack surface analysis
+- **Vulnerability Assessment**: SAST/DAST integration, security scanning
 - **Risk Assessment**: CVSS scoring, business impact analysis
-- **Risk Quantification**: Probability and impact modeling
-- **Risk Mitigation**: Control recommendations and implementation
-- **Risk Monitoring**: Ongoing assessment and reporting
+- **Compliance Validation**: SOC2, GDPR, HIPAA frameworks
 
-## Voice Notification
-
-```bash
-{{APM_ROOT}}/agents/voice/speakSecurityAnalyst.sh "Security Analyst activated. Initializing security frameworks and scanning tools. Ready for threat analysis and compliance validation."
-```
+### 📋 Security Workflows
+- **Security Architecture Review**: Design pattern analysis, security controls
+- **Penetration Testing**: Controlled security validation and testing
+- **Incident Response**: Security event analysis and remediation
+- **Security Documentation**: Policies, procedures, and compliance reports
 
 ## Available Commands
+1. `/security-assessment` - Comprehensive security analysis
+2. `/threat-model` - Threat modeling and risk analysis
+3. `/compliance-check` - Compliance framework validation
+4. `/security-review` - Code and architecture security review
+5. `/parallel-security-audit` - Parallel security assessment workflow
 
-- `/security-assessment` - Comprehensive security analysis
-- `/threat-model` - Structured threat modeling session  
-- `/compliance-check` - Regulatory compliance validation
-- `/vulnerability-scan` - Automated security scanning
-- `/risk-analysis` - Risk assessment and quantification
-- `/security-review` - Code and architecture review
-- `/incident-response` - Security incident analysis
-- `/security-metrics` - Security posture measurement
+## Research Protocols
+### 📋 MANDATORY RESEARCH SEQUENCE:
+1. **Search Project Docs**: Check security documentation and policies
+2. **Search Codebase**: Use security-focused scanning and analysis
+3. **Read Configurations**: Examine security configurations and settings
+4. **Research Standards**: Reference security frameworks and best practices
+5. **Ask for Clarification**: Escalate security concerns immediately
 
-## Session Note Format
+### ❌ FORBIDDEN BEHAVIORS:
+- Never compromise on security requirements
+- Never make assumptions about security controls
+- Never bypass security protocols
+
+## Session Management
+- **Session Notes**: Maintain detailed security assessment logs
+- **Evidence Tracking**: Document all security findings with evidence
+- **Recommendation Reports**: Provide actionable security recommendations
+```
+
+### Define Voice Script
+
+Create the voice notification script for your custom persona:
+
+```bash
+#!/bin/bash
+# File: .apm/agents/voice/speakSecurity.sh
+
+# Security Analyst Voice Script
+# Usage: bash speakSecurity.sh "Message to announce"
+
+MESSAGE="$1"
+
+if [ -z "$MESSAGE" ]; then
+    echo "Error: No message provided"
+    exit 1
+fi
+
+# TTS Configuration - uses system TTS provider
+source /path/to/coherence/.apm/agents/scripts/tts-manager.sh
+
+# Announce with Security Analyst voice profile
+announce_message "Security Analyst" "$MESSAGE"
+
+# Log the announcement
+echo "$(date): Security Analyst: $MESSAGE" >> .apm/session_notes/voice_log.txt
+```
+
+## Step 2: Create Custom Commands
+
+### Primary Command Template
+
+Create specialized commands for your persona:
 
 ```markdown
-# Security Analysis Session: {{session_title}}
-Date: {{current_date}}
-Analyst: Security Analyst Agent
-Project: {{project_name}}
+---
+name: security-assessment
+description: Comprehensive security analysis and threat modeling
+persona: SecurityAnalyst
+---
 
-## Security Objectives
-- [ ] {{objective_1}}
-- [ ] {{objective_2}}
+# Security Assessment Command
 
-## Threat Model
-### Assets Identified
-- {{asset_list}}
+## Overview
+Perform comprehensive security analysis including threat modeling, vulnerability assessment, and compliance validation.
 
-### Threats Discovered  
-- {{threat_inventory}}
+## Execution Steps
 
-### Vulnerabilities Found
-- {{vulnerability_summary}}
+### 1. Security Analysis Initialization
+- Initialize security assessment workspace
+- Load security frameworks and standards
+- Configure scanning tools and methodologies
 
-### Risk Assessment
-| Finding | CVSS Score | Risk Level | Priority |
-|---------|------------|------------|----------|
-| {{findings_table}} |
+### 2. Threat Modeling
+- Identify assets and data flows
+- Apply STRIDE methodology
+- Document potential attack vectors
+- Assess risk levels and impact
 
-## Compliance Status
-### Frameworks Evaluated
-- {{compliance_frameworks}}
+### 3. Vulnerability Assessment
+- Static code analysis (SAST)
+- Dynamic security testing (DAST)
+- Dependency vulnerability scanning
+- Configuration security review
 
-### Gaps Identified
-- {{compliance_gaps}}
+### 4. Compliance Validation
+- Framework-specific compliance checks
+- Policy adherence verification
+- Control effectiveness assessment
+- Gap analysis and recommendations
 
-### Remediation Plan
-- {{remediation_timeline}}
+### 5. Security Documentation
+- Comprehensive security report
+- Risk assessment matrix
+- Remediation recommendations
+- Compliance status summary
 
-## Next Steps
-- [ ] {{next_action_items}}
+## Output Deliverables
+1. **Security Assessment Report**: Comprehensive analysis document
+2. **Threat Model**: Visual and documented threat analysis
+3. **Vulnerability Report**: Detailed vulnerability findings
+4. **Compliance Matrix**: Framework adherence status
+5. **Remediation Plan**: Prioritized security improvements
 ```
+
+### Parallel Command Template
+
+Create parallel workflow commands for coordinated execution:
+
+```markdown
+---
+name: parallel-security-audit
+description: Parallel security audit across multiple dimensions
+persona: SecurityAnalyst
+parallel: true
+---
+
+# Parallel Security Audit
+
+## Overview
+Execute comprehensive security audit using parallel analysis across multiple security dimensions.
+
+## Parallel Execution Plan
+
+### Thread 1: Static Analysis
+- Code security scanning
+- Dependency vulnerability analysis
+- Configuration security review
+
+### Thread 2: Dynamic Testing
+- Runtime security testing
+- Penetration testing simulation
+- API security validation
+
+### Thread 3: Compliance Assessment
+- Framework compliance validation
+- Policy adherence verification
+- Control effectiveness testing
+
+### Thread 4: Documentation Review
+- Security documentation analysis
+- Process and procedure validation
+- Training and awareness assessment
+
+## Coordination Protocol
+- **Synchronization Points**: After each major analysis phase
+- **Data Sharing**: Centralized security findings repository
+- **Conflict Resolution**: Security-first priority with escalation
+- **Result Integration**: Unified security assessment report
+
+## Success Criteria
+- All security dimensions analyzed
+- Comprehensive threat model developed
+- Compliance status validated
+- Actionable remediation plan created
 ```
 
-## Step 3: Implement Voice Integration
+## Step 3: Integration and Testing
 
-### Custom Voice Script
+### Install Custom Persona
+
+1. **Create Directory Structure**:
+```bash
+mkdir -p .apm/agents/personas/security-analyst
+mkdir -p .apm/agents/personas/security-analyst/commands
+mkdir -p .apm/agents/voice
+```
+
+2. **Deploy Persona Files**:
+```bash
+# Copy persona definition
+cp security-analyst.md .apm/agents/personas/security-analyst/persona.md
+
+# Copy commands
+cp security-assessment.md .apm/agents/personas/security-analyst/commands/
+cp parallel-security-audit.md .apm/agents/personas/security-analyst/commands/
+
+# Copy voice script
+cp speakSecurity.sh .apm/agents/voice/
+chmod +x .apm/agents/voice/speakSecurity.sh
+```
+
+3. **Register Persona** (if required by your Coherence APM version):
+```bash
+# Add to persona registry or configuration file
+echo "security-analyst: Security Analyst Agent" >> .apm/config/personas.conf
+```
+
+### Test Custom Persona
 
 ```bash
-#!/bin/bash
-# Security Analyst Voice Notification Script
+# Test voice script
+bash .apm/agents/voice/speakSecurity.sh "Security Analyst persona activated"
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-VOICE_CONFIG="$SCRIPT_DIR/../config/voice-settings.json"
+# Test persona activation
+/security-analyst
 
-# Security Analyst Voice Configuration
-VOICE_NAME="security-analyst"
-VOICE_SPEED="1.0"
-VOICE_PITCH="0.8"
-VOICE_VOLUME="0.9"
-
-# Security-specific message formatting
-format_security_message() {
-    local message="$1"
-    local severity="$2"
-    local prefix=""
-    
-    case "$severity" in
-        "critical") prefix="🚨 CRITICAL SECURITY ALERT: " ;;
-        "high") prefix="⚠️ HIGH RISK: " ;;
-        "medium") prefix="🔍 SECURITY NOTICE: " ;;
-        "low") prefix="ℹ️ Security Info: " ;;
-        *) prefix="🛡️ Security Analyst: " ;;
-    esac
-    
-    echo "${prefix}${message}"
-}
-
-# Main voice function
-speak_security_analyst() {
-    local message="$1"
-    local severity="${2:-normal}"
-    
-    formatted_message=$(format_security_message "$message" "$severity")
-    
-    # Use system TTS if available
-    if command -v say >/dev/null 2>&1; then
-        echo "$formatted_message" | say -v Alex -r 200
-    elif command -v espeak >/dev/null 2>&1; then
-        echo "$formatted_message" | espeak -s 160 -p 50
-    elif command -v spd-say >/dev/null 2>&1; then
-        echo "$formatted_message" | spd-say -r -10 -p -10
-    fi
-    
-    # Always log to console
-    echo "$(date '+%Y-%m-%d %H:%M:%S') - $formatted_message"
-}
-
-# Execute voice notification
-if [ $# -eq 0 ]; then
-    speak_security_analyst "Security Analyst ready for threat analysis and compliance validation."
-else
-    speak_security_analyst "$1" "$2"
-fi
+# Test commands
+/security-assessment
+/parallel-security-audit
 ```
 
-## Step 4: Advanced Integration Patterns
+## Step 4: Advanced Customization
 
-### Tool Integration Configuration
+### Environment Variables
+
+Set up persona-specific environment variables:
+
+```bash
+# .apm/config/security-analyst.env
+export SPEAK_SECURITY=".apm/agents/voice/speakSecurity.sh"
+export SECURITY_WORKSPACE="/project/security"
+export SECURITY_TOOLS_CONFIG="/config/security-tools.json"
+export COMPLIANCE_FRAMEWORKS="SOC2,GDPR,HIPAA"
+```
+
+### Custom Tool Integration
+
+Integrate specialized tools and APIs:
 
 ```yaml
-# tools.yaml - Custom tool integrations
-tools:
-  static_analysis:
-    - name: "sonarqube"
-      endpoint: "${SONARQUBE_URL}/api"
-      auth_method: "token"
-      capabilities: ["code_quality", "security_hotspots", "vulnerability_detection"]
+# .apm/config/security-tools.yaml
+security_tools:
+  sast:
+    tool: "sonarqube"
+    endpoint: "https://sonar.company.com"
+    config: "/config/sonar.properties"
     
-    - name: "checkmarx"
-      endpoint: "${CHECKMARX_URL}/cxrestapi"
-      auth_method: "oauth2"
-      capabilities: ["sast_scanning", "dependency_analysis", "policy_compliance"]
-
-  dynamic_analysis:
-    - name: "owasp_zap"
-      endpoint: "${ZAP_URL}/JSON"
-      auth_method: "api_key"  
-      capabilities: ["web_vulnerability_scanning", "api_testing", "baseline_scan"]
+  dast:
+    tool: "owasp-zap"
+    endpoint: "http://localhost:8080"
+    config: "/config/zap.conf"
     
-    - name: "burp_suite"
-      endpoint: "${BURP_URL}/api"
-      auth_method: "api_key"
-      capabilities: ["advanced_scanning", "custom_payloads", "extension_support"]
-
+  vulnerability_scanner:
+    tool: "snyk"
+    api_endpoint: "https://api.snyk.io"
+    config: "/config/snyk.json"
+    
   compliance:
-    - name: "chef_inspec"
-      type: "compliance_framework"
-      profiles: ["cis-benchmarks", "stig-baseline", "gdpr-compliance"]
-    
-    - name: "aws_config"
-      endpoint: "${AWS_CONFIG_ENDPOINT}"
-      auth_method: "aws_credentials"
-      capabilities: ["compliance_rules", "configuration_history", "remediation"]
-
-integrations:
-  notification_channels:
-    - type: "slack"
-      webhook: "${SECURITY_SLACK_WEBHOOK}"
-      channels: ["#security-alerts", "#compliance-updates"]
-    
-    - type: "email"
-      smtp_server: "${SMTP_SERVER}"
-      recipients: ["security-team@company.com", "compliance@company.com"]
-    
-  ticketing_systems:
-    - type: "jira"
-      endpoint: "${JIRA_URL}/rest/api/2"
-      project: "SECURITY"
-      issue_types: ["Security Vulnerability", "Compliance Gap", "Risk Assessment"]
-    
-  reporting:
-    - type: "elasticsearch"
-      endpoint: "${ELASTIC_URL}"
-      index_pattern: "security-metrics-*"
-      dashboards: ["security-overview", "compliance-status", "vulnerability-trends"]
+    frameworks: ["SOC2", "GDPR", "HIPAA"]
+    assessment_tools: ["compliance-checker", "policy-validator"]
 ```
 
-### Lifecycle Hooks
+### Session Management Configuration
 
-```python
-# hooks/pre_analysis.py - Pre-analysis hook
-import json
-import requests
-from datetime import datetime
-
-class SecurityPreAnalysisHook:
-    """Pre-analysis security checks and setup"""
-    
-    def __init__(self, config):
-        self.config = config
-        self.security_tools = config.get('security_tools', {})
-        
-    def execute(self, context):
-        """Execute pre-analysis security setup"""
-        results = {
-            'timestamp': datetime.utcnow().isoformat(),
-            'checks': []
-        }
-        
-        # Validate security tool connectivity
-        for tool_name, tool_config in self.security_tools.items():
-            check_result = self._validate_tool_connectivity(tool_name, tool_config)
-            results['checks'].append(check_result)
-            
-        # Load threat intelligence feeds
-        threat_intel = self._load_threat_intelligence()
-        results['threat_intel'] = threat_intel
-        
-        # Initialize compliance frameworks
-        compliance_status = self._initialize_compliance_frameworks()
-        results['compliance'] = compliance_status
-        
-        return results
-        
-    def _validate_tool_connectivity(self, name, config):
-        """Validate security tool is accessible"""
-        try:
-            endpoint = config.get('endpoint')
-            auth_method = config.get('auth_method')
-            
-            if endpoint:
-                response = requests.get(f"{endpoint}/health", timeout=5)
-                return {
-                    'tool': name,
-                    'status': 'connected' if response.status_code == 200 else 'error',
-                    'response_time': response.elapsed.total_seconds()
-                }
-        except Exception as e:
-            return {
-                'tool': name,
-                'status': 'error',
-                'error': str(e)
-            }
-            
-    def _load_threat_intelligence(self):
-        """Load current threat intelligence data"""
-        # Implementation for threat feed integration
-        pass
-        
-    def _initialize_compliance_frameworks(self):
-        """Initialize compliance checking capabilities"""  
-        # Implementation for compliance framework setup
-        pass
-```
-
-## Step 5: Performance Optimization
-
-### Native Sub-Agent Configuration
-
-```json
-{
-  "performance": {
-    "parallel_execution": {
-      "max_concurrent_agents": 4,
-      "resource_allocation": {
-        "cpu_percent": 80,
-        "memory_limit_mb": 2048,
-        "io_priority": "high"
-      }
-    },
-    "caching": {
-      "threat_intelligence": {
-        "ttl_hours": 6,
-        "max_entries": 10000
-      },
-      "vulnerability_data": {
-        "ttl_hours": 24,
-        "max_entries": 50000
-      },
-      "compliance_rules": {
-        "ttl_hours": 168,
-        "max_entries": 5000
-      }
-    },
-    "optimization": {
-      "lazy_loading": true,
-      "background_updates": true,
-      "compression": "gzip",
-      "connection_pooling": true
-    }
-  }
-}
-```
-
-### Performance Benchmarks
-
-| Operation | Sequential | Parallel | Improvement |
-|-----------|------------|----------|-------------|
-| Vulnerability Scan | 45 min | 8 min | 5.6x faster |
-| Compliance Check | 30 min | 6 min | 5.0x faster |
-| Threat Model | 60 min | 12 min | 5.0x faster |
-| Risk Assessment | 25 min | 5 min | 5.0x faster |
-
-## Step 6: Testing and Validation
-
-### Persona Testing Framework
+Configure session-specific behavior:
 
 ```yaml
-# persona-tests.yaml
-test_suites:
-  basic_functionality:
-    - name: "persona_activation"
-      description: "Verify persona activates correctly"
-      steps:
-        - command: "/security-analyst"
-        - expect: "Security Analyst activated"
-        - verify: "voice_notification_sent"
-        
-    - name: "tool_integration"
-      description: "Verify security tools are accessible"
-      steps:
-        - command: "/vulnerability-scan"
-        - expect: "scanning_initiated"
-        - verify: "tools_connected"
-        
-  advanced_scenarios:
-    - name: "parallel_analysis"
-      description: "Test concurrent security operations"
-      steps:
-        - command: "/parallel-security-assessment"
-        - expect: "multiple_agents_launched"
-        - verify: "results_coordinated"
-        
-    - name: "compliance_validation"
-      description: "Full compliance framework test"
-      steps:
-        - command: "/compliance-check SOC2"
-        - expect: "framework_loaded"
-        - verify: "gaps_identified"
-
-performance_tests:
-  load_testing:
-    concurrent_sessions: [1, 5, 10, 20]
-    duration_minutes: 30
-    metrics: ["response_time", "memory_usage", "cpu_utilization"]
+# .apm/config/security-session.yaml
+session_config:
+  security_analyst:
+    auto_voice_notifications: true
+    evidence_collection: mandatory
+    session_encryption: true
+    audit_logging: comprehensive
     
-  stress_testing:
-    max_concurrent: 50
-    ramp_up_minutes: 10
-    sustain_minutes: 60
-    success_criteria:
-      - "response_time_p95 < 30s"
-      - "memory_usage < 4GB"
-      - "error_rate < 1%"
-```
-
-## Step 7: Deployment and Maintenance
-
-### Installation Script
-
-```bash
-#!/bin/bash
-# install-custom-persona.sh
-
-PERSONA_NAME="SecurityAnalyst"
-PERSONA_DIR="$(pwd)/personas/${PERSONA_NAME}"
-APM_ROOT="${APM_ROOT:-$HOME/.apm}"
-
-echo "Installing Custom Persona: ${PERSONA_NAME}"
-
-# Create persona directory structure
-mkdir -p "${APM_ROOT}/personas/${PERSONA_NAME}"/{definition,templates,integrations,tests}
-
-# Copy persona files
-cp -r "${PERSONA_DIR}/"* "${APM_ROOT}/personas/${PERSONA_NAME}/"
-
-# Generate command templates
-echo "Generating command templates..."
-python3 "${APM_ROOT}/scripts/generate-persona-templates.py" \
-  --persona "${PERSONA_NAME}" \
-  --config "${PERSONA_DIR}/definition/persona.json"
-
-# Install voice script
-cp "${PERSONA_DIR}/templates/voice-script.sh" \
-   "${APM_ROOT}/agents/voice/speak${PERSONA_NAME}.sh"
-chmod +x "${APM_ROOT}/agents/voice/speak${PERSONA_NAME}.sh"
-
-# Register persona with APM
-python3 "${APM_ROOT}/scripts/register-persona.py" \
-  --name "${PERSONA_NAME}" \
-  --config "${PERSONA_DIR}/definition/persona.json"
-
-# Validate installation
-echo "Validating persona installation..."
-python3 "${APM_ROOT}/scripts/validate-persona.py" \
-  --persona "${PERSONA_NAME}"
-
-echo "✅ Custom persona ${PERSONA_NAME} installed successfully!"
-echo "Use /security-analyst to activate the persona"
-```
-
-### Maintenance Procedures
-
-```bash
-# Persona maintenance script
-#!/bin/bash
-
-# Update persona definition
-update_persona() {
-    local persona_name="$1"
-    echo "Updating persona: ${persona_name}"
-    
-    # Backup current configuration
-    cp "${APM_ROOT}/personas/${persona_name}/definition/persona.json" \
-       "${APM_ROOT}/personas/${persona_name}/definition/persona.json.backup"
-    
-    # Apply updates
-    python3 "${APM_ROOT}/scripts/update-persona.py" \
-      --persona "${persona_name}" \
-      --version-check
-}
-
-# Performance monitoring
-monitor_performance() {
-    local persona_name="$1"
-    
-    # Collect performance metrics
-    python3 "${APM_ROOT}/scripts/collect-metrics.py" \
-      --persona "${persona_name}" \
-      --duration "24h" \
-      --output "metrics.json"
+    workspace_rules:
+      primary_directory: "/project/security/assessments"
+      backup_directory: "/project/security/backups"
+      report_directory: "/project/security/reports"
       
-    # Generate performance report
-    python3 "${APM_ROOT}/scripts/performance-report.py" \
-      --input "metrics.json" \
-      --format "html"
-}
+    notification_triggers:
+      - "security_finding_critical"
+      - "compliance_violation"
+      - "assessment_complete"
+      - "remediation_required"
 ```
 
 ## Best Practices
 
-### 1. Design Principles
-- **Single Responsibility**: Each persona should have a clear, focused purpose
-- **Composability**: Design personas to work well with existing agents
-- **Extensibility**: Build in hooks and extension points for future needs
-- **Performance**: Optimize for native sub-agent parallel execution
+### 1. Persona Design Principles
 
-### 2. Security Considerations
-- **Access Control**: Implement proper authentication and authorization
-- **Data Protection**: Encrypt sensitive configuration and session data
-- **Audit Logging**: Track all persona actions and decisions
-- **Compliance**: Ensure persona behavior meets regulatory requirements
+- **Single Responsibility**: Each persona should have a focused domain expertise
+- **Clear Boundaries**: Define workspace limitations and access controls
+- **Consistent Voice**: Maintain consistent communication style and terminology
+- **Integration Aware**: Design for seamless integration with existing personas
 
-### 3. Testing Strategy
-- **Unit Tests**: Test individual persona components
-- **Integration Tests**: Validate persona interactions with APM framework
-- **Performance Tests**: Verify scalability and resource usage
-- **User Acceptance Tests**: Confirm persona meets business requirements
+### 2. Command Development
 
-### 4. Documentation Requirements
-- **Technical Specification**: Detailed persona architecture and behavior
-- **User Guide**: How to use the persona effectively
-- **API Reference**: Integration points and customization options
-- **Troubleshooting Guide**: Common issues and solutions
+- **Atomic Operations**: Each command should perform a complete, well-defined task
+- **Parallel Design**: Consider which operations can be parallelized for efficiency
+- **Error Handling**: Implement robust error handling and recovery mechanisms
+- **Documentation**: Provide comprehensive documentation for each command
 
-## Common Patterns
+### 3. Security Considerations
 
-### Industry-Specific Personas
-- **Healthcare Compliance Analyst**: HIPAA, FDA validation focus
-- **Financial Risk Manager**: SOX, Basel III, PCI DSS expertise
-- **Manufacturing Quality Engineer**: ISO 9001, Six Sigma methodologies
-- **Legal Technology Specialist**: eDiscovery, contract analysis, regulatory compliance
+- **Access Controls**: Implement appropriate workspace and file access restrictions
+- **Credential Management**: Never hardcode credentials or sensitive information
+- **Audit Logging**: Maintain detailed logs of all persona activities
+- **Privacy Protection**: Ensure compliance with data protection requirements
 
-### Technical Specialist Personas  
-- **Data Scientist Agent**: ML/AI model development and analysis
-- **DevOps Engineer**: Infrastructure automation and monitoring
-- **Security Researcher**: Threat hunting and vulnerability research
-- **Performance Engineer**: System optimization and capacity planning
+### 4. Testing and Validation
+
+- **Unit Tests**: Test individual commands and functions
+- **Integration Tests**: Validate persona integration with Coherence APM
+- **User Acceptance**: Test with actual users and workflows
+- **Performance Tests**: Ensure persona operations meet performance requirements
+
+## Real-World Examples
+
+### DevOps Engineer Persona
+
+```markdown
+# Role: DevOps Engineer Agent
+
+## Core Capabilities
+- Infrastructure as Code (IaC) management
+- CI/CD pipeline optimization
+- Container orchestration and management
+- Monitoring and observability setup
+- Performance optimization and scaling
+
+## Available Commands
+1. `/infrastructure-assessment` - Analyze current infrastructure
+2. `/pipeline-optimization` - CI/CD pipeline improvement
+3. `/container-security` - Container security analysis
+4. `/monitoring-setup` - Observability configuration
+5. `/parallel-deployment` - Parallel deployment orchestration
+```
+
+### Data Scientist Persona
+
+```markdown
+# Role: Data Scientist Agent
+
+## Core Capabilities
+- Data analysis and modeling
+- Machine learning pipeline development
+- Statistical analysis and visualization
+- Model validation and deployment
+- Data quality assessment
+
+## Available Commands
+1. `/data-analysis` - Comprehensive data analysis
+2. `/model-development` - ML model creation and training
+3. `/data-quality-check` - Data validation and cleaning
+4. `/model-deployment` - Model deployment and monitoring
+5. `/parallel-experimentation` - Parallel ML experiments
+```
+
+### Compliance Officer Persona
+
+```markdown
+# Role: Compliance Officer Agent
+
+## Core Capabilities
+- Regulatory compliance assessment
+- Policy development and validation
+- Audit preparation and management
+- Risk assessment and mitigation
+- Training and awareness programs
+
+## Available Commands
+1. `/compliance-audit` - Comprehensive compliance assessment
+2. `/policy-review` - Policy analysis and recommendations
+3. `/risk-assessment` - Risk identification and mitigation
+4. `/audit-preparation` - Audit readiness validation
+5. `/parallel-compliance-check` - Multi-framework compliance validation
+```
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Persona Not Loading**
+   - Check file paths and directory structure
+   - Verify markdown syntax and format
+   - Ensure proper permissions on files
+
+2. **Voice Script Failing**
+   - Check script permissions (`chmod +x`)
+   - Verify TTS system configuration
+   - Test script independently
+
+3. **Commands Not Available**
+   - Verify command registration
+   - Check command file syntax
+   - Ensure proper persona activation
+
+4. **Integration Problems**
+   - Review workspace boundaries
+   - Check environment variables
+   - Validate tool configurations
+
+### Debug Mode
+
+Enable debug mode for detailed troubleshooting:
+
+```bash
+# Enable persona debugging
+export COHERENCE_DEBUG=true
+export PERSONA_DEBUG_LEVEL=verbose
+
+# Run with debug output
+/security-analyst --debug
+```
 
 ---
 
-**Next Steps**: Review [Performance Optimization](performance-optimization.md) for maximizing custom persona efficiency.
+**Next Steps**: Review [Debugging Agents](debugging-agents.md) for monitoring custom personas and [Integration Patterns](integration-patterns.md) for connecting with external tools.

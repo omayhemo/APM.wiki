@@ -50,86 +50,68 @@ Create or verify `{{APM_ROOT}}/settings.json`:
 }
 ```
 
-### 1.2 Environment Variables (Optional)
+### 1.4 Environment Variables (Optional)
 
-Create `{{APM_ROOT}}/.env` for environment-specific settings:
+Set environment variables for customization:
 
 ```bash
-# APM Framework Configuration
-APM_VERSION=4.0.0
-APM_ENVIRONMENT=development
+# TTS Configuration
+export TTS_PROVIDER="system"  # system, piper, elevenlabs, discord, none
+export TTS_VOICE_SPEED="1.0"
+export TTS_VOICE_VOLUME="0.8"
 
-# Path Configuration
-APM_ROOT={{APM_ROOT}}
-PROJECT_ROOT={{PROJECT_ROOT}}
-INSTALLER_ROOT={{INSTALLER_ROOT}}
+# Voice Notifications
+export VOICE_NOTIFICATIONS_ENABLED="true"
 
-# Feature Flags
-VOICE_NOTIFICATIONS_ENABLED=true
-PARALLEL_EXECUTION_ENABLED=true
-DEBUG_LOGGING_ENABLED=false
-
-# MCP Plopdock Integration
-MCP_PLOPDOCK_ENABLED=true
-MCP_DEBUG_PORT=8080
-
-# Voice Configuration
-VOICE_ENGINE=system
-VOICE_SPEED=1.2
-VOICE_VOLUME=0.8
-
-# Session Management
-AUTO_ARCHIVE_ENABLED=true
-SESSION_BACKUP_ENABLED=true
-MAX_SESSION_HISTORY=50
+# Debug Settings
+export APM_DEBUG="false"
 ```
 
 ## Step 2: Persona Configuration
 
-### 2.1 Verify Master Persona Definitions
+### 2.1 Verify Persona Commands
 
-Check that master persona files exist:
+Check that persona commands were installed:
 
 ```bash
-ls -la {{INSTALLER_ROOT}}/personas/_master/
+ls -la .claude/commands/
 ```
 
 Expected files:
-- `analyst.persona.json`
-- `architect.persona.json`
-- `design-architect.persona.json`
-- `developer.persona.json`
-- `orchestrator.persona.json`
-- `pm.persona.json`
-- `po.persona.json`
-- `qa.persona.json`
-- `sm.persona.json`
+- `coherence.md` - Main orchestrator command
+- `analyst.md` - Business Analyst persona
+- `architect.md` - System Architect persona  
+- `developer.md` - Developer persona
+- `pm.md` - Project Manager persona
+- `po.md` - Product Owner persona
+- `qa.md` - Quality Assurance persona
+- `sm.md` - Scrum Master persona
 
-### 2.2 Generate Persona Templates
+### 2.2 Test Persona Activation
 
-Run the persona generation script:
+Test that personas activate properly:
 
 ```bash
-cd {{INSTALLER_ROOT}}
-./generate-personas.sh
+# In Claude Code, test primary command:
+coherence
+
+# Test individual personas:
+/analyst
+/developer
+/architect
 ```
 
-Verify generated templates:
+### 2.3 Customize Personas (Optional)
+
+Edit persona command files to customize behavior:
 
 ```bash
-ls -la {{APM_ROOT}}/agents/personas/
-```
+# Edit coherence orchestrator
+nano .claude/commands/coherence.md
 
-### 2.3 Customize Default Personas (Optional)
-
-Edit master persona definitions to customize behavior:
-
-```bash
-# Edit orchestrator persona
-nano {{INSTALLER_ROOT}}/personas/_master/orchestrator.persona.json
-
-# Regenerate templates after changes
-./generate-personas.sh
+# Edit specific personas
+nano .claude/commands/developer.md
+nano .claude/commands/architect.md
 ```
 
 ## Step 3: Voice Notifications Setup
@@ -139,10 +121,11 @@ nano {{INSTALLER_ROOT}}/personas/_master/orchestrator.persona.json
 Check voice script installation:
 
 ```bash
-ls -la {{APM_ROOT}}/agents/voice/
+ls -la .apm/agents/voice/
 ```
 
 Expected scripts:
+- `speakBase.sh` - Base voice functionality
 - `speakOrchestrator.sh`
 - `speakDeveloper.sh`
 - `speakArchitect.sh`
@@ -157,62 +140,59 @@ Expected scripts:
 
 ```bash
 # Test orchestrator voice
-{{APM_ROOT}}/agents/voice/speakOrchestrator.sh "APM configuration test successful"
+.apm/agents/voice/speakOrchestrator.sh "APM configuration test successful"
 
 # Test other personas
-{{APM_ROOT}}/agents/voice/speakDeveloper.sh "Developer voice test"
-{{APM_ROOT}}/agents/voice/speakArchitect.sh "Architect voice test"
+.apm/agents/voice/speakDeveloper.sh "Developer voice test"
+.apm/agents/voice/speakArchitect.sh "Architect voice test"
+
+# Test TTS system
+.apm/agents/scripts/tts-manager.sh test
 ```
 
-### 3.3 Configure Audio Settings (Optional)
+### 3.3 Configure TTS Providers
 
-Create `{{APM_ROOT}}/config/voice-config.json`:
+Check available TTS providers:
 
-```json
-{
-  "voice_engine": "system",
-  "default_voice": "default",
-  "speech_rate": 1.2,
-  "volume": 0.8,
-  "persona_voices": {
-    "orchestrator": {"voice": "Alex", "rate": 1.0},
-    "developer": {"voice": "Samantha", "rate": 1.1},
-    "architect": {"voice": "Tom", "rate": 0.9},
-    "analyst": {"voice": "Karen", "rate": 1.0},
-    "qa": {"voice": "Daniel", "rate": 1.0},
-    "pm": {"voice": "Victoria", "rate": 1.0},
-    "po": {"voice": "Oliver", "rate": 1.0},
-    "sm": {"voice": "Fiona", "rate": 1.0}
-  },
-  "notification_types": {
-    "activation": true,
-    "completion": true,
-    "error": true,
-    "handoff": true,
-    "session_events": false
-  }
-}
+```bash
+ls -la .apm/agents/scripts/tts-providers/
+```
+
+Available providers:
+- `system.sh` - System default TTS (macOS say, Linux espeak)
+- `piper.sh` - Piper neural TTS
+- `elevenlabs.sh` - ElevenLabs cloud TTS
+- `discord.sh` - Discord TTS integration
+- `none.sh` - Disable TTS
+
+Configure provider:
+```bash
+# Set TTS provider
+.apm/agents/scripts/configure-tts.sh
+
+# Or set directly
+export TTS_PROVIDER="system"
 ```
 
 ## Step 4: Session Management Setup
 
-### 4.1 Initialize Session Directories
+### 4.1 Initialize Session Directories (Optional)
 
 ```bash
-# Create session management structure
-mkdir -p {{APM_ROOT}}/session_notes
-mkdir -p {{APM_ROOT}}/session_notes/archive
-mkdir -p {{APM_ROOT}}/rules
+# Create session management structure if needed
+mkdir -p .apm/session_notes
+mkdir -p .apm/session_notes/archive
+mkdir -p .apm/rules
 
 # Set appropriate permissions
-chmod 755 {{APM_ROOT}}/session_notes
-chmod 755 {{APM_ROOT}}/session_notes/archive
-chmod 755 {{APM_ROOT}}/rules
+chmod 755 .apm/session_notes
+chmod 755 .apm/session_notes/archive
+chmod 755 .apm/rules
 ```
 
 ### 4.2 Create Default Rules
 
-Create `{{APM_ROOT}}/rules/default-behavior.md`:
+Create `.apm/rules/default-behavior.md`:
 
 ```markdown
 # APM Default Behavior Rules

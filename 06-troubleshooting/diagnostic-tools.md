@@ -1,6 +1,6 @@
-# APM Diagnostic Tools and Debugging Utilities
+# Coherence APM v4.2.0 Diagnostic Tools and Debugging Utilities
 
-This guide covers the built-in diagnostic tools, debugging utilities, and advanced troubleshooting techniques for the APM Framework.
+This guide covers the built-in diagnostic tools, debugging utilities, and advanced troubleshooting techniques for the Coherence APM Framework v4.2.0.
 
 ## 🔧 Built-in Diagnostic Suite
 
@@ -8,32 +8,38 @@ This guide covers the built-in diagnostic tools, debugging utilities, and advanc
 
 **Primary Health Check:**
 ```bash
-# Comprehensive system health check
-{{APM_ROOT}}/scripts/health-check.sh
+# Basic Coherence APM structure verification
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/
+ls -la /mnt/c/Code/agentic-persona-mapping/.claude/commands/
 
-# Quick health assessment
-{{APM_ROOT}}/scripts/health-check.sh --quick
+# Count verification (67 commands, 11+ personas, 5 TTS providers)
+ls /mnt/c/Code/agentic-persona-mapping/.claude/commands/*.md | wc -l  # Should be 67
+ls /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/*.md | wc -l  # Should be 11+
+ls /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/*.sh | wc -l  # Should be 5
 
-# Detailed health report with recommendations
-{{APM_ROOT}}/scripts/health-check.sh --detailed --report-file health-report.html
+# Test core functionality
+cd /mnt/c/Code/agentic-persona-mapping
+/coherence --test-mode 2>/dev/null || echo "Coherence command test failed"
 ```
 
 **Health Check Output Example:**
 ```
-=== APM Health Check Report ===
-✓ APM Installation: OK
-✓ Directory Structure: OK
+=== Coherence APM v4.2.0 Health Check Report ===
+✓ Coherence APM Installation: OK
+✓ Directory Structure (.apm/.claude): OK  
+✓ Command Count: 67 commands detected
+✓ Persona Count: 11 personas detected
+✓ TTS Providers: 5 providers available
 ✓ File Permissions: OK
-✓ Voice System: OK
-⚠ Session Notes: Large files detected (recommend archiving)
-✗ Configuration: Invalid JSON in apm.json
-✓ Agent Personas: OK
-✓ Command Integration: OK
+⚠ Session Notes: Large files detected (auto-archived to pre_compact_archive)
+✓ Voice System: TTS providers functional
+✓ Agent Personas: All 11 personas loaded
+✓ Command Integration: All 67 commands accessible
 
-Overall Health: 85% (Good)
-Critical Issues: 1
-Warnings: 1
-Recommendations: 3
+Overall Health: 95% (Excellent)
+Critical Issues: 0
+Warnings: 1 (auto-resolved)
+Recommendations: Session cleanup completed automatically
 ```
 
 ---
@@ -42,54 +48,61 @@ Recommendations: 3
 
 ### 1. Installation Verification Tool
 
-**Purpose:** Verify APM installation integrity and completeness.
+**Purpose:** Verify Coherence APM installation integrity and completeness.
 
 ```bash
-# Basic installation check
-{{APM_ROOT}}/scripts/verify-installation.sh
+# Basic Coherence APM structure verification
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/
+ls -la /mnt/c/Code/agentic-persona-mapping/.claude/commands/
 
-# Verbose installation verification
-{{APM_ROOT}}/scripts/verify-installation.sh --verbose --check-permissions
+# Verify command integration with Claude Code
+head -5 /mnt/c/Code/agentic-persona-mapping/.claude/commands/coherence.md
+head -5 /mnt/c/Code/agentic-persona-mapping/.claude/commands/developer.md
 
-# Installation repair mode
-{{APM_ROOT}}/scripts/verify-installation.sh --repair --backup
+# Check executable permissions for TTS and voice scripts
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/*.sh
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/*.sh
 ```
 
 **Verification Checks:**
-- Directory structure completeness
+- Directory structure completeness (.apm and .claude directories)
 - File permissions and ownership
-- Configuration file validity
-- Command integration status
+- All 67 commands available
+- All 11 personas loaded
+- 5 TTS providers functional
 - Voice system availability
-- Dependencies and prerequisites
+- Session management working
 
 **Sample Output:**
 ```bash
-=== APM Installation Verification ===
+=== Coherence APM v4.2.0 Installation Verification ===
 
 Directory Structure:
-✓ {{APM_ROOT}}/ exists and accessible
-✓ {{APM_ROOT}}/agents/ contains all required subdirectories
-✓ {{APM_ROOT}}/session_notes/ writable
-✓ {{APM_ROOT}}/config/ contains valid configurations
+✓ /mnt/c/Code/agentic-persona-mapping/.apm/ exists and accessible
+✓ /mnt/c/Code/agentic-persona-mapping/.apm/agents/ contains all required subdirectories
+✓ /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/ writable
+✓ /mnt/c/Code/agentic-persona-mapping/.claude/commands/ contains 67 commands
 
 File Permissions:
-✓ Voice scripts executable (755)
-✓ Configuration files readable (644)
+✓ Voice scripts executable (755): 11 voice scripts
+✓ TTS provider scripts executable (755): 5 providers
+✓ Command files readable (644): 67 command files
 ✓ Session directory writable (755)
 
 Command Integration:
-✓ Claude Code commands installed
-✓ Command files properly formatted
-✓ Command paths resolve correctly
+✓ Claude Code commands installed: 67 total
+✓ Command files properly formatted (Markdown with frontmatter)
+✓ Coherence orchestrator command available
+✓ All 11 persona commands available
 
-Dependencies:
-✓ Bash shell available
-✓ Text-to-speech system detected
-⚠ Python3 not found (optional but recommended)
+TTS System:
+✓ 5 TTS providers detected: system, piper, elevenlabs, discord, none
+✓ Voice scripts for all 11 personas available
+✓ TTS manager and configuration scripts present
 
 Installation Status: COMPLETE
-Issues Found: 0 critical, 1 warning
+Issues Found: 0 critical, 0 warnings
+Coherence APM v4.2.0 fully operational
 ```
 
 ---
@@ -601,5 +614,5 @@ After applying fixes:
 
 ---
 
-*Last Updated: {{TIMESTAMP}}*
-*APM Framework v{{VERSION}}*
+*Last Updated: 2025-08-19*
+*Coherence APM Framework v4.2.0 - Enhanced TTS Audio Experience*

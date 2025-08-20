@@ -1,17 +1,18 @@
-# APM Performance Issues and Optimization
+# Coherence APM v4.2.0 Performance Issues and Optimization
 
-This guide addresses performance-related problems in the APM Framework and provides optimization strategies.
+This guide addresses performance-related problems in the Coherence APM Framework v4.2.0 and provides optimization strategies.
 
 ## ⚡ Performance Overview
 
 ### Expected Performance Baselines
 
-**APM v4.0.0 Native Sub-Agent Performance:**
-- **Command Execution**: < 2 seconds for simple commands
-- **Persona Activation**: < 3 seconds with voice notifications
-- **Parallel Operations**: 4-8x speedup over sequential execution
-- **Session Handoffs**: < 1 second for context transfer
-- **Memory Usage**: < 50MB for typical operations
+**Coherence APM v4.2.0 Performance Baselines:**
+- **Command Execution**: < 2 seconds for simple commands (67 total commands)
+- **Persona Activation**: < 3 seconds with TTS notifications (11 personas)
+- **Coherence Orchestrator**: < 5 seconds for initialization with unified context engineering
+- **Session Management**: < 1 second for context transfer and archiving
+- **Memory Usage**: < 100MB for typical operations
+- **TTS Response**: < 1 second for voice notifications (5 providers available)
 
 **Performance Indicators:**
 - ✅ **Good**: Commands respond within expected baselines
@@ -43,18 +44,17 @@ Timeout errors during command processing
 ```bash
 # Check system resources
 top -p $(pgrep -f claude)
-df -h {{APM_ROOT}}
+df -h /mnt/c/Code/agentic-persona-mapping/.apm/
 
-# Archive large session files
-find {{APM_ROOT}}/session_notes/ -size +5M -exec mv {} {{APM_ROOT}}/session_notes/archive/ \;
+# Archive large session files (automatic archiving to pre_compact_archive)
+find /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/ -name "*.md" -size +5M -ls
 
-# Clear temporary files
-rm -f {{APM_ROOT}}/temp/*
-rm -f {{APM_ROOT}}/logs/*.tmp
+# Check session archive structure
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/pre_compact_archive/
 
-# Restart with clean session
-/wrap
-/ap
+# Restart with clean Coherence session
+cd /mnt/c/Code/agentic-persona-mapping
+/coherence
 ```
 
 **Long-term Optimization:**
@@ -232,45 +232,52 @@ echo "CONTEXT_CACHE=true" >> {{APM_ROOT}}/config/session.conf
 
 ---
 
-### 5. Voice Notification Delays
+### 5. TTS Voice Notification Delays
 
 **Symptoms:**
 ```
 Long delays before voice notifications play
-Audio stuttering or distortion
-Voice notifications blocking other operations
+Audio stuttering or distortion during persona activation
+TTS blocking other operations
+Voice notifications failing to play
 ```
 
 **Root Causes:**
+- TTS provider misconfiguration (5 providers available)
 - Audio system latency
-- Text-to-speech processing overhead
-- Audio driver issues
+- TTS processing overhead
+- Wrong TTS provider selected
 
 **Solutions:**
 
-**Audio System Optimization:**
+**TTS Provider Optimization (5 providers available):**
 ```bash
-# Test TTS performance
-time espeak "Performance test" 2>/dev/null || time say "Performance test" 2>/dev/null
+# Test all TTS providers for performance
+time bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/system.sh "Performance test"
+time bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/piper.sh "Performance test"
+time bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/elevenlabs.sh "Performance test"
 
-# Use faster TTS settings
-echo "TTS_SPEED=200" >> {{APM_ROOT}}/config/voice.conf
-echo "TTS_QUALITY=low" >> {{APM_ROOT}}/config/voice.conf
+# Use fastest TTS provider
+# System TTS (fastest, basic)
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/system.sh
 
-# Enable asynchronous voice notifications
-echo "VOICE_ASYNC=true" >> {{APM_ROOT}}/config/voice.conf
+# Piper TTS (good balance of speed and quality)
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/piper.sh
+
+# Disable TTS for maximum performance
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/none.sh
 ```
 
-**Alternative Voice Solutions:**
+**Voice System Configuration:**
 ```bash
-# Use pre-generated audio files
-echo "VOICE_PREGENERATED=true" >> {{APM_ROOT}}/config/voice.conf
+# Test voice script performance
+time bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakOrchestrator.sh "Test"
+time bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakDeveloper.sh "Test"
 
-# Disable voice in performance-critical scenarios
-export VOICE_ENABLED=false
-
-# Use visual notifications instead
-echo "NOTIFICATION_MODE=visual" >> {{APM_ROOT}}/config/voice.conf
+# If TTS causes delays, configure for performance
+# Check TTS configuration scripts
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/configure-tts.sh
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-manager.sh
 ```
 
 ---
@@ -538,5 +545,5 @@ truncate -s 0 {{APM_ROOT}}/logs/performance.log
 
 ---
 
-*Last Updated: {{TIMESTAMP}}*
-*APM Framework v{{VERSION}}*
+*Last Updated: 2025-08-19*
+*Coherence APM Framework v4.2.0 - Enhanced TTS Audio Experience*

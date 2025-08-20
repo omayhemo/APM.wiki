@@ -2,7 +2,7 @@
 
 ## Overview
 
-This comprehensive workflow guides you from initial concept through deployed, production-ready software using the full power of the APM framework. Perfect for complex projects requiring thorough planning and execution.
+This comprehensive workflow guides you from initial concept through deployed, production-ready software using the Coherence APM Framework v4.2.0 with its 67 commands and 11 specialized personas. Perfect for complex projects requiring thorough planning and execution with unified context engineering.
 
 ## 🌟 The Complete Journey Map
 
@@ -14,14 +14,15 @@ This comprehensive workflow guides you from initial concept through deployed, pr
 
 ### 1.1 Idea Capture & Initial Analysis
 ```
-User describes idea → /ap → /analyst → Concept analysis
+User describes idea → /coherence → /analyst → Concept analysis
 ```
 
 **Discovery Process:**
-1. **Idea Documentation**: Capture the core concept and vision
-2. **Market Analysis**: `/analyst` to research similar solutions
-3. **Feasibility Assessment**: Technical and business viability
-4. **Stakeholder Identification**: Who cares about this solution?
+1. **Coherence Initialization**: Launch `/coherence` for unified context engineering
+2. **Idea Documentation**: Capture the core concept with session notes
+3. **Market Research**: `/analyst` for comprehensive research with `/research-prompt`
+4. **Requirements Gathering**: `/planning-requirements` for structured analysis
+5. **Stakeholder Review**: `/planning-stakeholder-review` for validation
 
 **Key Questions to Answer:**
 - What problem does this solve?
@@ -39,14 +40,15 @@ User describes idea → /ap → /analyst → Concept analysis
 
 ### 1.2 Business Case Development
 ```
-/pm → Business planning → /po → Value proposition → /stakeholder-review
+/pm → Business planning → /planning-prd → /po → Value proposition → /planning-stakeholder-review
 ```
 
 **Business Planning:**
-1. **Value Proposition**: Clear articulation of business value
-2. **Business Model**: How will this create/capture value?
-3. **Resource Requirements**: Timeline, budget, team needs
-4. **Risk Assessment**: What could go wrong and how to mitigate?
+1. **Product Strategy**: `/pm` for comprehensive product planning
+2. **PRD Creation**: `/planning-prd` for structured product requirements
+3. **Value Proposition**: `/po` for business value articulation
+4. **Project Brief**: `/planning-project-brief` for project overview
+5. **Stakeholder Validation**: `/planning-stakeholder-review` for approval
 
 **Decision Point: GO/NO-GO**
 - ✅ Strong business case
@@ -58,14 +60,15 @@ User describes idea → /ap → /analyst → Concept analysis
 
 ### 2.1 Deep Requirements Analysis
 ```
-/analyst → Requirements discovery → /parallel-requirements → Comprehensive analysis
+/analyst → Requirements discovery → /planning-requirements → Comprehensive analysis
 ```
 
 **Requirements Engineering:**
-1. **Functional Requirements**: What the system must do
-2. **Non-Functional Requirements**: Performance, security, usability
-3. **Constraints**: Technology, budget, time limitations
-4. **Assumptions**: What we're assuming to be true
+1. **Requirements Planning**: `/planning-requirements` for structured gathering
+2. **Brainstorming**: `/planning-brainstorming` for comprehensive ideation
+3. **Research Deep Dive**: `/research-prompt` for detailed analysis
+4. **Validation Process**: `/planning-validation` for requirement verification
+5. **Documentation**: Session notes capture all decisions and context
 
 **Advanced Analysis:**
 - **User Journey Mapping**: End-to-end user experience
@@ -81,14 +84,15 @@ User describes idea → /ap → /analyst → Concept analysis
 
 ### 2.2 Product Strategy & Roadmap
 ```
-/po → Product planning → /pm → Project roadmap → /prioritization
+/po → Product planning → /pm → /planning-prd → /prioritization → /planning-epic
 ```
 
 **Strategic Planning:**
-1. **Product Vision**: Long-term product direction
-2. **MVP Definition**: Minimum viable product scope
-3. **Feature Prioritization**: What to build first, second, third
-4. **Release Strategy**: How to deliver value incrementally
+1. **Product Ownership**: `/po` for product vision and strategy
+2. **Product Management**: `/pm` for comprehensive planning
+3. **PRD Development**: `/planning-prd` for detailed requirements
+4. **Prioritization**: `/prioritization` for feature ranking
+5. **Epic Creation**: `/planning-epic` for high-level feature planning
 
 **Roadmap Development:**
 - **Phase 1 (MVP)**: Core functionality for early validation
@@ -100,14 +104,15 @@ User describes idea → /ap → /analyst → Concept analysis
 
 ### 3.1 System Architecture Design
 ```
-/architect → System design → /parallel-architecture → Comprehensive architecture
+/architect → System design → /planning-architecture → Comprehensive architecture
 ```
 
-**Architecture Layers:**
-1. **Business Architecture**: How business processes are supported
-2. **Application Architecture**: Software component design
-3. **Data Architecture**: Data models, flow, and storage
-4. **Technology Architecture**: Infrastructure and platform decisions
+**Architecture Planning:**
+1. **System Architecture**: `/architect` for technical design
+2. **Architecture Planning**: `/planning-architecture` for structured design process
+3. **Frontend Architecture**: `/frontend-architecture` for UI/UX technical design
+4. **Design Architecture**: `/design-architect` for user experience design
+5. **Session Documentation**: All decisions captured in unified context
 
 **Architecture Decisions:**
 - **Scalability Strategy**: How will this grow?
@@ -145,53 +150,57 @@ User describes idea → /ap → /analyst → Concept analysis
 
 ### 4.1 Development Environment Setup
 ```
-/dev → Environment setup → /parallel-automation-plan → CI/CD pipeline
+/dev → Environment setup → /qa-automation-plan → CI/CD pipeline
 ```
 
 **Environment Preparation:**
-1. **Development Environment**: Local development setup
-2. **Version Control**: Git repository structure and branching strategy
-3. **CI/CD Pipeline**: Automated build, test, and deployment
-4. **Quality Gates**: Code quality and security checks
+1. **Development Setup**: `/dev` or `/developer` for environment configuration
+2. **Version Control**: Git repository and branching strategy
+3. **Automation Planning**: `/qa-automation-plan` for CI/CD pipeline
+4. **Quality Gates**: Code quality and security validation
+5. **Documentation**: Session notes capture environment decisions
 
-### 4.2 Parallel Development Execution
+### 4.2 Coordinated Development Execution
 ```
-/parallel-sprint → Multi-stream development → Real-time coordination
+/parallel-planning-stories → Story coordination → /dev → Implementation
 ```
 
-**High-Performance Development Strategy:**
-- **Stream 1**: Core business logic and API development
-- **Stream 2**: Frontend user interface development
-- **Stream 3**: Database design and data layer
-- **Stream 4**: Integration and testing framework
+**Coordinated Development Strategy:**
+- **Story Planning**: `/parallel-planning-stories` for batch story creation
+- **Development Work**: `/dev` and `/developer` for implementation
+- **Quality Framework**: `/parallel-qa-framework` for testing coordination
+- **Next Story Flow**: `/parallel-next-story` for sprint continuation
 
-**Performance Benefits:**
-- 🚀 **4-8x Development Speedup** with native sub-agent parallelism
-- 🚀 **Reduced Integration Risk** with continuous integration
-- 🚀 **Higher Quality** with parallel testing streams
+**Coordination Benefits:**
+- 🚀 **Unified Context** maintained across development streams
+- 🚀 **Session Continuity** through `.apm/session_notes/` directory
+- 🚀 **Voice Feedback** for milestone confirmation
 
 ### 4.3 Iterative Development Cycles
 ```
-Sprint Planning → /parallel-stories → /parallel-test-plan → /parallel-validation
+Sprint Planning → /parallel-planning-stories → /test-plan → /planning-validation
 ```
 
 **Development Sprint Structure:**
-1. **Sprint Planning**: Story selection and capacity planning
-2. **Parallel Development**: Multiple features developed simultaneously  
-3. **Continuous Testing**: Automated and manual testing throughout
-4. **Sprint Review**: Demo and stakeholder feedback
-5. **Retrospective**: Process improvement and lessons learned
+1. **Sprint Planning**: `/sm` for story selection and capacity planning
+2. **Story Coordination**: `/parallel-planning-stories` for batch creation
+3. **Testing Strategy**: `/test-plan` and `/test-strategy` for validation
+4. **Acceptance Validation**: `/parallel-qa-acceptance-criteria` for quality
+5. **Sprint Review**: Demo and stakeholder feedback with session documentation
 
 ## Phase 5: Testing & Validation ✅
 
 ### 5.1 Comprehensive Quality Assurance
 ```
-/qa-framework → Multi-layered testing → /qa-predict → Risk-based testing
+/qa → Quality planning → /parallel-qa-framework → /parallel-regression-suite
 ```
 
 **Testing Strategy:**
-1. **Unit Testing**: Individual component validation
-2. **Integration Testing**: Component interaction validation
+1. **Quality Planning**: `/qa` for comprehensive QA strategy
+2. **Framework Setup**: `/parallel-qa-framework` for testing coordination
+3. **Regression Testing**: `/parallel-regression-suite` for comprehensive validation
+4. **Test Strategy**: `/test-strategy` for structured testing approach
+5. **Quality Review**: `/qa-quality-review` for validation results
 3. **System Testing**: End-to-end functionality validation
 4. **User Acceptance Testing**: Business requirement validation
 

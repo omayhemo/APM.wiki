@@ -1,34 +1,33 @@
-# APM File Structure Reference
+# Coherence APM Framework v4.2.0 - File Structure Reference
 
-Complete directory and file organization reference for the Agentic Persona Mapping (APM) framework.
+Complete directory and file organization reference for the Coherence - Agentic Persona Mapping (APM) framework.
 
 ## 📋 Table of Contents
 
 1. [Overview](#overview)
 2. [Root Directory Structure](#root-directory-structure)
 3. [APM Directory (.apm)](#apm-directory-apm)
-4. [Project Documentation](#project-documentation)
-5. [Claude Code Integration](#claude-code-integration)
-6. [Installer Structure](#installer-structure)
-7. [File Naming Conventions](#file-naming-conventions)
-8. [Permission Requirements](#permission-requirements)
+4. [Claude Code Integration (.claude)](#claude-code-integration-claude)
+5. [Installation Structure](#installation-structure)
+6. [File Naming Conventions](#file-naming-conventions)
+7. [Permission Requirements](#permission-requirements)
 
 ---
 
 ## 🏗️ Overview
 
-APM v4.0.0 follows a unified directory structure optimized for:
-- **Native Sub-Agent Integration** with Claude Code
-- **Template-Based Generation** with single source of truth
-- **Session Management** with intelligent archiving
-- **Modular Architecture** with clear separation of concerns
+Coherence APM v4.2.0 follows a unified directory structure optimized for:
+- **Native Sub-Agent Integration** with Claude Code's slash command system
+- **Coherence Orchestration** with centralized intelligence coordination
+- **Enhanced TTS Audio Experience** with unified voice notification system
+- **Modular Architecture** with clear separation between .apm/ and .claude/ concerns
 
 ### Key Principles
 
-- **Unified Persona System**: All personas defined in JSON at `/installer/personas/_master/`
-- **Template Generation**: Templates auto-generated from JSON during build
-- **Path Variables**: All paths use template variables (no hardcoded paths)
-- **Modular Organization**: Clear separation between framework, project, and user content
+- **Coherence Framework**: Centralized orchestration with intelligent agent coordination
+- **Unified Context Engineering**: Enhanced information flow between specialized personas
+- **67 Slash Commands**: Complete command interface for all development workflows
+- **Cross-Platform TTS**: Unified voice notification system across all platforms
 
 ---
 
@@ -36,75 +35,71 @@ APM v4.0.0 follows a unified directory structure optimized for:
 
 ```
 {{PROJECT_ROOT}}/
-├── .apm/                           # APM Framework Installation
-├── .claude/                        # Claude Code Configuration
-├── project_docs/                   # Project Documentation
-├── installer/                      # APM Installation System
-├── src/                           # Project Source Code
-├── tests/                         # Test Suites
-├── CHANGELOG.md                   # Change History
+├── .apm/                           # Coherence APM Framework Installation
+├── .claude/                        # Claude Code Integration & Commands
+├── project_docs/                   # Project Documentation & Reports
+├── payload/                        # Installation Templates & Resources
+├── dist/                          # Distribution Builds
+├── scripts/                       # Utility Scripts
+├── CLAUDE.md                      # Claude Code Instructions
 ├── README.md                      # Project Overview
-├── VERSION                        # Version Information
-└── CLAUDE.md                      # Claude Code Instructions
+├── VERSION                        # Current Version (v4.2.0)
+└── build-distribution.sh          # Distribution Builder
 ```
 
 ### Core Files
 
-| File | Description | Required | Generated |
-|------|-------------|----------|-----------|
-| `CLAUDE.md` | Project-specific Claude instructions | ✅ | ❌ |
-| `README.md` | Project overview and setup | ✅ | 🔄 |
-| `VERSION` | Current project version | ✅ | 🔄 |
-| `CHANGELOG.md` | Version history and changes | ✅ | 🔄 |
+| File | Description | Version | Purpose |
+|------|-------------|---------|---------|
+| `CLAUDE.md` | Coherence framework activation instructions | v4.2.0 | Framework integration |
+| `README.md` | Project overview and capabilities | v4.2.0 | User documentation |
+| `VERSION` | Current framework version | 4.2.0 | Version tracking |
+| `build-distribution.sh` | Distribution packaging script | v4.2.0 | Release management |
 
-**Legend**: ✅ Required, ❌ User-created, 🔄 Template-generated
+**Directory Purpose**:
+- **`.apm/`** - Core framework with agents, voice scripts, and orchestration
+- **`.claude/`** - Commands, hooks, and Claude Code integration
+- **`project_docs/`** - Documentation, reports, and planning artifacts
 
 ---
 
 ## 🎯 APM Directory (.apm)
 
-The `.apm` directory contains the complete APM framework installation:
+The `.apm` directory contains the complete Coherence APM framework installation:
 
 ```
 {{APM_ROOT}}/
 ├── agents/
-│   ├── personas/                   # Persona Definitions
-│   │   ├── analyst.persona.md
-│   │   ├── architect.persona.md
-│   │   ├── developer.persona.md
-│   │   ├── pm.persona.md
-│   │   ├── po.persona.md
-│   │   ├── qa.persona.md
-│   │   ├── sm.persona.md
-│   │   └── design-architect.persona.md
-│   └── voice/                      # Voice Notification Scripts
-│       ├── speakOrchestrator.sh
-│       ├── speakAnalyst.sh
-│       ├── speakArchitect.sh
-│       ├── speakDeveloper.sh
-│       ├── speakPm.sh
-│       ├── speakPo.sh
-│       ├── speakQa.sh
-│       ├── speakSm.sh
-│       └── speakDesignArchitect.sh
-├── session_notes/                  # Session Management
-│   ├── archive/                    # Archived Session Notes
-│   ├── 2025-01-15-14-30-00-Orchestrator.md
-│   └── 2025-01-15-15-45-12-Development.md
-├── rules/                          # Behavioral Rules
-│   ├── orchestrator-rules.md
-│   ├── session-management-rules.md
-│   └── backlog-management-rules.md
-├── config/                         # Configuration Files
-│   ├── apm-config.json
-│   └── persona-config.json
-├── hooks/                          # Integration Hooks
-│   ├── pre_tool_use.py
-│   ├── post_tool_use.py
-│   └── user_prompt_submit.py
-├── CLAUDE.md                       # APM-Specific Instructions
-├── README.md                       # APM Framework Overview
-└── VERSION                         # APM Framework Version
+│   ├── personas/                   # Individual Persona Directories
+│   │   ├── analyst/                # Business Analyst persona
+│   │   ├── architect/              # System Architect persona
+│   │   ├── dev/                    # Developer persona
+│   │   ├── pm/                     # Project Manager persona
+│   │   ├── po/                     # Product Owner persona
+│   │   ├── qa/                     # QA Engineer persona
+│   │   └── sm/                     # Scrum Master persona
+│   ├── voice/                      # Voice Notification Scripts
+│   │   ├── speakOrchestrator.sh
+│   │   ├── speakAnalyst.sh
+│   │   ├── speakArchitect.sh
+│   │   ├── speakDeveloper.sh
+│   │   ├── speakPm.sh
+│   │   ├── speakPo.sh
+│   │   ├── speakQa.sh
+│   │   ├── speakSm.sh
+│   │   ├── speakDesignArchitect.sh
+│   │   └── speakBase.sh
+│   ├── checklists/                 # Quality & Process Checklists
+│   ├── orchestrator/               # Coherence Orchestration Logic
+│   ├── monitoring/                 # System Monitoring & Metrics
+│   └── data/                       # Agent Knowledge Base
+├── scripts/                        # APM Utility Scripts
+│   ├── ap-manager.sh
+│   ├── tts-manager.sh
+│   ├── notification-manager.sh
+│   └── configure-tts.sh
+├── .installer/                     # Installation Framework
+└── .payload/                       # Template Payload System
 ```
 
 ### APM Subdirectories
@@ -229,30 +224,43 @@ The `project_docs` directory contains comprehensive project documentation:
 
 ---
 
-## 🔧 Claude Code Integration
+## 🔧 Claude Code Integration (.claude)
 
-The `.claude` directory integrates APM with Claude Code:
+The `.claude` directory integrates Coherence APM with Claude Code's slash command system:
 
 ```
 {{CLAUDE_ROOT}}/
-├── commands/                       # Claude Commands
-│   ├── ap.md                      # AP Orchestrator Command
-│   ├── analyst.md                 # Analyst Activation
-│   ├── architect.md               # Architect Activation
-│   ├── developer.md               # Developer Activation
-│   ├── pm.md                      # PM Activation
-│   ├── po.md                      # PO Activation
-│   ├── qa.md                      # QA Activation
-│   ├── sm.md                      # SM Activation
-│   ├── design-architect.md        # Design Architect Activation
-│   ├── parallel-sprint.md         # Parallel Development
-│   ├── qa-framework.md            # QA Framework
-│   └── handoff.md                 # Persona Handoff
-├── hooks/                          # Integration Hooks
-│   ├── pre_tool_use.py            # Pre-execution hooks
-│   ├── post_tool_use.py           # Post-execution hooks
-│   └── user_prompt_submit.py      # Prompt enhancement
-└── settings.json                   # Claude Code Settings
+├── commands/                       # 67 Slash Commands
+│   ├── coherence.md               # Coherence Orchestrator (primary)
+│   ├── ap.md                      # AP Orchestrator (legacy alias)
+│   ├── analyst.md                 # Business Analyst
+│   ├── architect.md               # System Architect
+│   ├── developer.md               # Developer
+│   ├── pm.md                      # Project Manager
+│   ├── po.md                      # Product Owner
+│   ├── qa.md                      # QA Engineer
+│   ├── sm.md                      # Scrum Master
+│   ├── design-architect.md        # Design Architect
+│   ├── planning-*.md              # Planning workflow commands
+│   ├── qa-*.md                    # QA framework commands
+│   ├── parallel-*.md              # Parallel execution commands
+│   ├── implementation-*.md        # Implementation commands
+│   ├── documentation-*.md         # Documentation commands
+│   └── [... 50+ additional commands]
+├── hooks/                          # Claude Code Integration Hooks
+│   ├── pre_tool_use.py            # Pre-execution processing
+│   ├── post_tool_use.py           # Post-execution processing
+│   ├── user_prompt_submit.py      # Prompt enhancement
+│   ├── notification.py            # Voice notification system
+│   ├── pre_compact.py             # Session compaction
+│   └── hook_utils.py              # Utility functions
+├── output-styles/                  # Custom Output Formatting
+│   ├── apm-orchestrator.md        # Orchestrator output style
+│   └── README.md                  # Output style documentation
+└── agents/                         # Claude Agent Configuration
+    ├── personas/                   # Persona-specific configs
+    ├── coordination/               # Multi-agent coordination
+    └── qa-framework/               # QA framework integration
 ```
 
 ### Claude Commands Structure

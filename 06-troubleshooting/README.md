@@ -1,36 +1,37 @@
-# APM Troubleshooting Guide
+# Coherence APM Framework v4.2.0 Troubleshooting Guide
 
-This section provides comprehensive troubleshooting resources for the Agentic Persona Mapping (APM) Framework. If you're experiencing issues, start here to find solutions quickly.
+This section provides comprehensive troubleshooting resources for the Coherence - Agentic Persona Mapping (APM) Framework v4.2.0. If you're experiencing issues, start here to find solutions quickly.
 
 ## 📚 Available Troubleshooting Resources
 
 ### 🔧 [Common Issues](common-issues.md)
 Most frequently encountered problems and their solutions, including:
-- Command execution failures
-- Persona activation issues
+- `/coherence` command execution failures
+- Persona activation issues (11 personas: AP, Analyst, Architect, Design-Architect, Developer, PM, PO, QA, SM, plus dev/ap_orchestrator legacy)
 - Session management problems
-- Configuration errors
+- TTS voice notification issues (5 providers: system, piper, elevenlabs, discord, none)
 
 ### 🚀 [Installation Issues](installation-issues.md)
 Installation and setup troubleshooting for:
-- Failed installations
+- Failed installations with current .apm/ and .claude/ structure
 - Permission problems
 - Path configuration issues
 - Environment setup errors
 
 ### ⚡ [Performance Issues](performance-issues.md)
 Resolving performance-related problems:
-- Slow command execution
+- Slow command execution (67 total commands)
 - Memory usage problems
 - Resource optimization
-- System bottlenecks
+- Native sub-agent performance
 
 ### 🤖 [Agent Issues](agent-issues.md)
 Agent-specific problems and fixes:
 - Persona activation failures
-- Voice notification problems
+- TTS voice notification problems (5 providers)
 - Session handoff issues
 - Agent behavior inconsistencies
+- Coherence orchestrator troubleshooting
 
 ### 🔍 [Diagnostic Tools](diagnostic-tools.md)
 Built-in diagnostic and debugging tools:
@@ -50,15 +51,18 @@ Built-in diagnostic and debugging tools:
 Run these commands to gather basic system information:
 
 ```bash
-# Check APM installation
-ls -la {{APM_ROOT}}
+# Check Coherence APM installation
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/
 
 # Verify directory structure
-ls -la {{APM_ROOT}}/agents/
-ls -la {{APM_ROOT}}/session_notes/
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/
 
-# Check permissions
-ls -la {{PROJECT_ROOT}}/.apm/
+# Check Claude commands
+ls -la /mnt/c/Code/agentic-persona-mapping/.claude/commands/
+
+# Check TTS providers
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/
 ```
 
 ### Step 3: Find Your Issue
@@ -73,8 +77,8 @@ Navigate to the most relevant troubleshooting guide:
 ### Information to Gather
 Before troubleshooting, collect:
 - **Operating System**: Windows, macOS, Linux (distribution)
-- **APM Version**: Found in `{{APM_ROOT}}/VERSION`
-- **Project Path**: Your current working directory
+- **Coherence APM Version**: v4.2.0 (Enhanced TTS Audio Experience)
+- **Project Path**: /mnt/c/Code/agentic-persona-mapping
 - **Error Messages**: Complete error text, not just snippets
 - **Recent Changes**: Any recent installations or configuration changes
 
@@ -85,13 +89,15 @@ Verify your environment:
 # Check Claude Code installation
 claude --version
 
-# Verify APM paths
-echo $APM_ROOT
-echo $PROJECT_ROOT
+# Verify Coherence APM structure
+ls -la /mnt/c/Code/agentic-persona-mapping/.apm/
+ls -la /mnt/c/Code/agentic-persona-mapping/.claude/
 
-# Check directory permissions
-stat {{APM_ROOT}}
-stat {{PROJECT_ROOT}}/.apm
+# Check coherence command availability
+ls -la /mnt/c/Code/agentic-persona-mapping/.claude/commands/coherence.md
+
+# Test TTS system
+bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakOrchestrator.sh "Test"
 ```
 
 ## 📋 Troubleshooting Workflow
@@ -99,7 +105,8 @@ stat {{PROJECT_ROOT}}/.apm
 ### 1. Quick Fixes (2 minutes)
 - Restart your terminal/command prompt
 - Check if files exist in the expected locations
-- Verify basic APM structure: `ls {{APM_ROOT}}`
+- Verify basic Coherence APM structure: `ls /mnt/c/Code/agentic-persona-mapping/.apm/`
+- Test coherence command: `/coherence` (should activate orchestrator)
 
 ### 2. Common Solutions (5 minutes)
 - Review [Common Issues](common-issues.md) for your specific problem
@@ -131,45 +138,47 @@ Contact support when:
 - Security-related issues are identified
 
 ### Information to Include in Support Requests
-- **APM Version**: `cat {{APM_ROOT}}/VERSION`
+- **Coherence APM Version**: v4.2.0 (Enhanced TTS Audio Experience)
 - **Operating System**: Full version information
 - **Error Messages**: Complete, unedited error text
 - **Steps to Reproduce**: Exact sequence that triggers the problem
 - **Environment Details**: Relevant configuration and setup information
 - **Troubleshooting Attempted**: List what you've already tried
+- **Command Used**: Exact command (e.g., `/coherence`, `/analyst`, etc.)
 
 ## 🔧 Emergency Procedures
 
 ### System Recovery
-If APM becomes completely unresponsive:
+If Coherence APM becomes completely unresponsive:
 
 1. **Stop all processes**:
    ```bash
-   pkill -f "apm"
    pkill -f "claude"
    ```
 
 2. **Check for corrupted files**:
    ```bash
-   find {{APM_ROOT}} -name "*.json" -exec python -m json.tool {} \; > /dev/null
+   find /mnt/c/Code/agentic-persona-mapping/.apm/ -name "*.md" -exec head -1 {} \;
    ```
 
 3. **Reset session state**:
    ```bash
-   rm -f {{APM_ROOT}}/session_notes/current_session.md
-   rm -f {{APM_ROOT}}/state/*.lock
+   # Archive current session if it exists
+   mv /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/session_notes.md \
+      /mnt/c/Code/agentic-persona-mapping/.apm/session_notes/pre_compact_archive/
    ```
 
 4. **Restart cleanly**:
    ```bash
-   cd {{PROJECT_ROOT}}
-   /ap
+   cd /mnt/c/Code/agentic-persona-mapping
+   /coherence
    ```
 
 ### Backup and Recovery
-- **Session Notes**: Located in `{{APM_ROOT}}/session_notes/`
-- **Configuration**: Located in `{{APM_ROOT}}/config/`
-- **Agent States**: Located in `{{APM_ROOT}}/state/`
+- **Session Notes**: Located in `/mnt/c/Code/agentic-persona-mapping/.apm/session_notes/`
+- **Personas**: Located in `/mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/`
+- **TTS Scripts**: Located in `/mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/`
+- **Commands**: Located in `/mnt/c/Code/agentic-persona-mapping/.claude/commands/`
 
 ---
 
@@ -181,5 +190,5 @@ If APM becomes completely unresponsive:
 
 ---
 
-*Last Updated: {{TIMESTAMP}}*
-*APM Framework v{{VERSION}}*
+*Last Updated: 2025-08-19*
+*Coherence APM Framework v4.2.0 - Enhanced TTS Audio Experience*
