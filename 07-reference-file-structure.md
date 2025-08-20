@@ -123,7 +123,7 @@ Voice notification scripts for audio feedback.
 
 | Script | Persona | Platform |
 |--------|---------|----------|
-| `speakOrchestrator.sh` | AP Orchestrator | Linux/macOS/WSL |
+| `speakOrchestrator.sh` | Coherence Orchestrator | Linux/macOS/WSL |
 | `speakAnalyst.sh` | Business Analyst | Linux/macOS/WSL |
 | `speakArchitect.sh` | System Architect | Linux/macOS/WSL |
 | `speakDeveloper.sh` | Developer | Linux/macOS/WSL |
@@ -154,7 +154,7 @@ Behavioral and operational rules for APM agents.
 
 | File | Purpose | Scope |
 |------|---------|-------|
-| `orchestrator-rules.md` | AP Orchestrator behavior | Coordination, delegation |
+| `orchestrator-rules.md` | Coherence Orchestrator behavior | Coordination, delegation |
 | `session-management-rules.md` | Session handling | Note-taking, transitions |
 | `backlog-management-rules.md` | Backlog updates | Story tracking, acceptance criteria |
 | `parallel-execution-rules.md` | Parallel processing | Sub-agent coordination |
@@ -232,7 +232,7 @@ The `.claude` directory integrates Coherence APM with Claude Code's slash comman
 {{CLAUDE_ROOT}}/
 ├── commands/                       # 67 Slash Commands
 │   ├── coherence.md               # Coherence Orchestrator (primary)
-│   ├── ap.md                      # AP Orchestrator (legacy alias)
+│   ├── ap.md                      # Coherence Orchestrator (legacy alias)
 │   ├── analyst.md                 # Business Analyst
 │   ├── architect.md               # System Architect
 │   ├── developer.md               # Developer
@@ -391,7 +391,7 @@ APM v4.0.0 introduces the unified persona system with single source of truth:
 ### Command Files
 - **Format**: `{command-name}.md`
 - **Examples**:
-  - `ap.md` (AP Orchestrator)
+  - `ap.md` (Coherence Orchestrator)
   - `parallel-sprint.md` (Parallel development)
   - `qa-framework.md` (QA Framework)
 

@@ -1,7 +1,7 @@
-# APM Commands Quick Reference Guide
+# Coherence Commands Quick Reference Guide
 ## Version 4.2.0 - At-a-Glance Command Summary
 
-Quick lookup for all APM commands with essential information. For detailed documentation, see the comprehensive guides.
+Quick lookup for all Coherence commands with essential information. For detailed documentation, see the comprehensive guides.
 
 ---
 
@@ -24,13 +24,14 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Command | Purpose | Key Options | Performance |
 |---------|---------|-------------|-------------|
-| `/coherence` or `/ap` | Launch central orchestrator | `--resume`, `--status` | Fast init |
-| `/ap_orchestrator` | Legacy orchestrator access | `--resume`, `--status` | Fast init |
+| `/coherence` | Launch Coherence Orchestrator | `--resume`, `--status` | Fast init |
+| `/coherence` | Legacy access (redirects to `/coherence`) | `--resume`, `--status` | Fast init |
+| `/coherence` | Legacy access (redirects to `/coherence`) | `--resume`, `--status` | Fast init |
 | `/handoff <persona>` | Direct agent transition | `--notes`, `--task` | Quick |
 | `/switch <persona>` | Switch with compaction | `--compact-level` | Quick |
 | `/session-note-setup` | Initialize session mgmt | `--reset`, `--template` | Quick |
 | `/personas` | List available personas | `--detailed`, `--filter` | Quick |
-| `/version` | Show APM version info | Various options | Quick |
+| `/version` | Show Coherence version info | Various options | Quick |
 
 ---
 
@@ -150,12 +151,12 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 ### New Project Start
 ```bash
-/ap → /analyst → /pm → /architect → /po → /sm → /dev → /qa
+/coherence → /analyst → /pm → /architect → /po → /sm → /dev → /qa
 ```
 
 ### Sprint Execution (Parallel)
 ```bash
-/ap → /parallel-sprint --agents=4
+/coherence → /parallel-sprint --agents=4
 ```
 
 ### PRD Creation (Fast)
@@ -198,7 +199,7 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | If you need to... | Use this command | Alternative |
 |-------------------|------------------|-------------|
-| Start APM session | `/ap` | `/ap_orchestrator` |
+| Start Coherence session | `/coherence` | `/coherence` (legacy) |
 | Create requirements | `/analyst` + `/requirements` | `/parallel-requirements` |
 | Design system | `/architect` | `/parallel-architecture` |
 | Create PRD | `/pm` + `/prd` | `/parallel-prd` |
@@ -257,7 +258,7 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 | Issue | Quick Fix | Command |
 |-------|-----------|---------|
-| Need guidance | Launch orchestrator | `/coherence` or `/ap` |
+| Need guidance | Launch orchestrator | `/coherence` |
 | Test failures | Predict first | `/qa-predict` |
 | Context lost | Check notes | `/session-note-setup` |
 | Agent confusion | List personas | `/personas` |
@@ -277,9 +278,9 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 ## 🎓 Getting Started Checklist
 
-- [ ] Install APM: `./installer/install.sh`
+- [ ] Install Coherence: `./installer/install.sh`
 - [ ] Initialize session: `/session-note-setup`
-- [ ] Launch orchestrator: `/ap`
+- [ ] Launch orchestrator: `/coherence`
 - [ ] List personas: `/personas --detailed`
 - [ ] Try planning command: `/planning-brainstorming`
 - [ ] Check QA capabilities: `/qa-framework`
@@ -287,6 +288,6 @@ Quick lookup for all APM commands with essential information. For detailed docum
 
 ---
 
-*APM Commands Quick Reference - v4.2.0*
+*Coherence Commands Quick Reference - v4.2.0*
 *Coherence Framework | Enhanced TTS Audio Experience*
 *For detailed documentation, see comprehensive guides*

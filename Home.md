@@ -70,7 +70,7 @@ curl -L https://github.com/omayhemo/agentic-persona-mapping/releases/download/v4
 - **[Performance Optimization](05-advanced-performance-optimization)** - Tuning and scaling
 
 ### 📖 Quick References
-- **[Command Cheatsheet](quick-reference-command-cheatsheet)** - All commands at a glance
+- **[Command Cheatsheet](quick-reference-command-cheatsheet)** - All slash commands at a glance
 - **[Persona Cheatsheet](quick-reference-persona-cheatsheet)** - Persona capabilities overview
 - **[Workflow Cheatsheet](quick-reference-workflow-cheatsheet)** - Common development patterns
 
@@ -189,7 +189,7 @@ Engineering-grade persona management with seamless transitions, context preserva
 
 ## ⚠️ Critical Usage Notes
 
-### 🎯 ALWAYS Use Slash Commands
+### 🎯 **ALWAYS Use Native Claude Code Slash Commands**
 **COHERENCE REQUIRES SLASH COMMANDS FOR PRECISE PERSONA ORCHESTRATION**
 
 ✅ **CORRECT Usage:**
@@ -202,7 +202,7 @@ Engineering-grade persona management with seamless transitions, context preserva
 "Please load analyst"   "Act as developer"   "Be the QA"
 ```
 
-**Without slash commands:** 4.6x slower performance, missing files, no parallelism, 20x higher error rate.
+**Without native Claude Code slash commands:** 4.6x slower performance, missing files, no parallelism, 20x higher error rate.
 
 ### 📖 Essential Reading
 After installation, read the [Quick Start Guide](01-getting-started-quick-start-guide) for proper usage patterns and best practices.

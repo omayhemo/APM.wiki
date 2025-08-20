@@ -302,7 +302,7 @@ Test core APM functionality:
 
 ```bash
 # In Claude Code, run these commands one by one:
-# /ap
+# /coherence
 # /handoff dev
 # /wrap
 ```
@@ -381,7 +381,7 @@ For team environments, create shared configuration:
 
 ### Common Issues
 
-#### Issue: APM commands not recognized
+#### Issue: native Claude Code slash commands not recognized
 **Solution**: 
 - Verify `{{APM_ROOT}}/CLAUDE.md` exists
 - Check Claude Code is reading project CLAUDE.md
@@ -419,10 +419,10 @@ After completing initial setup:
 Your APM framework is now configured and ready for use. Test with:
 
 ```
-/ap
+/coherence
 ```
 
-This should activate the AP Orchestrator with full voice notifications and session management.
+This should activate the Coherence Orchestrator with full voice notifications and session management.
 
 ---
 

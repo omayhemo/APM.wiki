@@ -349,7 +349,7 @@ Read .apm/session_notes/session_notes.md
 - **Handoff Automation**: Automated handoff documentation generation
 
 ### Integration with APM Commands
-- **Automatic Documentation**: APM commands automatically update session notes
+- **Automatic Documentation**: native Claude Code slash commands automatically update session notes
 - **Context Awareness**: Commands check previous session context
 - **Progress Tracking**: Commands update project progress automatically
 - **Voice Notifications**: Audio feedback for session management actions

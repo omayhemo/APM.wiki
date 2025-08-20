@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document outlines the standard software development lifecycle using the Coherence APM Framework v4.2.0, utilizing the actual 67 available commands and 11 specialized personas for unified context engineering.
+This document outlines the standard software development lifecycle using the Coherence APM Framework v4.2.0, utilizing the actual 67 available slash commands and 11 specialized personas for unified context engineering.
 
 ## 🔄 Complete Project Lifecycle
 
@@ -232,7 +232,7 @@ Production deployment → Monitoring setup → Support handoff
 **Solution**:
 - Continuous session note updates
 - Regular backlog.md maintenance
-- Use `/ap` for project coordination and status updates
+- Use `/coherence` for project coordination and status updates
 
 ## 📊 Success Metrics
 

@@ -32,7 +32,7 @@ Comprehensive version history, changelog, and migration procedures for the Agent
 ### Key Improvements
 - **Documentation Overhaul**: Professional wiki structure with navigation and examples
 - **Unified Voice System**: Streamlined TTS configuration across Linux, macOS, Windows, WSL
-- **Command Consolidation**: All 67 commands accessible through consistent slash interface
+- **Command Consolidation**: All 67 slash commands accessible through consistent slash interface
 - **Orchestrated Intelligence**: Enhanced context sharing between specialized personas
 - **Installation Reliability**: Improved installer with comprehensive error handling
 - **Cross-Platform Stability**: Enhanced compatibility and error recovery
@@ -65,7 +65,7 @@ Comprehensive version history, changelog, and migration procedures for the Agent
 #### 🔧 Technical Improvements
 - **Voice System Unification**: Consolidated TTS providers and configuration with brand consistency
 - **Context Engineering**: Improved information flow between specialized agents
-- **Command Consistency**: Standardized interface across all 67 available commands
+- **Command Consistency**: Standardized interface across all 67 available slash commands
 - **Error Handling**: Enhanced installation and runtime error management
 - **Documentation Infrastructure**: Professional wiki organization with 8 major sections and comprehensive examples
 
@@ -199,7 +199,7 @@ Comprehensive version history, changelog, and migration procedures for the Agent
 - **Command Integration**: Full Claude Code command system
 
 #### 👥 Personas Introduced
-- **AP Orchestrator**: Central coordination
+- **Coherence Orchestrator**: Central coordination
 - **Analyst**: Requirements and user story creation
 - **Architect**: System design and technical specifications
 - **Developer**: Code implementation and testing

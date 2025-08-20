@@ -11,17 +11,17 @@ This guide covers the most frequently encountered problems when using the Cohere
 bash: /coherence: command not found
 -bash: coherence: command not found
 /coherence: No such file or directory
-/ap: command not found
+/coherence: command not found
 ```
 
-**Root Cause:** Coherence APM commands are not properly installed or not in correct project directory.
+**Root Cause:** Coherence native Claude Code slash commands are not properly installed or not in correct project directory.
 
 **Solution:**
 ```bash
 # Check Coherence APM installation
 ls -la /mnt/c/Code/agentic-persona-mapping/.apm/
 
-# Verify command files exist (67 total commands)
+# Verify command files exist (67 total slash commands)
 ls -la /mnt/c/Code/agentic-persona-mapping/.claude/commands/
 ls /mnt/c/Code/agentic-persona-mapping/.claude/commands/ | wc -l  # Should show 67
 
@@ -35,7 +35,7 @@ cd /mnt/c/Code/agentic-persona-mapping
 **Prevention:**
 - Always run commands from /mnt/c/Code/agentic-persona-mapping directory
 - Ensure `.claude/commands/` directory contains all 67 command files
-- Use `/coherence` as the primary activation command (not `/ap`)
+- Use `/coherence` as the primary activation command (not `/coherence`)
 
 ---
 
@@ -107,7 +107,7 @@ chmod +x /mnt/c/Code/agentic-persona-mapping/.apm/agents/scripts/tts-providers/*
 ```
 
 **Prevention:**
-- Run Coherence APM commands from proper directory with appropriate permissions
+- Run Coherence native Claude Code slash commands from proper directory with appropriate permissions
 - Don't use `sudo` unless specifically required in WSL environment
 
 ---
@@ -220,7 +220,7 @@ Multiple agents responding simultaneously
 ls -la /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/
 ls /mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/*.md | wc -l  # Should be 11+
 
-# Check command availability (67 total commands)
+# Check command availability (67 total slash commands)
 ls /mnt/c/Code/agentic-persona-mapping/.claude/commands/*.md | wc -l  # Should be 67
 
 # Test specific persona commands
@@ -267,7 +267,7 @@ mv {{APM_ROOT}}/session_notes/*.md {{APM_ROOT}}/session_notes/archive/
 
 # Restart APM cleanly
 /wrap
-/ap
+/coherence
 ```
 
 **Prevention:**
@@ -351,7 +351,7 @@ ls -la $PROJECT_ROOT/.apm/
 
 **Symptoms:**
 ```
-APM commands don't respect .gitignore
+native Claude Code slash commands don't respect .gitignore
 Session notes accidentally committed
 Permission conflicts with git operations
 ```

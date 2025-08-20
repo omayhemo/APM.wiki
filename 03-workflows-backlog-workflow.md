@@ -9,7 +9,7 @@ The backlog workflow in Coherence APM Framework v4.2.0 ensures systematic tracki
 ### Core Principles
 1. **Single Source of Truth**: `project_docs/backlog/backlog.md` is the authoritative project status
 2. **Unified Context Updates**: Status updated through session notes and persona workflows
-3. **Command-Driven Management**: Use actual 67 commands for backlog operations
+3. **Command-Driven Management**: Use actual 67 slash commands for backlog operations
 4. **Voice-Enhanced Tracking**: Audio notifications confirm backlog updates
 5. **Session-Based Progress**: All updates captured in `.apm/session_notes/` directory
 6. **Persona-Specific Responsibilities**: Each of the 11 personas has defined backlog roles

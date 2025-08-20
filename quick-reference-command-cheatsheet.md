@@ -4,8 +4,8 @@
 | Command | Description | Use When |
 |---------|-------------|----------|
 | `/coherence` | Launch Coherence Orchestrator | Starting new project or need guidance |
-| `/ap` | Legacy alias for orchestrator | Backward compatibility |
-| `/ap_orchestrator` | Direct orchestrator access | Advanced orchestration |
+| `/coherence` | Legacy alias for orchestrator | Backward compatibility |
+| `/coherence` | Direct orchestrator access | Advanced orchestration |
 | `/handoff [persona]` | Switch to another agent | Need different expertise |
 | `/switch [persona]` | Compact & switch personas | Quick context preservation |
 

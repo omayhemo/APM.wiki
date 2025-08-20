@@ -24,7 +24,7 @@ Need assistance with APM? This comprehensive guide provides multiple support cha
 ### Issue: APM Commands Not Recognized
 
 **Symptoms:**
-- `/ap` command returns "command not found"
+- `/coherence` command returns "command not found"
 - No APM personas available
 - Installation appears incomplete
 
@@ -75,14 +75,14 @@ echo "test" | espeak  # or say "test" on macOS
 3. **Disable Voice (Temporary)**
 ```bash
 export APM_VOICE_ENABLED=false
-/ap  # Should work without audio
+/coherence  # Native slash command execution
 ```
 
 ## ⚡ Performance Degradation
 
 ### Slow Command Execution
 
-**If APM commands take >30 seconds:**
+**If native Claude Code slash commands take >30 seconds:**
 
 1. **Check Native Sub-Agent Mode**
 ```bash
@@ -95,7 +95,7 @@ grep -r "Task tool" {{PROJECT_ROOT}}/.apm/agents/
 ```bash
 export APM_DEBUG_MODE=true
 export APM_PERFORMANCE_MONITORING=true
-/ap  # Monitor execution time
+/coherence  # Monitor slash command execution
 ```
 
 3. **Resource Optimization**
@@ -185,7 +185,7 @@ export APM_VERBOSE_LOGGING=true
 export APM_TRACE_EXECUTION=true
 
 # Run problematic command with full logging
-/ap 2>&1 | tee apm-debug.log
+/coherence 2>&1 | tee apm-debug.log
 ```
 
 #### Log Analysis
@@ -227,8 +227,8 @@ A: Yes! Follow the persona template in `{{PROJECT_ROOT}}/installer/templates/age
 
 ### Workflow Questions
 
-**Q: When should I use /ap vs direct persona activation?**
-A: Always start with `/ap` for new sessions or complex tasks. Use direct activation (`/dev`, `/qa`) only for simple, single-persona tasks.
+**Q: When should I use /coherence vs direct persona activation?**
+A: Always start with `/coherence` for new sessions or complex tasks. Use direct activation (`/dev`, `/qa`) only for simple, single-persona tasks.
 
 **Q: How do I handle long-running development sessions?**
 A: Use `/handoff [persona]` for context-preserving transitions and `/wrap` to properly archive sessions before ending.
@@ -242,7 +242,7 @@ A: `/handoff` preserves full context, while `/switch` compacts the session befor
 
 **1. Start Every Session with Orchestrator**
 ```bash
-/ap  # Provides optimal workflow planning
+/coherence  # Provides optimal workflow planning
 ```
 
 **2. Leverage Parallel Commands for Complex Tasks**
@@ -427,7 +427,7 @@ Before requesting help, please:
 
 - [ ] Read the [troubleshooting section](#-troubleshooting-guide)
 - [ ] Check [FAQ](#-frequently-asked-questions) for common solutions
-- [ ] Verify your APM installation with `/ap`
+- [ ] Verify your APM installation with `/coherence`
 - [ ] Review recent session notes for context
 - [ ] Enable debug mode if experiencing issues
 - [ ] Prepare reproduction steps and error logs

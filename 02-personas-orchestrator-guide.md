@@ -285,7 +285,7 @@ TTS_VOICE_ORCHESTRATOR_PIPER="ryan"
 ## 🔗 Resource References
 
 ### **Configuration Files**
-- **Knowledge Base**: `/mnt/c/Code/agentic-persona-mapping/.apm/agents/data/ap-kb.md`
+- **Knowledge Base**: `/mnt/c/Code/agentic-persona-mapping/.apm/agents/data/coherence-kb.md`
 - **Orchestrator Config**: `/mnt/c/Code/agentic-persona-mapping/.apm/agents/ide-coherence-orchestrator.cfg.md`
 - **Communication Standards**: `/mnt/c/Code/agentic-persona-mapping/.apm/agents/personas/communication_standards.md`
 

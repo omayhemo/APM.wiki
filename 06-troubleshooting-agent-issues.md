@@ -13,7 +13,7 @@ This guide addresses problems specific to Coherence APM agent personas, their ac
 
 ### Available Agents (11 Personas)
 - **Coherence Orchestrator** (`/coherence`): Primary unified context engineering activation
-- **AP Orchestrator** (`/ap`): Legacy central coordination (redirects to coherence)
+- **Coherence Orchestrator** (`/coherence`): Legacy central coordination (redirects to coherence)
 - **Analyst** (`/analyst`): Research and data analysis
 - **Architect** (`/architect`): System architecture and design
 - **Design Architect** (`/design-architect`): UI/UX architecture
@@ -116,7 +116,7 @@ rm -f {{APM_ROOT}}/session_notes/current_session.md
 /wrap --force
 
 # Start fresh with single agent
-/ap
+/coherence
 /handoff dev  # Single agent activation
 ```
 
@@ -172,7 +172,7 @@ cp -r {{APM_ROOT}}/agents/personas {{APM_ROOT}}/agents/personas.backup
 cp -r {{APM_ROOT}}/config/default/personas/* {{APM_ROOT}}/agents/personas/
 
 # Test agent activation
-/ap
+/coherence
 /dev --test-mode
 ```
 
@@ -268,7 +268,7 @@ touch {{APM_ROOT}}/session_notes/test-write.md && rm {{APM_ROOT}}/session_notes/
 **Handoff Repair:**
 ```bash
 # Use proper handoff sequence
-/ap  # Start with orchestrator
+/coherence  # Start with orchestrator
 /handoff dev  # Explicit handoff
 
 # For problematic handoffs, use switch with compaction
@@ -315,7 +315,7 @@ wc -c {{APM_ROOT}}/session_notes/*.md
 
 # Or create fresh context summary
 /wrap --create-summary
-/ap
+/coherence
 ```
 
 ---
@@ -503,7 +503,7 @@ EOF
 /qa --test-persona --verbose
 
 # Test agent handoff capabilities
-/ap --test-handoffs --verbose
+/coherence --test-handoffs --verbose
 
 # Test parallel agent coordination
 /parallel-test --test-coordination --verbose
@@ -556,7 +556,7 @@ rm -f {{APM_ROOT}}/state/*.lock
 rm -f {{APM_ROOT}}/session_notes/current_session.md
 
 # Restart APM system
-/ap --recovery-mode
+/coherence --recovery-mode
 ```
 
 ### Individual Agent Reset

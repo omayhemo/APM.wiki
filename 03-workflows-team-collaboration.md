@@ -12,7 +12,7 @@ Effective team collaboration using the Coherence APM Framework v4.2.0 requires c
 3. **Voice-Enhanced Communication**: Audio notifications provide real-time progress updates
 4. **Session-Based Coordination**: Session notes maintain team coordination and handoffs
 5. **Collective Context Preservation**: Shared responsibility for maintaining unified project context
-6. **Command-Driven Workflows**: Consistent use of 67 available commands across team
+6. **Command-Driven Workflows**: Consistent use of 67 available slash commands across team
 
 ### Collaboration Models
 
@@ -351,7 +351,7 @@ Team members work on areas of expertise with cross-collaboration
 ## 🛠️ APM Commands for Team Collaboration
 
 ### Coordination Commands
-- `/ap` - Team lead coordination and orchestration
+- `/coherence` - Team lead coordination and orchestration
 - `/stakeholder-review` - Include stakeholders in team decisions
 - `/parallel-*` - Multiple team members working on related tasks
 

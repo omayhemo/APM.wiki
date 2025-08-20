@@ -16,7 +16,7 @@ APM v4.0.0's native sub-agent architecture delivers unprecedented performance im
 
 ```mermaid
 graph TD
-    A[User Request] --> B[AP Orchestrator]
+    A[User Request] --> B[Coherence Orchestrator]
     B --> C[Native Sub-Agent Pool]
     C --> D[Developer Agent]
     C --> E[Architect Agent]
@@ -426,7 +426,7 @@ performance_tests:
       concurrent_users: 10
       duration_minutes: 30
       operations:
-        - "/ap_orchestrator"
+        - "/coherence"
         - "/parallel-sprint"
         - "/qa-framework"
       success_criteria:

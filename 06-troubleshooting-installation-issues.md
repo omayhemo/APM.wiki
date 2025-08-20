@@ -65,7 +65,7 @@ cd /mnt/c/Code/agentic-persona-mapping
 ls -la .apm/
 ls -la .claude/commands/
 
-# Verify all 67 commands are installed
+# Verify all 67 slash commands are installed
 ls .claude/commands/*.md | wc -l  # Should return 67
 
 # Check coherence command specifically
@@ -170,7 +170,7 @@ fi
 if [ ! -d "{{APM_ROOT}}/session_notes" ]; then
     echo "Missing: Session management"
 fi
-if [ ! -f "{{PROJECT_ROOT}}/.claude/commands/ap.md" ]; then
+if [ ! -f "{{PROJECT_ROOT}}/.claude/commands/coherence.md" ]; then
     echo "Missing: Command definitions"
 fi
 
@@ -220,7 +220,7 @@ source ~/.bashrc
 **Symptoms:**
 ```
 APM installs but Claude Code doesn't recognize commands
-/ap command not found in Claude Code
+/coherence command not found in Claude Code
 Commands exist but don't execute properly
 ```
 
@@ -235,7 +235,7 @@ cat ~/.claude/config.json | grep -A 5 -B 5 commands
 ls -la {{PROJECT_ROOT}}/.claude/commands/
 
 # Check command file format
-head -5 {{PROJECT_ROOT}}/.claude/commands/ap.md
+head -5 {{PROJECT_ROOT}}/.claude/commands/coherence.md
 
 # Reinstall Claude Code integration
 ./install.sh --claude-integration-only
@@ -312,7 +312,7 @@ cp -r {{APM_ROOT}}/session_notes {{APM_ROOT}}/session_notes.backup
 ./uninstall.sh --complete-removal
 # or manually:
 rm -rf {{APM_ROOT}}
-rm -rf {{PROJECT_ROOT}}/.claude/commands/ap*.md
+rm -rf {{PROJECT_ROOT}}/.claude/commands/coherence*.md
 rm -rf {{PROJECT_ROOT}}/.claude/commands/parallel*.md
 
 # Clean install
@@ -384,7 +384,7 @@ cd apm-framework/installer/
 **Command Integration:**
 ```bash
 # Claude Code commands installed
-[ -f "{{PROJECT_ROOT}}/.claude/commands/ap.md" ] && echo "✓ AP command installed" || echo "✗ AP command missing"
+[ -f "{{PROJECT_ROOT}}/.claude/commands/coherence.md" ] && echo "✓ AP command installed" || echo "✗ AP command missing"
 [ -f "{{PROJECT_ROOT}}/.claude/commands/dev.md" ] && echo "✓ Developer command installed" || echo "✗ Developer command missing"
 ```
 
@@ -408,7 +408,7 @@ cd {{PROJECT_ROOT}}
 echo "Testing basic APM activation..."
 
 # This should work without errors
-/ap --test-mode
+/coherence --test-mode
 
 # Check for proper session creation
 ls -la {{APM_ROOT}}/session_notes/ | tail -3
@@ -432,7 +432,7 @@ cp -r {{APM_ROOT}}/config ~/apm-backup/$(date +%Y%m%d)/
 
 # 3. Complete removal
 rm -rf {{APM_ROOT}}
-rm -rf {{PROJECT_ROOT}}/.claude/commands/ap*.md
+rm -rf {{PROJECT_ROOT}}/.claude/commands/coherence*.md
 rm -rf {{PROJECT_ROOT}}/.claude/commands/parallel*.md
 
 # 4. Fresh installation

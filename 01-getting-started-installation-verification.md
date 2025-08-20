@@ -31,7 +31,7 @@ ls -la {{PROJECT_ROOT}}/.apm/agents/personas/
 ```
 
 **Expected Personas:**
-- `ap_orchestrator.md` - Central coordinator
+- `coherence.md` - Central coordinator
 - `developer.md` - Full-stack development
 - `architect.md` - System design
 - `qa.md` - Quality assurance
@@ -58,7 +58,7 @@ Open Claude Code and test core commands:
 
 ```bash
 # Test orchestrator activation
-/ap
+/coherence
 ```
 
 **Expected Behavior:**
@@ -100,7 +100,7 @@ Open Claude Code and test core commands:
 
 **Test Sequence:**
 ```bash
-1. /ap                    # Start orchestrator
+1. /coherence                    # Start orchestrator
 2. /handoff developer     # Transition to developer
 3. /switch architect      # Switch to architect with session compaction
 4. /wrap                  # Archive session with summary
@@ -129,7 +129,7 @@ ls .apm/agents/scripts/tts-manager.sh
 
 ### Issue: Command Not Found
 
-**Symptom:** `/ap` command not recognized
+**Symptom:** `/coherence` command not recognized
 
 **Solutions:**
 
@@ -177,7 +177,7 @@ cp {{PROJECT_ROOT}}/.claude/commands/* ~/.claude/commands/
 
 ### Issue: Slow Performance
 
-**Symptom:** APM commands take longer than expected
+**Symptom:** native Claude Code slash commands take longer than expected
 
 **Solutions:**
 

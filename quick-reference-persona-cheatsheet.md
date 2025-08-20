@@ -12,7 +12,7 @@
 
 **Don't use when:** You know exactly what type of work you need done
 
-**Commands available:** 67 total commands across all personas
+**Commands available:** 67 total slash commands across all personas
 
 ---
 
@@ -159,7 +159,7 @@
 
 ---
 
-### 🎭 **AP Orchestrator** (`/ap` or `/ap_orchestrator`)
+### 🎭 **Coherence Orchestrator** (`/coherence` or `/coherence`)
 **Legacy personas for backward compatibility**
 - Redirects to `/coherence` for unified experience
 - Maintains context from previous APM versions
@@ -268,7 +268,7 @@ Not sure what you need? → /coherence
 "Load architect"     # Imprecise - missing files
 ```
 
-**Without slash commands:** 4.6x slower, missing files, no parallelism, 20x error rate.
+**Without native Claude Code slash commands:** 4.6x slower, missing files, no parallelism, 20x error rate.
 
 ---
 **11 Expert Personas** | **67 Total Commands** | **6 Parallel Commands** | **Up to 4-8x Performance**

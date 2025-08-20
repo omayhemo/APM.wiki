@@ -71,8 +71,8 @@ What do you need to do?
 "Initialize unified context engineering"
 ```
 
-### 🔧 AP Orchestrator (Legacy)
-**Command:** `/ap_orchestrator`
+### 🔧 Coherence Orchestrator (Legacy)
+**Command:** `/coherence`
 
 **When to Use:**
 - Legacy system compatibility
@@ -168,7 +168,7 @@ What do you need to do?
 "Design architecture for a chat application"
 "Choose the tech stack for our project"
 "Plan microservices architecture"
-"Design the API structure"
+"Design the Coherence systemI structure"
 ```
 
 **Parallel Alternative:** `/parallel-architecture` (75% faster)
@@ -449,7 +449,7 @@ Agents share session notes - no need to repeat information.
 | Create stories | SM | PO | `/parallel-next-story` |
 | Write code | Developer/Senior Dev | - | Multiple developers |
 | Test code | QA | Developer | `/parallel-qa-framework` |
-| Coordinate | Coherence Orchestrator | AP Orchestrator (legacy) | - |
+| Coordinate | Coherence Orchestrator | Coherence Orchestrator (legacy) | - |
 
 ---
 

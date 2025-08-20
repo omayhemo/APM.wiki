@@ -33,7 +33,7 @@ All voice scripts are located in: `.apm/agents/voice/`
 
 ### Default Voice Scripts
 
-- `speakOrchestrator.sh` - AP Orchestrator voice
+- `speakOrchestrator.sh` - Coherence Orchestrator voice
 - `speakDeveloper.sh` - Developer persona voice
 - `speakArchitect.sh` - System Architect voice
 - `speakDesignArchitect.sh` - Design Architect voice
@@ -132,7 +132,7 @@ say "Coherence APM voice test"
 say -v "?"
 
 # Test specific voices
-say -v "Alex" "AP Orchestrator activated"
+say -v "Alex" "Coherence Orchestrator activated"
 say -v "Samantha" "Developer ready for coding tasks"
 say -v "Tom" "System architecture review complete"
 ```
@@ -307,7 +307,7 @@ Triggered when personas are activated:
 
 ```bash
 # Example activation messages
-"AP Orchestrator activated. Loading configuration and persona network."
+"Coherence Orchestrator activated. Loading configuration and persona network."
 "Developer ready. Current project: {{PROJECT_NAME}}. Sprint: {{SPRINT_NAME}}."
 "System Architect online. Architecture review mode active."
 ```
@@ -371,7 +371,7 @@ Triggered during persona transitions:
     "volume": 0.9,
     "characteristics": "authoritative, clear",
     "message_templates": {
-      "activation": "AP Orchestrator online. Coordinating {{ACTIVE_AGENTS}} agents. System ready.",
+      "activation": "Coherence Orchestrator online. Coordinating {{ACTIVE_AGENTS}} agents. System ready.",
       "delegation": "Delegating {{TASK_TYPE}} to {{TARGET_PERSONA}}. Context transferred.",
       "completion": "Coordination complete. {{TASKS_COMPLETED}} tasks finished successfully.",
       "error": "System issue detected. {{ERROR_TYPE}}. Initiating recovery procedures."

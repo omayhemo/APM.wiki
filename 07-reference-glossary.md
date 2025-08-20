@@ -80,7 +80,7 @@ The sequence of operations executed when an APM command is invoked, including se
 The 11 distinct AI agents that handle different aspects of software development: Analyst, Architect, Developer, Project Manager, Product Owner, QA Engineer, Scrum Master, Design Architect, plus the Coherence Orchestrator.
 
 **Slash Command Activation**
-The unified system for activating personas using slash commands (e.g., `/developer`, `/qa`, `/architect`) integrated with Claude Code's command interface.
+The unified system for activating personas using native Claude Code slash commands (e.g., `/developer`, `/qa`, `/architect`) integrated with Claude Code's command interface.
 
 ---
 
@@ -114,7 +114,7 @@ Audio feedback system that confirms persona activation and provides audible upda
 ### **S**
 
 **Slash Commands**
-The 67 available commands accessible through Claude Code's slash command interface, covering all development workflows and persona activations.
+The 67 available slash commands accessible through Claude Code's slash command interface, covering all development workflows and persona activations.
 
 **Slash Command Router**
 The intelligent system that processes and routes the 67 available slash commands to appropriate persona or workflow handlers.
@@ -328,7 +328,7 @@ ML-powered system that identifies unusual patterns in test execution, performanc
 A test optimization approach that runs tests most likely to fail first, reducing overall testing time and providing faster feedback.
 
 **Framework Integration**
-The seamless integration of QA tools and processes into the APM workflow, including automated testing and quality metrics.
+The seamless integration of QA tools and processes into the Coherence system workflow, including automated testing and quality metrics.
 
 ### **P**
 
@@ -416,7 +416,7 @@ The unified system for generating all APM files from templates, ensuring consist
 ### **C**
 
 **Command Recognition**
-The system that identifies and executes APM commands when users type keywords like "ap", "developer", or "qa".
+The system that identifies and executes native Claude Code slash commands when users type slash commands like "/coherence", "developer", or "qa".
 
 **Cross-Platform Compatibility**
 APM's ability to function across different operating systems (Linux, macOS, Windows, WSL) with appropriate adaptations.
@@ -519,7 +519,7 @@ The use of APM to automate repetitive development tasks and enforce consistent p
 | Acronym | Full Form | Definition |
 |---------|-----------|------------|
 | **APM** | Agentic Persona Mapping | The core framework for AI persona-based development |
-| **AP** | Agent Persona | Prefix for APM agent roles (AP Orchestrator, AP Developer, etc.) |
+| **AP** | Agent Persona | Prefix for APM agent roles (Coherence Orchestrator, AP Developer, etc.) |
 | **AI/ML** | Artificial Intelligence/Machine Learning | Advanced analytics capabilities in QA framework |
 | **CLI** | Command Line Interface | Text-based interface for system interaction |
 | **CI/CD** | Continuous Integration/Continuous Deployment | Automated build and deployment pipeline |
@@ -543,7 +543,7 @@ The use of APM to automate repetitive development tasks and enforce consistent p
 - **Activation Commands**: `/persona-name` (e.g., `/developer`, `/qa`)
 - **Parallel Commands**: `/parallel-command` (e.g., `/parallel-sprint`)
 - **Session Commands**: `/handoff`, `/switch`, `/wrap`
-- **Framework Commands**: `/qa-framework`, `/ap_orchestrator`
+- **Framework Commands**: `/qa-framework`, `/coherence`
 
 ### File Patterns
 - **Session Notes**: `YYYY-MM-DD-HH-mm-ss-Description.md`

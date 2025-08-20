@@ -2,7 +2,7 @@
 
 ## Overview
 
-This comprehensive workflow guides you from initial concept through deployed, production-ready software using the Coherence APM Framework v4.2.0 with its 67 commands and 11 specialized personas. Perfect for complex projects requiring thorough planning and execution with unified context engineering.
+This comprehensive workflow guides you from initial concept through deployed, production-ready software using the Coherence APM Framework v4.2.0 with its 67 slash commands and 11 specialized personas. Perfect for complex projects requiring thorough planning and execution with unified context engineering.
 
 ## 🌟 The Complete Journey Map
 
@@ -357,7 +357,7 @@ Production monitoring → /qa-anomaly → Issue detection → /parallel-course-c
 ## 🛠️ Essential APM Commands by Phase
 
 ### Phase 1 (Concept)
-- `/ap` - Project orchestration
+- `/coherence` - Project orchestration
 - `/analyst` - Market and feasibility analysis
 - `/research-prompt` - Competitive intelligence
 

@@ -71,7 +71,7 @@ Based on APM v4.2.0 metrics:
 
 ### Core Development Personas
 
-#### **AP Orchestrator** - The Conductor 🎼
+#### **Coherence Orchestrator** - The Conductor 🎼
 - **Role**: Project coordination and resource optimization
 - **Capabilities**: Sprint planning, persona coordination, progress synthesis
 - **Specialization**: Identifying optimal workflows and eliminating bottlenecks
@@ -157,7 +157,7 @@ The largest modernization effort in APM history:
 
 **1. Start with the Orchestrator**
 ```bash
-/ap  # Always begin with orchestrator activation
+/coherence  # Always begin with orchestrator activation
 ```
 **Why**: Orchestrator provides optimal workflow planning and persona coordination.
 

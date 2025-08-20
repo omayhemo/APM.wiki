@@ -28,15 +28,15 @@ Before starting, ensure:
 
 ## 🚀 Phase 1: Project Initialization (15 minutes)
 
-### Step 1: Launch the AP Orchestrator
+### Step 1: Launch the Coherence Orchestrator
 
 ```bash
-/ap
+/coherence
 ```
 
 **Expected Response:**
 ```
-🎼 AP Orchestrator: Initializing project coordination system...
+🎼 Coherence Orchestrator: Initializing project coordination system...
 
 Session established: 2024-01-15-14-30-00-TaskApp-Tutorial.md
 Available personas loaded: Developer, Architect, QA, PM, PO, SM
@@ -311,7 +311,7 @@ PERFORMANCE METRICS:
 
 **Session Summary:**
 ```
-🎼 AP Orchestrator: Project completion summary...
+🎼 Coherence Orchestrator: Project completion summary...
 
 PROJECT DELIVERED: Task Management Application
 
@@ -369,7 +369,7 @@ ARCHITECTURE ACHIEVEMENTS:
 After completing this tutorial, you've mastered:
 
 ### ✅ APM Orchestration
-- Starting projects with `/ap` orchestrator
+- Starting projects with `/coherence` orchestrator
 - Coordinating multiple specialized personas
 - Real-time progress monitoring and synthesis
 
@@ -394,7 +394,7 @@ After completing this tutorial, you've mastered:
 
 **1. Add Advanced Features**
 ```bash
-/ap
+/coherence
 "Add advanced features: task dependencies, time tracking, and team workspaces"
 ```
 

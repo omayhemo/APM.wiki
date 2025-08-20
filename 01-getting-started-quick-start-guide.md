@@ -20,7 +20,7 @@ Before starting, ensure you have:
 Check that APM is properly installed:
 
 ```bash
-# List the APM directory structure
+# List the Coherence directory structure
 ls -la .apm/
 
 # You should see:
@@ -30,26 +30,26 @@ ls -la .apm/
 # - rules/        (operational guidelines)
 ```
 
-### Minute 2: Activate the AP Orchestrator
+### Minute 2: Activate the Coherence Orchestrator
 
-The AP Orchestrator is your central command center. Activate it:
+The Coherence Orchestrator is your central command center. Activate it:
 
 ```bash
-ap
+/coherence
 ```
 
 **What happens:**
-- The Orchestrator initializes the APM system
+- The Orchestrator initializes the Coherence system
 - Loads all 11 agent personas
 - Prepares parallel execution capabilities
 - You'll hear a voice notification (if TTS is enabled)
 
 **Expected response:**
 ```
-✓ AP Orchestrator initialized with comprehensive APM system knowledge
+✓ Coherence Orchestrator initialized with comprehensive APM system knowledge
 
 Welcome to the Agentic Persona Mapping Framework v4.2.0!
-I'm your AP Orchestrator, ready to coordinate your development workflow.
+I'm your Coherence Orchestrator, ready to coordinate your development workflow.
 ```
 
 ### Minute 3: Meet Your First Agent
@@ -110,7 +110,7 @@ You've successfully:
 2. ✅ Activated the central Orchestrator
 3. ✅ Used your first specialized agent
 4. ✅ Experienced parallel execution
-5. ✅ Discovered available commands
+5. ✅ Discovered available slash commands
 
 ---
 
@@ -217,7 +217,7 @@ APM maintains context between agents:
 - No need to repeat information
 
 ### 4. Trust the Process
-Follow the APM workflow:
+Follow the Coherence systemM workflow:
 1. Research with Analyst
 2. Plan with PM
 3. Design with Architect
@@ -281,7 +281,7 @@ APM tracks your work automatically:
 
 ### "Agent not responding as expected"
 **Solution:** Ensure proper activation:
-1. First run `ap` to initialize
+1. First use `/coherence` slash command to initialize
 2. Then use agent commands
 
 ### "Parallel commands seem slow"
@@ -295,17 +295,17 @@ APM tracks your work automatically:
 
 Now that you're up and running:
 
-1. **Read** [`understanding-apm.md`](understanding-apm) - Deep dive into concepts
-2. **Try** [`first-project-tutorial.md`](first-project-tutorial) - Complete walkthrough
-3. **Explore** [`../02-personas/persona-selection-guide.md`](.02-personas-persona-selection-guide) - Choose the right agent
-4. **Master** [`../03-workflows/parallel-development.md`](.03-workflows-parallel-development) - Maximum speed
+1. **Read** [understanding-apm](01-getting-started-understanding-apm) - Deep dive into concepts
+2. **Try** [first-project-tutorial](01-getting-started-first-project-tutorial) - Complete walkthrough
+3. **Explore** [persona-selection-guide](02-personas-persona-selection-guide) - Choose the right agent
+4. **Master** [parallel-development](03-workflows-parallel-development) - Maximum speed
 
 ---
 
 ## 🎯 Quick Command Reference
 
 ### Essential Commands
-- `ap` - Start AP Orchestrator
+- `ap` - Start Coherence Orchestrator
 - `/analyst` - Research & requirements
 - `/pm` - Product management
 - `/architect` - System design
@@ -328,15 +328,15 @@ Now that you're up and running:
 ## 🆘 Getting Help
 
 - **Quick Help:** Type `/help` or `/help [topic]`
-- **Documentation:** You're in it! Browse [`../`](.) for more
-- **Troubleshooting:** See [`../07-troubleshooting/common-issues.md`](.07-troubleshooting-common-issues)
+- **Documentation:** You're in it! Browse [Home](Home) for more
+- **Troubleshooting:** See [common-issues](06-troubleshooting-common-issues)
 
 ---
 
 ## 🎉 Congratulations!
 
 You're now ready to use APM for accelerated development. Remember:
-- Start with `ap` to initialize
+- Begin with `/coherence` slash command to initialize
 - Use the right agent for each task
 - Leverage parallel commands for speed
 - Follow the workflow for best results
@@ -345,4 +345,4 @@ You're now ready to use APM for accelerated development. Remember:
 
 ---
 
-*Next: [`understanding-apm.md`](understanding-apm) - Learn the core concepts behind APM*
+*Next: [understanding-apm](01-getting-started-understanding-apm) - Learn the core concepts behind APM*

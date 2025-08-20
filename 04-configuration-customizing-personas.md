@@ -26,7 +26,7 @@ Master persona definitions are stored in:
 `{{INSTALLER_ROOT}}/personas/_master/`
 
 Each persona has a corresponding JSON file:
-- `orchestrator.persona.json` - AP Orchestrator
+- `orchestrator.persona.json` - Coherence Orchestrator
 - `analyst.persona.json` - Business Analyst
 - `architect.persona.json` - System Architect
 - `design-architect.persona.json` - Design Architect

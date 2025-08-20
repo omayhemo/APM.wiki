@@ -7,7 +7,7 @@ This guide addresses performance-related problems in the Coherence APM Framework
 ### Expected Performance Baselines
 
 **Coherence APM v4.2.0 Performance Baselines:**
-- **Command Execution**: < 2 seconds for simple commands (67 total commands)
+- **Command Execution**: < 2 seconds for simple commands (67 total slash commands)
 - **Persona Activation**: < 3 seconds with TTS notifications (11 personas)
 - **Coherence Orchestrator**: < 5 seconds for initialization with unified context engineering
 - **Session Management**: < 1 second for context transfer and archiving
@@ -112,7 +112,7 @@ echo "SESSION_CLEANUP_INTERVAL=3600" >> {{APM_ROOT}}/config/performance.conf
 
 # Restart with memory constraints
 /wrap --compact-memory
-/ap --memory-limit 100M
+/coherence --memory-limit 100M
 ```
 
 **Advanced Memory Management:**
@@ -396,7 +396,7 @@ source {{APM_ROOT}}/config/performance.conf
 **Resource Allocation:**
 ```bash
 # Allocate dedicated resources for APM
-nice -n -10 /ap  # Higher priority
+nice -n -10 /coherence  # Higher priority
 ionice -c 1 -n 4  # Real-time I/O scheduling
 
 # Use memory mapping for large files
@@ -408,7 +408,7 @@ echo "MEMORY_MAP_SESSIONS=true" >> {{APM_ROOT}}/config/performance.conf
 **Session Management:**
 ```bash
 # Use efficient session patterns
-/ap --quick-start  # Skip verbose initialization
+/coherence --quick-start  # Skip verbose initialization
 /dev --fast-mode   # Reduce context loading
 /handoff architect --minimal-context  # Faster handoffs
 ```
@@ -431,7 +431,7 @@ echo "MEMORY_MAP_SESSIONS=true" >> {{APM_ROOT}}/config/performance.conf
 ```bash
 # Basic command performance
 echo "=== Basic Command Performance ===" > performance-report.txt
-(time /ap --test-mode) 2>> performance-report.txt
+(time /coherence --test-mode) 2>> performance-report.txt
 (time /dev --test-mode) 2>> performance-report.txt
 (time /architect --test-mode) 2>> performance-report.txt
 
@@ -519,7 +519,7 @@ find {{APM_ROOT}}/session_notes/ -size +1M -exec mv {} {{APM_ROOT}}/session_note
 
 # Restart with minimal configuration
 export APM_MINIMAL_MODE=true
-/ap --recovery-mode
+/coherence --recovery-mode
 ```
 
 ### Performance Reset
@@ -532,7 +532,7 @@ truncate -s 0 {{APM_ROOT}}/logs/performance.log
 
 # Restart APM with fresh session
 /wrap --force
-/ap --clean-start
+/coherence --clean-start
 ```
 
 ---
