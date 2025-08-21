@@ -326,8 +326,7 @@ wc -c {{APM_ROOT}}/session_notes/*.md
 
 **Symptoms:**
 ```
-/parallel commands don't show expected performance improvement
-Some parallel agents fail to execute
+/parallel commands don't show expected Some parallel agents fail to execute
 Coordination between parallel agents breaks down
 ```
 
@@ -361,7 +360,7 @@ export APM_PARALLEL_WORKERS=2
 export APM_WORKER_MEMORY=50M
 
 # Test optimized parallel operation
-/parallel-architecture --workers=2
+/planning-architecture --workers=2
 ```
 
 ---

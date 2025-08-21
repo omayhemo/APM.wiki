@@ -416,7 +416,7 @@ echo "MEMORY_MAP_SESSIONS=true" >> {{APM_ROOT}}/config/performance.conf
 **Parallel Operations:**
 ```bash
 # Optimize parallel command usage
-/parallel-architecture --workers=2  # Match CPU cores
+/planning-architecture --workers=2  # Match CPU cores
 /parallel-test --batch-size=10      # Optimal batch size
 /parallel-development --memory-aware # Respect memory limits
 ```
@@ -438,7 +438,7 @@ echo "=== Basic Command Performance ===" > performance-report.txt
 # Parallel operation benchmarks
 echo "=== Parallel Operation Performance ===" >> performance-report.txt
 (time /parallel-test --benchmark) 2>> performance-report.txt
-(time /parallel-architecture --benchmark) 2>> performance-report.txt
+(time /planning-architecture --benchmark) 2>> performance-report.txt
 ```
 
 **Session Management Benchmarks:**
@@ -495,8 +495,7 @@ For each issue type:
 # Analyze system bottlenecks
 {{APM_ROOT}}/scripts/bottleneck-analysis.sh
 
-# Create performance improvement plan
-{{APM_ROOT}}/scripts/optimization-planner.sh
+# Create {{APM_ROOT}}/scripts/optimization-planner.sh
 ```
 
 ---

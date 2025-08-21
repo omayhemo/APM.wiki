@@ -16,23 +16,23 @@ Coherence APM Framework v4.2.0 provides coordinated execution through:
 
 ### Available Parallel Commands
 The framework provides 6 actual parallel commands:
-- **`/parallel-planning-stories`**: Batch story creation and planning
-- **`/parallel-qa-framework`**: Comprehensive testing setup and validation
-- **`/parallel-regression-suite`**: Coordinated test execution and validation
-- **`/parallel-next-story`**: Sprint continuation and story progression
-- **`/parallel-qa-acceptance-criteria`**: Quality validation and acceptance testing
-- **`/parallel-planning-checklist`**: Coordinated verification and validation
+- **`/planning-stories`**: Batch story creation and planning
+- **`/qa-framework`**: Comprehensive testing setup and validation
+- **`/qa-regression-suite`**: Coordinated test execution and validation
+- **`/planning-next-story`**: Sprint continuation and story progression
+- **`/qa-acceptance-criteria`**: Quality validation and acceptance testing
+- **`/planning-checklist`**: Coordinated verification and validation
 
 ## 🎯 When to Use Parallel Commands
 
 ### Perfect Use Cases
 **✅ Use Parallel Commands For:**
-- **Story Planning**: Use `/parallel-planning-stories` for batch story creation
-- **QA Setup**: Use `/parallel-qa-framework` for comprehensive testing coordination
-- **Regression Testing**: Use `/parallel-regression-suite` for coordinated test execution
-- **Sprint Continuation**: Use `/parallel-next-story` for efficient story progression
-- **Acceptance Validation**: Use `/parallel-qa-acceptance-criteria` for quality validation
-- **Checklist Coordination**: Use `/parallel-planning-checklist` for verification workflows
+- **Story Planning**: Use `/planning-stories` for batch story creation
+- **QA Setup**: Use `/qa-framework` for comprehensive testing coordination
+- **Regression Testing**: Use `/qa-regression-suite` for coordinated test execution
+- **Sprint Continuation**: Use `/planning-next-story` for efficient story progression
+- **Acceptance Validation**: Use `/qa-acceptance-criteria` for quality validation
+- **Checklist Coordination**: Use `/planning-checklist` for verification workflows
 
 **❌ Avoid Parallel Commands For:**
 - **Simple Tasks**: Single component changes better handled by individual personas
@@ -44,7 +44,7 @@ The framework provides 6 actual parallel commands:
 
 ### Pattern 1: Story Planning Coordination
 ```
-/parallel-planning-stories → Coordinated story creation and acceptance criteria
+/planning-stories → Coordinated story creation and acceptance criteria
 ```
 
 **When to Use**: Batch story creation for sprint planning
@@ -59,7 +59,7 @@ The framework provides 6 actual parallel commands:
 
 ### Pattern 2: QA Framework Setup
 ```
-/parallel-qa-framework → Coordinated testing setup and validation
+/qa-framework → Coordinated testing setup and validation
 ```
 
 **When to Use**: Comprehensive testing framework establishment
@@ -74,7 +74,7 @@ The framework provides 6 actual parallel commands:
 
 ### Pattern 3: Regression Testing Coordination
 ```
-/parallel-regression-suite → Coordinated test execution and validation
+/qa-regression-suite → Coordinated test execution and validation
 ```
 
 **When to Use**: Comprehensive regression testing across system components
@@ -89,7 +89,7 @@ The framework provides 6 actual parallel commands:
 
 ### Pattern 4: Sprint Continuation Planning
 ```
-/parallel-next-story → Coordinated next story identification and planning
+/planning-next-story → Coordinated next story identification and planning
 ```
 
 **When to Use**: Efficient transition to next stories in sprint workflow
@@ -106,7 +106,7 @@ The framework provides 6 actual parallel commands:
 
 ### Available Parallel Commands (6 Total)
 
-#### `/parallel-planning-stories` - Batch Story Creation
+#### `/planning-stories` - Batch Story Creation
 **Purpose**: Coordinated story creation and planning
 - **Function**: Creates multiple user stories with unified context
 - **Benefits**: Consistent story format and acceptance criteria
@@ -118,35 +118,35 @@ The framework provides 6 actual parallel commands:
 - Clear understanding of user needs
 - Access to project documentation
 
-#### `/parallel-qa-framework` - Testing Framework Setup
+#### `/qa-framework` - Testing Framework Setup
 **Purpose**: Comprehensive testing framework establishment
 - **Function**: Coordinates testing setup across multiple components
 - **Benefits**: Unified testing approach and quality standards
 - **Integration**: Session notes capture testing decisions and frameworks
 - **Voice Feedback**: Audio confirmation of framework setup
 
-#### `/parallel-regression-suite` - Coordinated Test Execution
+#### `/qa-regression-suite` - Coordinated Test Execution
 **Purpose**: Comprehensive regression testing coordination
 - **Function**: Executes and coordinates regression test suites
 - **Benefits**: Unified test result analysis and issue tracking
 - **Integration**: Updates test results in session notes
 - **Voice Feedback**: Audio notification of test completion
 
-#### `/parallel-next-story` - Sprint Continuation
+#### `/planning-next-story` - Sprint Continuation
 **Purpose**: Efficient transition to next stories in workflow
 - **Function**: Coordinates next story identification and planning
 - **Benefits**: Seamless sprint momentum and context preservation
 - **Integration**: Maintains sprint context in session notes
 - **Voice Feedback**: Audio confirmation of story transition
 
-#### `/parallel-qa-acceptance-criteria` - Quality Validation
+#### `/qa-acceptance-criteria` - Quality Validation
 **Purpose**: Coordinated acceptance criteria validation
 - **Function**: Validates quality standards across multiple criteria
 - **Benefits**: Consistent quality validation and sign-off tracking
 - **Integration**: Documents validation results in session notes
 - **Voice Feedback**: Audio confirmation of validation completion
 
-#### `/parallel-planning-checklist` - Coordinated Verification
+#### `/planning-checklist` - Coordinated Verification
 **Purpose**: Systematic verification and validation coordination
 - **Function**: Coordinates checklist-based verification processes
 - **Benefits**: Comprehensive verification with unified standards
@@ -158,14 +158,14 @@ The framework provides 6 actual parallel commands:
 The 6 parallel commands integrate with other Coherence workflows:
 
 #### Integration with Planning Workflows
-- **Story Planning**: `/parallel-planning-stories` coordinates with `/po` and `/sm` personas
-- **Checklist Validation**: `/parallel-planning-checklist` supports systematic verification
-- **Next Story Flow**: `/parallel-next-story` maintains sprint momentum
+- **Story Planning**: `/planning-stories` coordinates with `/po` and `/sm` personas
+- **Checklist Validation**: `/planning-checklist` supports systematic verification
+- **Next Story Flow**: `/planning-next-story` maintains sprint momentum
 
 #### Integration with QA Workflows
-- **Framework Setup**: `/parallel-qa-framework` establishes testing foundations
-- **Acceptance Validation**: `/parallel-qa-acceptance-criteria` ensures quality standards
-- **Regression Testing**: `/parallel-regression-suite` provides comprehensive validation
+- **Framework Setup**: `/qa-framework` establishes testing foundations
+- **Acceptance Validation**: `/qa-acceptance-criteria` ensures quality standards
+- **Regression Testing**: `/qa-regression-suite` provides comprehensive validation
 
 #### Session Management Integration
 - **Context Preservation**: All parallel commands maintain context in `.apm/session_notes/`
@@ -177,7 +177,7 @@ The 6 parallel commands integrate with other Coherence workflows:
 ### 1. Parallel Command Initiation
 ```bash
 # Example: Launch parallel story planning
-/parallel-planning-stories
+/planning-stories
 ```
 
 **What Happens Internally:**
@@ -298,9 +298,9 @@ Team capacity:
 ### Step 4: Select Parallel Pattern
 ```
 Choose pattern based on:
-├── Feature Work → /parallel-stories or /parallel-sprint
-├── Architecture Work → /parallel-architecture  
-├── Testing Work → /parallel-test-plan or /parallel-validation
+├── Feature Work → /planning-stories or /implementation-sprint
+├── Architecture Work → /planning-architecture  
+├── Testing Work → /parallel-test-plan or /qa-framework
 ├── Infrastructure Work → /parallel-automation-plan
 └── Problem Solving → /parallel-course-correction
 ```

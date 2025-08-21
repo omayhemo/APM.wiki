@@ -21,8 +21,7 @@ The Analyst agent is your specialized research and brainstorming expert, designe
 - **Stakeholder Analysis**: Understanding user needs and business contexts
 
 ### ⚡ Performance Features (v4.0.0)
-- **Native Sub-Agent Architecture**: 4.0x performance improvement
-- **Evidence-Based Research**: "Never Guess, Always Verify" protocols
+- **Native Sub-Agent Architecture**: 4.0x - **Evidence-Based Research**: "Never Guess, Always Verify" protocols
 - **Parallel Execution**: Multiple concurrent research streams
 - **Intelligent Context Management**: Seamless session continuity
 
@@ -80,23 +79,23 @@ The Analyst will stop and ask for clarification when:
 /analyst "Brainstorm features for fitness tracking app"
 ```
 
-#### `/parallel-brainstorming` ⚡
+#### `/planning-brainstorming` ⚡
 **Purpose**: Multi-stream brainstorming with native sub-agents  
 **Performance**: 4.0x faster than sequential  
 **Best For**: Comprehensive ideation, multiple perspective analysis, rapid concept exploration
 
 ```bash
 # Parallel brainstorming activation
-/parallel-brainstorming "Explore mobile app monetization strategies"
+/planning-brainstorming "Explore mobile app monetization strategies"
 
 # Complex brainstorming scenarios
-/parallel-brainstorming "Generate feature ideas for project management tool"
-/parallel-brainstorming "Brainstorm solutions for user onboarding challenges"
+/planning-brainstorming "Generate feature ideas for project management tool"
+/planning-brainstorming "Brainstorm solutions for user onboarding challenges"
 ```
 
 ### Specialized Research Commands
 
-#### `/parallel-requirements` ⚡
+#### `/planning-requirements` ⚡
 **Purpose**: Multi-stream requirements gathering  
 **Performance**: 3.8x faster for comprehensive requirements  
 **Best For**: Complex system requirements, multiple stakeholder perspectives
@@ -106,7 +105,7 @@ The Analyst will stop and ask for clarification when:
 **Performance**: 4.2x faster for deep research  
 **Best For**: Market analysis, competitive research, technology investigation
 
-#### `/parallel-stakeholder-review` ⚡
+#### `/planning-stakeholder-review` ⚡
 **Purpose**: Multi-perspective stakeholder analysis  
 **Performance**: 3.5x faster for stakeholder mapping  
 **Best For**: User persona development, stakeholder impact analysis
@@ -170,16 +169,16 @@ The Analyst will stop and ask for clarification when:
 ### 🚀 New Project Analysis Workflow
 ```
 1. Initial Brainstorming
-   └─ /parallel-brainstorming "Explore [project concept]"
+   └─ /planning-brainstorming "Explore [project concept]"
    
 2. Market Research
    └─ /parallel-research-prompt "Research [market/industry] trends"
    
 3. Requirements Gathering
-   └─ /parallel-requirements "Define system requirements for [project]"
+   └─ /planning-requirements "Define system requirements for [project]"
    
 4. Stakeholder Analysis
-   └─ /parallel-stakeholder-review "Analyze stakeholders for [project]"
+   └─ /planning-stakeholder-review "Analyze stakeholders for [project]"
    
 5. Feasibility Assessment
    └─ /analyst "Assess technical/business feasibility"
@@ -200,7 +199,7 @@ The Analyst will stop and ask for clarification when:
    └─ /parallel-research-prompt "Research technical approaches for [feature]"
    
 4. Requirements Definition
-   └─ /parallel-requirements "Define requirements for [feature]"
+   └─ /planning-requirements "Define requirements for [feature]"
    
 5. Handoff to Architect
    └─ /handoff architect "Transfer requirements for technical design"
@@ -212,7 +211,7 @@ The Analyst will stop and ask for clarification when:
    └─ /analyst "Analyze [problem] and root causes"
    
 2. Solution Brainstorming
-   └─ /parallel-brainstorming "Generate solutions for [problem]"
+   └─ /planning-brainstorming "Generate solutions for [problem]"
    
 3. Solution Research
    └─ /parallel-research-prompt "Research best practices for [problem domain]"
@@ -236,7 +235,7 @@ Leverage parallel commands for comprehensive coverage:
 /parallel-research-prompt "E-commerce platform analysis - market trends, user behavior, technical requirements, competitive landscape"
 
 # Multi-angle brainstorming
-/parallel-brainstorming "Mobile app features - user experience, monetization, engagement, retention strategies"
+/planning-brainstorming "Mobile app features - user experience, monetization, engagement, retention strategies"
 ```
 
 ### Evidence-Based Analysis
@@ -247,7 +246,7 @@ Always provide concrete evidence for findings:
 /analyst "Research payment gateway options with specific focus on Stripe, PayPal, and Square APIs - include pricing, features, and integration complexity"
 
 # Requirements with validation
-/parallel-requirements "Define authentication requirements with evidence from industry standards (OAuth 2.0, SAML) and security best practices"
+/planning-requirements "Define authentication requirements with evidence from industry standards (OAuth 2.0, SAML) and security best practices"
 ```
 
 ### Stakeholder-Driven Research
@@ -255,7 +254,7 @@ Focus on stakeholder needs and perspectives:
 
 ```bash
 # Multi-stakeholder analysis
-/parallel-stakeholder-review "Analyze requirements from developer, end-user, business owner, and support team perspectives"
+/planning-stakeholder-review "Analyze requirements from developer, end-user, business owner, and support team perspectives"
 
 # User-centric research
 /parallel-research-prompt "Research user onboarding best practices with focus on mobile apps, SaaS platforms, and e-commerce sites"
@@ -431,7 +430,7 @@ bash $SPEAK_ANALYST "Brainstorming session generating multiple solution concepts
 
 ### APM v4.0.0 Improvements
 - **Research Speed**: 4.0x faster with parallel execution
-- **Data Accuracy**: 94% accuracy with evidence-based protocols
+- **Data Accuracy**: 
 - **Context Retention**: 96% successful handoffs with preserved context
 - **User Satisfaction**: 91% prefer evidence-based approach
 
@@ -466,13 +465,13 @@ bash $SPEAK_ANALYST "Brainstorming session generating multiple solution concepts
 #### "Requirements seem incomplete"
 **Solution**: Use comprehensive requirements gathering
 ```bash
-/parallel-requirements "System requirements with functional, non-functional, and business aspects"
+/planning-requirements "System requirements with functional, non-functional, and business aspects"
 ```
 
 #### "Brainstorming too narrow"
 **Solution**: Use structured parallel brainstorming
 ```bash
-/parallel-brainstorming "Multi-perspective ideation covering user needs, technical possibilities, and business opportunities"
+/planning-brainstorming "Multi-perspective ideation covering user needs, technical possibilities, and business opportunities"
 ```
 
 ### Performance Optimization
@@ -488,9 +487,9 @@ bash $SPEAK_ANALYST "Brainstorming session generating multiple solution concepts
 #### For Complex Requirements
 ```bash
 # Use phased approach
-1. /parallel-stakeholder-review
-2. /parallel-requirements "Functional requirements"
-3. /parallel-requirements "Non-functional requirements"
+1. /planning-stakeholder-review
+2. /planning-requirements "Functional requirements"
+3. /planning-requirements "Non-functional requirements"
 4. /analyst "Requirements validation and consolidation"
 ```
 
@@ -543,7 +542,7 @@ bash $SPEAK_ANALYST "Brainstorming session generating multiple solution concepts
 
 ### Multi-Perspective Analysis
 ```bash
-/parallel-stakeholder-review "Analyze from developer, user, business, and support perspectives"
+/planning-stakeholder-review "Analyze from developer, user, business, and support perspectives"
 ```
 
 ### Competitive Intelligence
@@ -558,7 +557,7 @@ bash $SPEAK_ANALYST "Brainstorming session generating multiple solution concepts
 
 ### User Journey Mapping
 ```bash
-/parallel-brainstorming "User journey ideation covering awareness, consideration, onboarding, usage, and retention"
+/planning-brainstorming "User journey ideation covering awareness, consideration, onboarding, usage, and retention"
 ```
 
 ---

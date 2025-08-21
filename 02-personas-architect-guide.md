@@ -21,8 +21,7 @@ The System Architect agent is your technical architecture expert, responsible fo
 - **Integration Architecture**: API design and system integration strategies
 
 ### ⚡ Performance Features (v4.0.0)
-- **Native Sub-Agent Architecture**: 3.8x performance improvement
-- **Parallel Architecture Analysis**: Multi-stream design evaluation
+- **Native Sub-Agent Architecture**: 3.8x - **Parallel Architecture Analysis**: Multi-stream design evaluation
 - **Pattern Recognition**: Automated best practice application
 - **Technology Assessment**: Concurrent evaluation of multiple solutions
 
@@ -76,17 +75,17 @@ The System Architect follows proven architectural principles:
 /architect "Create API architecture for mobile and web clients"
 ```
 
-#### `/parallel-architecture` ⚡
+#### `/planning-architecture` ⚡
 **Purpose**: Multi-stream architecture design with native sub-agents  
 **Performance**: 3.8x faster than sequential architecture development  
 **Best For**: Complex systems, multiple architecture concerns, comprehensive designs
 
 ```bash
 # Parallel architecture design
-/parallel-architecture "Complete system architecture with data layer, business logic, API design, and deployment architecture"
+/planning-architecture "Complete system architecture with data layer, business logic, API design, and deployment architecture"
 
 # Multi-component systems
-/parallel-architecture "Distributed system with microservices, event-driven architecture, and cloud-native deployment"
+/planning-architecture "Distributed system with microservices, event-driven architecture, and cloud-native deployment"
 ```
 
 ### Specialized Architecture Commands
@@ -99,7 +98,7 @@ The System Architect follows proven architectural principles:
 **Purpose**: AI-assisted architecture analysis and recommendations  
 **Best For**: Technology evaluation, pattern recognition, best practice application
 
-#### `/parallel-frontend-architecture`
+#### `/planning-frontend-architecture`
 **Purpose**: Frontend-specific architecture design  
 **Best For**: UI architecture, component design, frontend technology selection
 
@@ -165,13 +164,13 @@ The System Architect follows proven architectural principles:
    └─ Review PM requirements and technical constraints
    
 2. Technology Research
-   └─ /parallel-architecture "Technology evaluation and stack selection"
+   └─ /planning-architecture "Technology evaluation and stack selection"
    
 3. High-Level Design
    └─ /architect "Create high-level system architecture"
    
 4. Detailed Architecture
-   └─ /parallel-architecture "Detailed component and service design"
+   └─ /planning-architecture "Detailed component and service design"
    
 5. Documentation
    └─ /architecture "Complete architecture documentation"
@@ -186,7 +185,7 @@ The System Architect follows proven architectural principles:
    └─ /architect "Analyze existing system architecture and identify enhancement needs"
    
 2. Enhancement Design
-   └─ /parallel-architecture "Design system enhancements and improvements"
+   └─ /planning-architecture "Design system enhancements and improvements"
    
 3. Migration Planning
    └─ /architect "Plan migration strategy and implementation approach"
@@ -207,7 +206,7 @@ The System Architect follows proven architectural principles:
    └─ /parallel-ai-prompt "Research technology options and best practices"
    
 3. Comparative Analysis
-   └─ /parallel-architecture "Compare technology options with pros/cons analysis"
+   └─ /planning-architecture "Compare technology options with pros/cons analysis"
    
 4. Recommendation
    └─ /architect "Make technology recommendation with justification"
@@ -225,10 +224,10 @@ Leverage parallel execution for complete architectural coverage:
 
 ```bash
 # Full system architecture
-/parallel-architecture "Complete system design including data architecture, service architecture, API design, security architecture, and deployment architecture"
+/planning-architecture "Complete system design including data architecture, service architecture, API design, security architecture, and deployment architecture"
 
 # Microservices architecture
-/parallel-architecture "Microservices system with service boundaries, communication patterns, data consistency, and deployment strategies"
+/planning-architecture "Microservices system with service boundaries, communication patterns, data consistency, and deployment strategies"
 ```
 
 ### Technology Stack Evaluation
@@ -236,7 +235,7 @@ Comprehensive technology assessment:
 
 ```bash
 # Multi-criteria technology evaluation
-/parallel-architecture "Technology stack evaluation considering performance, scalability, maintainability, team expertise, and cost factors"
+/planning-architecture "Technology stack evaluation considering performance, scalability, maintainability, team expertise, and cost factors"
 
 # Framework comparison
 /parallel-ai-prompt "Compare React, Vue, and Angular frameworks for large-scale enterprise application with specific focus on performance, ecosystem, and long-term maintainability"
@@ -247,10 +246,10 @@ Design for performance and scale:
 
 ```bash
 # High-performance architecture
-/parallel-architecture "High-performance system architecture with caching strategies, database optimization, and load balancing"
+/planning-architecture "High-performance system architecture with caching strategies, database optimization, and load balancing"
 
 # Scalability-focused design
-/parallel-architecture "Scalable architecture design with horizontal scaling, microservices patterns, and cloud-native deployment"
+/planning-architecture "Scalable architecture design with horizontal scaling, microservices patterns, and cloud-native deployment"
 ```
 
 ---
@@ -533,14 +532,14 @@ bash $SPEAK_ARCHITECT "Performance architecture analysis complete"
 /architect "Design architecture with focus on simplicity, clear boundaries, and minimal coupling"
 
 # Use proven patterns
-/parallel-architecture "Apply proven architectural patterns with clear component responsibilities"
+/planning-architecture "Apply proven architectural patterns with clear component responsibilities"
 ```
 
 #### "Technology choices questioned"
 **Solution**: Provide comprehensive evaluation and justification
 ```bash
 # Detailed technology evaluation
-/parallel-architecture "Comprehensive technology evaluation with detailed pros/cons analysis and scoring matrix"
+/planning-architecture "Comprehensive technology evaluation with detailed pros/cons analysis and scoring matrix"
 
 # Include implementation considerations
 /architect "Technology recommendation with implementation plan, risk assessment, and team capability analysis"
@@ -550,7 +549,7 @@ bash $SPEAK_ARCHITECT "Performance architecture analysis complete"
 **Solution**: Develop specific performance architecture
 ```bash
 # Performance-focused architecture
-/parallel-architecture "Performance-first architecture with specific performance targets, bottleneck analysis, and optimization strategies"
+/planning-architecture "Performance-first architecture with specific performance targets, bottleneck analysis, and optimization strategies"
 
 # Include monitoring strategy
 /architect "Performance architecture with comprehensive monitoring and measurement plan"
@@ -560,7 +559,7 @@ bash $SPEAK_ARCHITECT "Performance architecture analysis complete"
 **Solution**: Design explicit scalability architecture
 ```bash
 # Scalability-focused design
-/parallel-architecture "Scalability architecture with horizontal scaling, microservices patterns, and capacity planning"
+/planning-architecture "Scalability architecture with horizontal scaling, microservices patterns, and capacity planning"
 
 # Include growth planning
 /architect "Scalability roadmap with growth projections and scaling trigger points"
@@ -571,16 +570,16 @@ bash $SPEAK_ARCHITECT "Performance architecture analysis complete"
 #### For Complex Systems
 ```bash
 # Modular architecture design
-/parallel-architecture "Modular architecture with clear service boundaries"
-/parallel-architecture "Data architecture with scaling considerations"
-/parallel-architecture "Integration architecture with performance optimization"
+/planning-architecture "Modular architecture with clear service boundaries"
+/planning-architecture "Data architecture with scaling considerations"
+/planning-architecture "Integration architecture with performance optimization"
 ```
 
 #### For Technology Selection
 ```bash
 # Comprehensive evaluation
 /parallel-ai-prompt "Technology research and best practices"
-/parallel-architecture "Comparative technology analysis with scoring"
+/planning-architecture "Comparative technology analysis with scoring"
 /architect "Technology recommendation with implementation roadmap"
 ```
 
@@ -634,22 +633,22 @@ bash $SPEAK_ARCHITECT "Performance architecture analysis complete"
 
 ### Microservices Architecture
 ```bash
-/parallel-architecture "Microservices architecture with service boundaries, communication patterns, data consistency, and deployment orchestration"
+/planning-architecture "Microservices architecture with service boundaries, communication patterns, data consistency, and deployment orchestration"
 ```
 
 ### Event-Driven Architecture
 ```bash
-/parallel-architecture "Event-driven architecture with event sourcing, CQRS patterns, and asynchronous processing"
+/planning-architecture "Event-driven architecture with event sourcing, CQRS patterns, and asynchronous processing"
 ```
 
 ### Cloud-Native Design
 ```bash
-/parallel-architecture "Cloud-native architecture with containerization, orchestration, and serverless components"
+/planning-architecture "Cloud-native architecture with containerization, orchestration, and serverless components"
 ```
 
 ### High-Performance Architecture
 ```bash
-/parallel-architecture "High-performance architecture with caching layers, database optimization, and horizontal scaling"
+/planning-architecture "High-performance architecture with caching layers, database optimization, and horizontal scaling"
 ```
 
 ---

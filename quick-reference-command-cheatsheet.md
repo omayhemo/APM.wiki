@@ -26,7 +26,7 @@
 | Command | Description | Performance |
 |---------|-------------|-------------|
 | `/qa-framework` | Complete QA suite access | Standard |
-| `/qa-predict` | ML failure prediction (92% accuracy) | Advanced |
+| `/qa-predict` | ML failure prediction (
 | `/qa-optimize` | Test optimization (63% faster) | Advanced |
 | `/qa-anomaly` | Quality anomaly detection | Advanced |
 | `/qa-acceptance-criteria` | Generate acceptance criteria | Standard |
@@ -37,12 +37,12 @@
 ## Parallel Commands (Native Sub-Agents - 4-8x Faster)
 | Command | Description | Speedup |
 |---------|-------------|---------|
-| `/parallel-qa-framework` | Parallel test execution | **4x faster** |
-| `/parallel-qa-acceptance-criteria` | Parallel acceptance criteria | **3x faster** |
-| `/parallel-regression-suite` | Parallel regression testing | **4x faster** |
-| `/parallel-next-story` | Parallel story planning | **3x faster** |
-| `/parallel-planning-checklist` | Parallel planning validation | **3x faster** |
-| `/parallel-planning-stories` | Parallel story development | **4x faster** |
+| `/qa-framework` | Parallel test execution | |
+| `/qa-acceptance-criteria` | Parallel acceptance criteria | |
+| `/qa-regression-suite` | Parallel regression testing | |
+| `/planning-next-story` | Parallel story planning | |
+| `/planning-checklist` | Parallel planning validation | |
+| `/planning-stories` | Parallel story development | |
 
 ## Planning & Requirements Commands
 | Command | Description | Persona Focus |
@@ -130,7 +130,7 @@
 /coherence           # Launch orchestrator
 /dev                 # Activate developer
 /qa-framework        # Access QA suite
-/parallel-qa-framework # 4x faster testing
+/qa-framework # 4x faster testing
 ```
 
 ### ❌ Incorrect Usage:
@@ -143,10 +143,10 @@
 ## Performance Optimization Guide
 | Task Type | Standard Command | Parallel Alternative | Speedup |
 |-----------|------------------|---------------------|---------|
-| Testing | `/qa-framework` | `/parallel-qa-framework` | **4x** |
-| Story Planning | `/next-story` | `/parallel-next-story` | **3x** |
-| Acceptance Criteria | `/qa-acceptance-criteria` | `/parallel-qa-acceptance-criteria` | **3x** |
-| Planning Validation | `/planning-checklist` | `/parallel-planning-checklist` | **3x** |
+| Testing | `/qa-framework` | `/qa-framework` | **4x** |
+| Story Planning | `/next-story` | `/planning-next-story` | **3x** |
+| Acceptance Criteria | `/qa-acceptance-criteria` | `/qa-acceptance-criteria` | **3x** |
+| Planning Validation | `/planning-checklist` | `/planning-checklist` | **3x** |
 
 ## Quick Decision Matrix
 | Need | Primary Command | Follow-up | Performance |
@@ -155,8 +155,8 @@
 | Write code | `/dev` | `/qa` for testing | Standard |
 | Design system | `/architect` | `/design-architect` | Standard |
 | Plan features | `/po` | `/pm` coordination | Standard |
-| Test automation | `/qa-framework` | `/parallel-qa-framework` | **4x faster** |
-| Complete testing | `/parallel-regression-suite` | - | **4x faster** |
+| Test automation | `/qa-framework` | `/qa-framework` | |
+| Complete testing | `/qa-regression-suite` | - | |
 
 ---
 **Total Commands: 67** | **Expert Personas: 11** | **Parallel Commands: 6** | **Performance Boost: up to 4-8x**

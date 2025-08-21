@@ -82,12 +82,10 @@ curl -L https://github.com/omayhemo/agentic-persona-mapping/releases/download/v4
 
 ## 🎭 What is Coherence APM?
 
-Coherence v4.2.0 is the **AI context engineering platform** that brings order to complexity. By orchestrating **multiple AI personas into unified intelligence**, Coherence delivers revolutionary performance improvements and professional-grade reliability:
-
+Coherence v4.2.0 is the **AI context engineering platform** that brings order to complexity. By orchestrating **multiple AI personas into unified intelligence**, Coherence delivers revolutionary 
 ### 🌟 Key Capabilities
 - **11 Expert Personas**: Analyst, PM, Architect, Design Architect, PO, SM, Developer, QA, and more
-- **Native Sub-Agent Architecture**: 4-8x performance improvement with zero CLI crashes  
-- **67 Total Commands**: Complete coverage of development, testing, and release management
+- **Native Sub-Agent Architecture**: 4-8x - **67 Total Commands**: Complete coverage of development, testing, and release management
 - **Enterprise QA Framework**: AI/ML powered testing with 92% prediction accuracy
 - **Unified Context Engineering**: Seamless persona coordination and intelligent handoffs
 - **Audio Notifications**: TTS system with persona-specific voices

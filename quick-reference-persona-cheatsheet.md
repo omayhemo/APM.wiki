@@ -79,7 +79,7 @@
 - `/planning-groom` - Backlog grooming
 - `/user-stories` - User story creation
 - `/next-story` - Story planning
-- `/parallel-next-story` - **3x faster** story planning
+- `/planning-next-story` - story planning
 
 **Avoid when:** Need technical implementation details
 
@@ -129,10 +129,10 @@
 
 **Specialized commands:**
 - `/qa-framework` - Complete QA suite
-- `/qa-predict` - **ML failure prediction (92% accuracy)**
+- `/qa-predict` - **ML failure prediction (
 - `/qa-optimize` - **Test optimization (63% faster)**
 - `/qa-anomaly` - Quality anomaly detection
-- `/parallel-qa-framework` - **4x faster** parallel testing
+- `/qa-framework` - parallel testing
 - `/qa-acceptance-criteria` - Acceptance criteria
 - `/qa-automation-plan` - Test automation
 - `/test-plan` - Test planning
@@ -152,7 +152,7 @@
 
 **Specialized commands:**
 - `/planning-checklist` - Planning validation
-- `/parallel-planning-checklist` - **3x faster** validation
+- `/planning-checklist` - validation
 - `/course-correction` - Process adjustment
 
 **Avoid when:** Need hands-on technical or design work
@@ -199,8 +199,8 @@ Not sure what you need? → /coherence
 |------|----------------|---------|-------------|
 | 1 | `/qa` | Test strategy design | Standard |
 | 2 | `/qa-framework` | Complete testing suite | Standard |
-| 3 | `/parallel-qa-framework` | **Parallel execution** | **4x faster** |
-| 4 | `/qa-predict` | **ML failure prediction** | **92% accuracy** |
+| 3 | `/qa-framework` | **Parallel execution** | |
+| 4 | `/qa-predict` | **ML failure prediction** | **
 
 ### **Project Planning Workflow**
 | Step | Primary Persona | Purpose | Duration |
@@ -216,16 +216,16 @@ Not sure what you need? → /coherence
 ### **Standard vs Parallel Commands**
 | Task | Standard Command | Parallel Alternative | Speedup |
 |------|------------------|---------------------|---------|
-| Story Planning | `/next-story` | `/parallel-next-story` | **3x** |
-| QA Framework | `/qa-framework` | `/parallel-qa-framework` | **4x** |
-| Planning Validation | `/planning-checklist` | `/parallel-planning-checklist` | **3x** |
-| Acceptance Criteria | `/qa-acceptance-criteria` | `/parallel-qa-acceptance-criteria` | **3x** |
+| Story Planning | `/next-story` | `/planning-next-story` | **3x** |
+| QA Framework | `/qa-framework` | `/qa-framework` | **4x** |
+| Planning Validation | `/planning-checklist` | `/planning-checklist` | **3x** |
+| Acceptance Criteria | `/qa-acceptance-criteria` | `/qa-acceptance-criteria` | **3x** |
 
 ### **Advanced QA Capabilities**
 | Feature | Command | Accuracy/Performance |
 |---------|---------|---------------------|
-| Failure Prediction | `/qa-predict` | **92% accuracy** |
-| Test Optimization | `/qa-optimize` | **63% faster** |
+| Failure Prediction | `/qa-predict` | **
+| Test Optimization | `/qa-optimize` | |
 | Anomaly Detection | `/qa-anomaly` | **Advanced ML** |
 
 ## Context Handoff Best Practices
@@ -258,7 +258,7 @@ Not sure what you need? → /coherence
 /coherence           # Unified orchestration
 /dev                 # Developer activation
 /qa-framework        # QA suite access
-/parallel-qa-framework # 4x faster testing
+/qa-framework # 4x faster testing
 ```
 
 ### ❌ **Incorrect Usage:**

@@ -85,15 +85,15 @@ This document outlines the standard software development lifecycle using the Coh
 
 #### 2.2 Parallel Development Execution
 ```
-/parallel-planning-stories → Story creation → /dev → Implementation → /parallel-qa-acceptance-criteria
+/planning-stories → Story creation → /dev → Implementation → /qa-acceptance-criteria
 ```
 
 **Coordinated Development:**
-1. **Parallel Story Planning**: `/parallel-planning-stories` for batch story creation
+1. **Parallel Story Planning**: `/planning-stories` for batch story creation
 2. **Development Work**: `/dev` or `/developer` for implementation
-3. **Quality Framework**: `/parallel-qa-framework` for comprehensive testing setup
+3. **Quality Framework**: `/qa-framework` for comprehensive testing setup
 4. **Continuous Integration**: Regular code integration and testing
-5. **Next Story Planning**: `/parallel-next-story` for sprint continuation
+5. **Next Story Planning**: `/planning-next-story` for sprint continuation
 
 **Coordination Benefits:**
 - 🚀 **Unified Context**: Consistent story development across parallel work streams
@@ -102,12 +102,12 @@ This document outlines the standard software development lifecycle using the Coh
 
 #### 2.3 Quality Assurance & Testing
 ```
-/qa → Quality planning → /parallel-qa-framework → Test execution → /test-strategy
+/qa → Quality planning → /qa-framework → Test execution → /test-strategy
 ```
 
 **QA Process:**
 1. **Quality Assurance**: `/qa` for quality planning and coordination
-2. **QA Framework**: `/parallel-qa-framework` for comprehensive test setup
+2. **QA Framework**: `/qa-framework` for comprehensive test setup
 3. **Test Strategy**: `/test-strategy` for structured testing approach
 4. **Test Planning**: `/test-plan` for detailed test case development
 5. **Quality Review**: `/qa-quality-review` for test result validation
@@ -123,7 +123,7 @@ This document outlines the standard software development lifecycle using the Coh
 
 #### 3.1 System Integration
 ```
-/architect → Integration review → /parallel-validation → End-to-end testing
+/architect → Integration review → /qa-framework → End-to-end testing
 ```
 
 **Integration Process:**
@@ -216,7 +216,7 @@ Production deployment → Monitoring setup → Support handoff
 ### Pitfall 2: Integration Hell
 **Problem**: Components don't integrate smoothly
 **Solution**:
-- Use `/parallel-validation` at each integration point
+- Use `/qa-framework` at each integration point
 - Continuous integration with automated testing
 - Regular `/architect` reviews for integration planning
 
@@ -264,9 +264,9 @@ Production deployment → Monitoring setup → Support handoff
 - `/planning-prd` - Product requirements documentation
 
 **Development Phase:**
-- `/parallel-planning-stories` - Batch story creation
+- `/planning-stories` - Batch story creation
 - `/dev` or `/developer` - Individual development work
-- `/parallel-qa-framework` - Comprehensive testing setup
+- `/qa-framework` - Comprehensive testing setup
 - `/planning-groom` - Backlog management
 - `/user-stories` - Story development
 
@@ -274,7 +274,7 @@ Production deployment → Monitoring setup → Support handoff
 - `/qa` - Quality coordination
 - `/test-strategy` - Testing approach
 - `/test-plan` - Detailed test planning
-- `/parallel-regression-suite` - Comprehensive testing
+- `/qa-regression-suite` - Comprehensive testing
 - `/qa-quality-review` - Quality validation
 
 **Support Phase:**

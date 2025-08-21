@@ -21,8 +21,7 @@ The Scrum Master agent is your specialized sprint coordination and agile process
 - **Team Coaching**: Agile methodology coaching and team development
 
 ### ⚡ Performance Features (v4.0.0)
-- **Native Sub-Agent Architecture**: 3.7x performance improvement
-- **Parallel Story Generation**: Multi-stream story creation and refinement
+- **Native Sub-Agent Architecture**: 3.7x - **Parallel Story Generation**: Multi-stream story creation and refinement
 - **Process Analytics**: Data-driven process optimization
 - **Automated Facilitation**: Intelligent sprint ceremony facilitation
 
@@ -76,17 +75,17 @@ The Scrum Master follows proven agile facilitation principles:
 /sm "Optimize development workflow for better velocity"
 ```
 
-#### `/parallel-next-story` ⚡
+#### `/planning-next-story` ⚡
 **Purpose**: Multi-stream story creation for upcoming sprints with native sub-agents  
 **Performance**: 3.7x faster than sequential story development  
 **Best For**: Sprint preparation, comprehensive story suites, backlog population
 
 ```bash
 # Parallel story creation for next sprint
-/parallel-next-story "Create comprehensive user stories for next sprint covering authentication, user profile, and settings features"
+/planning-next-story "Create comprehensive user stories for next sprint covering authentication, user profile, and settings features"
 
 # Multiple epic story creation
-/parallel-next-story "Generate user stories for e-commerce platform covering product catalog, shopping cart, and checkout processes"
+/planning-next-story "Generate user stories for e-commerce platform covering product catalog, shopping cart, and checkout processes"
 ```
 
 ### Specialized SM Commands
@@ -177,7 +176,7 @@ The Scrum Master follows proven agile facilitation principles:
    └─ /sm "Facilitate sprint planning with team capacity and goal setting"
    
 4. Sprint Story Creation
-   └─ /parallel-next-story "Create any additional stories needed for sprint completion"
+   └─ /planning-next-story "Create any additional stories needed for sprint completion"
    
 5. Sprint Kickoff
    └─ /sm "Conduct sprint kickoff with goal communication and initial standup"
@@ -228,7 +227,7 @@ Leverage parallel execution for complete sprint readiness:
 
 ```bash
 # Complete sprint preparation
-/parallel-next-story "Create all user stories for upcoming sprint with detailed acceptance criteria"
+/planning-next-story "Create all user stories for upcoming sprint with detailed acceptance criteria"
 /parallel-checklist "Prepare sprint planning checklist, Definition of Ready validation, and team readiness assessment"
 ```
 
@@ -248,7 +247,7 @@ Focus on story quality and development readiness:
 
 ```bash
 # High-quality story creation
-/parallel-next-story "Create user stories with comprehensive acceptance criteria, edge cases, and quality gates"
+/planning-next-story "Create user stories with comprehensive acceptance criteria, edge cases, and quality gates"
 
 # Story validation and refinement
 /parallel-checklist "Create story quality checklist and Definition of Ready validation criteria"
@@ -658,7 +657,7 @@ bash $SPEAK_SM "Process improvement analysis complete - 3 optimization opportuni
 **Solution**: Use comprehensive story creation with detailed acceptance criteria
 ```bash
 # Enhanced story creation
-/parallel-next-story "Create user stories with comprehensive acceptance criteria, edge cases, and clear business rules"
+/planning-next-story "Create user stories with comprehensive acceptance criteria, edge cases, and clear business rules"
 
 # Story quality improvement
 /parallel-checklist "Create story quality checklist and Definition of Ready validation process"
@@ -696,7 +695,7 @@ bash $SPEAK_SM "Process improvement analysis complete - 3 optimization opportuni
 #### For Complex Projects
 ```bash
 # Advanced story management
-/parallel-next-story "Create story hierarchies with epic breakdown and dependency management"
+/planning-next-story "Create story hierarchies with epic breakdown and dependency management"
 /parallel-course-correction "Design complex project sprint coordination with risk management"
 ```
 
@@ -760,7 +759,7 @@ bash $SPEAK_SM "Process improvement analysis complete - 3 optimization opportuni
 
 ### Advanced Story Mapping
 ```bash
-/parallel-next-story "Create comprehensive story map with user journey alignment and release planning integration"
+/planning-next-story "Create comprehensive story map with user journey alignment and release planning integration"
 ```
 
 ### Risk-Driven Sprint Planning

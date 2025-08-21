@@ -4,8 +4,7 @@ This guide covers advanced performance tuning techniques to maximize APM framewo
 
 ## Overview
 
-APM v4.0.0's native sub-agent architecture delivers unprecedented performance improvements:
-- **4-12x faster execution** compared to sequential processing
+APM v4.0.0's native sub-agent architecture delivers unprecedented - **4-12x faster execution** compared to sequential processing
 - **Sub-second response times** for parallel operations  
 - **Zero CLI crashes** with rock-solid native integration
 - **Enterprise-scale throughput** handling 100+ concurrent sessions
@@ -427,7 +426,7 @@ performance_tests:
       duration_minutes: 30
       operations:
         - "/coherence"
-        - "/parallel-sprint"
+        - "/implementation-sprint"
         - "/qa-framework"
       success_criteria:
         - "avg_response_time < 5s"
@@ -440,9 +439,9 @@ performance_tests:
       duration_minutes: 60
       ramp_up_minutes: 10
       operations:
-        - "/parallel-architecture"
+        - "/planning-architecture"
         - "/parallel-development"
-        - "/parallel-qa-framework"
+        - "/qa-framework"
       success_criteria:
         - "avg_response_time < 10s"
         - "error_rate < 5%"

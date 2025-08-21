@@ -130,7 +130,7 @@ User describes idea → /coherence → /analyst → Concept analysis
 
 ### 3.2 User Experience Design
 ```
-/design-architect → UX design → /parallel-frontend-architecture → UI specification
+/design-architect → UX design → /planning-frontend-architecture → UI specification
 ```
 
 **UX Design Process:**
@@ -162,14 +162,14 @@ User describes idea → /coherence → /analyst → Concept analysis
 
 ### 4.2 Coordinated Development Execution
 ```
-/parallel-planning-stories → Story coordination → /dev → Implementation
+/planning-stories → Story coordination → /dev → Implementation
 ```
 
 **Coordinated Development Strategy:**
-- **Story Planning**: `/parallel-planning-stories` for batch story creation
+- **Story Planning**: `/planning-stories` for batch story creation
 - **Development Work**: `/dev` and `/developer` for implementation
-- **Quality Framework**: `/parallel-qa-framework` for testing coordination
-- **Next Story Flow**: `/parallel-next-story` for sprint continuation
+- **Quality Framework**: `/qa-framework` for testing coordination
+- **Next Story Flow**: `/planning-next-story` for sprint continuation
 
 **Coordination Benefits:**
 - 🚀 **Unified Context** maintained across development streams
@@ -178,27 +178,27 @@ User describes idea → /coherence → /analyst → Concept analysis
 
 ### 4.3 Iterative Development Cycles
 ```
-Sprint Planning → /parallel-planning-stories → /test-plan → /planning-validation
+Sprint Planning → /planning-stories → /test-plan → /planning-validation
 ```
 
 **Development Sprint Structure:**
 1. **Sprint Planning**: `/sm` for story selection and capacity planning
-2. **Story Coordination**: `/parallel-planning-stories` for batch creation
+2. **Story Coordination**: `/planning-stories` for batch creation
 3. **Testing Strategy**: `/test-plan` and `/test-strategy` for validation
-4. **Acceptance Validation**: `/parallel-qa-acceptance-criteria` for quality
+4. **Acceptance Validation**: `/qa-acceptance-criteria` for quality
 5. **Sprint Review**: Demo and stakeholder feedback with session documentation
 
 ## Phase 5: Testing & Validation ✅
 
 ### 5.1 Comprehensive Quality Assurance
 ```
-/qa → Quality planning → /parallel-qa-framework → /parallel-regression-suite
+/qa → Quality planning → /qa-framework → /qa-regression-suite
 ```
 
 **Testing Strategy:**
 1. **Quality Planning**: `/qa` for comprehensive QA strategy
-2. **Framework Setup**: `/parallel-qa-framework` for testing coordination
-3. **Regression Testing**: `/parallel-regression-suite` for comprehensive validation
+2. **Framework Setup**: `/qa-framework` for testing coordination
+3. **Regression Testing**: `/qa-regression-suite` for comprehensive validation
 4. **Test Strategy**: `/test-strategy` for structured testing approach
 5. **Quality Review**: `/qa-quality-review` for validation results
 3. **System Testing**: End-to-end functionality validation
@@ -261,7 +261,7 @@ Production monitoring → /qa-anomaly → Issue detection → /parallel-course-c
 
 ### 7.2 Continuous Improvement
 ```
-/po → Feature planning → /parallel-brainstorming → Innovation pipeline
+/po → Feature planning → /planning-brainstorming → Innovation pipeline
 ```
 
 **Evolution Strategy:**
@@ -362,24 +362,24 @@ Production monitoring → /qa-anomaly → Issue detection → /parallel-course-c
 - `/research-prompt` - Competitive intelligence
 
 ### Phase 2 (Requirements)  
-- `/parallel-requirements` - Comprehensive requirements analysis
+- `/planning-requirements` - Comprehensive requirements analysis
 - `/po` - Product ownership and prioritization
 - `/stakeholder-review` - Requirement validation
 
 ### Phase 3 (Architecture)
-- `/parallel-architecture` - Multi-faceted architecture design
+- `/planning-architecture` - Multi-faceted architecture design
 - `/design-architect` - User experience design
 - `/architect` - System architecture
 
 ### Phase 4 (Development)
-- `/parallel-sprint` - High-performance development
-- `/parallel-stories` - Multi-story development
+- `/implementation-sprint` - High-performance development
+- `/planning-stories` - Multi-story development
 - `/parallel-automation-plan` - CI/CD setup
 
 ### Phase 5 (Testing)
 - `/qa-framework` - Comprehensive testing
 - `/qa-predict` - ML-powered test optimization
-- `/parallel-validation` - End-to-end validation
+- `/qa-framework` - End-to-end validation
 
 ### Phase 6 (Deployment)
 - `/monitor-tests` - Deployment monitoring
@@ -388,7 +388,7 @@ Production monitoring → /qa-anomaly → Issue detection → /parallel-course-c
 
 ### Phase 7 (Optimization)
 - `/qa-anomaly` - Performance monitoring
-- `/parallel-brainstorming` - Innovation planning
+- `/planning-brainstorming` - Innovation planning
 - `/analyst` - Usage analysis
 
 ## 📚 Related Workflows

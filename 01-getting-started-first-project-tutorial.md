@@ -80,7 +80,7 @@ ESTIMATED DELIVERY: 4-6 hours with parallel execution
 
 **Command:**
 ```bash
-/parallel-architecture
+/planning-architecture
 ```
 
 **Result: Multiple personas working concurrently**
@@ -159,7 +159,7 @@ REAL-TIME EVENTS:
 
 **Command:**
 ```bash
-/parallel-sprint
+/implementation-sprint
 ```
 
 **Result: 4 concurrent development streams**
@@ -345,11 +345,11 @@ ARCHITECTURE ACHIEVEMENTS:
 
 | Phase | Traditional | APM Framework | Improvement |
 |-------|-------------|---------------|-------------|
-| **Planning & Design** | 2-3 days | 20 minutes | **21x faster** |
-| **Backend Development** | 5-7 days | 90 minutes | **56x faster** |
-| **Frontend Development** | 4-6 days | 90 minutes | **48x faster** |
-| **Testing & QA** | 3-4 days | 30 minutes | **96x faster** |
-| **Deployment** | 1-2 days | 15 minutes | **96x faster** |
+| **Planning & Design** | 2-3 days | 20 minutes | |
+| **Backend Development** | 5-7 days | 90 minutes | |
+| **Frontend Development** | 4-6 days | 90 minutes | |
+| **Testing & QA** | 3-4 days | 30 minutes | |
+| **Deployment** | 1-2 days | 15 minutes | |
 | **Documentation** | 1-2 days | Continuous | **∞ faster** |
 
 **TOTAL: 15-20 days → 4.25 hours = 8.5x acceleration**
@@ -418,9 +418,9 @@ After completing this tutorial, you've mastered:
 - **Analyst**: Business intelligence and data analytics features
 
 **2. Master Parallel Commands**
-- `/parallel-qa-framework` - Comprehensive quality assurance
-- `/parallel-regression-suite` - Automated regression testing
-- `/parallel-requirements` - Stakeholder requirement analysis
+- `/qa-framework` - Comprehensive quality assurance
+- `/qa-regression-suite` - Automated regression testing
+- `/planning-requirements` - Stakeholder requirement analysis
 
 **3. Advanced APM Patterns**
 - Custom persona development

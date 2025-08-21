@@ -72,7 +72,7 @@ Open Claude Code and test core commands:
 **2. Parallel Command Testing**
 ```bash
 # Test native sub-agent parallelism
-/parallel-sprint
+/implementation-sprint
 ```
 
 **Expected Result:**
@@ -264,7 +264,7 @@ Run this test to validate optimal performance:
 
 ```bash
 # Performance benchmark test
-time /parallel-qa-framework
+time /qa-framework
 ```
 
 **Expected Results (APM v4.2.0):**
@@ -338,8 +338,7 @@ Complete this checklist to confirm successful installation:
 
 ✅ **Commands respond instantly** with native sub-agent execution  
 ✅ **Voice notifications** provide context-aware feedback  
-✅ **Parallel execution** delivers visible performance improvements  
-✅ **Session continuity** preserves context across interactions  
+✅ **Parallel execution** delivers visible ✅ **Session continuity** preserves context across interactions  
 ✅ **Specialized personas** demonstrate domain expertise  
 
 ## 🛣️ Next Steps

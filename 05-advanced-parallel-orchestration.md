@@ -5,8 +5,7 @@ This guide covers sophisticated parallel execution patterns, coordination strate
 ## Overview
 
 Advanced parallel orchestration in APM v4.0.0 provides:
-- **Native Sub-Agent Coordination** with 8-12x performance improvements
-- **Intelligent Resource Management** with dynamic allocation
+- **Native Sub-Agent Coordination** with 8-12x - **Intelligent Resource Management** with dynamic allocation
 - **Advanced Dependency Resolution** for complex task graphs
 - **Real-time Conflict Detection** and automatic resolution
 - **Adaptive Load Balancing** based on performance metrics

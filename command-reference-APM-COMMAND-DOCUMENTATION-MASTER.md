@@ -51,12 +51,12 @@ Direct activation of specialized agent personas
 
 ### 3. Parallel Execution Commands (6 commands)
 Enhanced parallel processing capabilities
-- `/parallel-next-story` - Parallel story processing
-- `/parallel-planning-checklist` - Parallel checklist creation
-- `/parallel-planning-stories` - Parallel story planning
-- `/parallel-qa-acceptance-criteria` - Parallel acceptance criteria
-- `/parallel-qa-framework` - Parallel QA execution
-- `/parallel-regression-suite` - Parallel regression testing
+- `/planning-next-story` - Parallel story processing
+- `/planning-checklist` - Parallel checklist creation
+- `/planning-stories` - Parallel story planning
+- `/qa-acceptance-criteria` - Parallel acceptance criteria
+- `/qa-framework` - Parallel QA execution
+- `/qa-regression-suite` - Parallel regression testing
 - **Project Management** (5): PRD, epic, stories, acceptance criteria, validation
 - **Quality & Testing** (6): test strategy, test plan, automation, quality review, regression, QA framework
 - **Development** (2): sprint coordination, parallel execution
@@ -135,7 +135,7 @@ Result: Activates Developer persona for sequential work
 
 #### Parallel Commands (Native Sub-Agents)
 ```
-User: /parallel-sprint
+User: /implementation-sprint
 Result: Launches 4 native Developer sub-agents working concurrently
 Performance: 4.6x faster completion
 ```
@@ -150,8 +150,7 @@ Result: Complete development lifecycle workflow
 
 ## 📊 Performance Metrics
 
-### Parallel Command Performance Gains
-| Command Category | Sequential Time | Parallel Time | Speedup |
+### Parallel Command | Command Category | Sequential Time | Parallel Time | Speedup |
 |-----------------|-----------------|---------------|---------|
 | Sprint Development | 8.5 hours | 1.8 hours | 4.6x |
 | PRD Creation | 3.5 hours | 1.0 hour | 3.5x |
@@ -193,7 +192,7 @@ Result: Complete development lifecycle workflow
 /stories --count=5 --type=user
 
 # Parallel execution
-/parallel-sprint --agents=4
+/implementation-sprint --agents=4
 
 # Chained workflow
 /analyst && /pm && /architect
@@ -250,7 +249,7 @@ Result: Complete development lifecycle workflow
 
 #### Sprint Development
 ```
-/parallel-sprint --stories=5 --agents=4
+/implementation-sprint --stories=5 --agents=4
 ```
 
 #### Document Processing

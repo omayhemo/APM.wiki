@@ -206,8 +206,7 @@ journalctl -f | grep -i claude
 ### General Questions
 
 **Q: How is APM different from regular AI assistants?**
-A: APM provides specialized AI personas optimized for specific development roles, with native parallel execution delivering 4-8x performance improvements and seamless context preservation.
-
+A: APM provides specialized AI personas optimized for specific development roles, with native parallel execution delivering 4-8x 
 **Q: Can I use APM with existing projects?**
 A: Yes! APM integrates with any codebase. Simply run the installer in your project root, and APM will adapt to your existing structure.
 
@@ -247,8 +246,8 @@ A: `/handoff` preserves full context, while `/switch` compacts the session befor
 
 **2. Leverage Parallel Commands for Complex Tasks**
 ```bash
-/parallel-sprint     # Multiple developers
-/parallel-qa-framework  # Comprehensive testing
+/implementation-sprint     # Multiple developers
+/qa-framework  # Comprehensive testing
 ```
 
 **3. Maintain Context Continuity**
@@ -275,7 +274,7 @@ export APM_PERFORMANCE_MONITORING=true
 **✅ Parallel Execution**
 ```bash
 # CORRECT: Use parallel commands
-/parallel-sprint  # All personas work concurrently
+/implementation-sprint  # All personas work concurrently
 ```
 
 **❌ Ignoring Session Notes**

@@ -21,8 +21,7 @@ The Product Owner agent is your specialized backlog management and sprint planni
 - **Prioritization**: Value-based backlog prioritization and sequencing
 
 ### ⚡ Performance Features (v4.0.0)
-- **Native Sub-Agent Architecture**: 4.2x performance improvement
-- **Parallel Story Generation**: Multi-stream epic and story creation
+- **Native Sub-Agent Architecture**: 4.2x - **Parallel Story Generation**: Multi-stream epic and story creation
 - **Intelligent Prioritization**: Data-driven prioritization algorithms
 - **Backlog Health Monitoring**: Continuous backlog quality assessment
 
@@ -76,30 +75,30 @@ The Product Owner follows strict backlog hygiene protocols:
 /po "Plan next sprint with capacity analysis"
 ```
 
-#### `/parallel-epic` ⚡
+#### `/planning-epic` ⚡
 **Purpose**: Multi-stream epic creation from PRD with native sub-agents  
 **Performance**: 4.2x faster than sequential epic development  
 **Best For**: Large PRDs, complex feature sets, comprehensive epic creation
 
 ```bash
 # Parallel epic creation
-/parallel-epic "Create all epics from e-commerce platform PRD with user management, product catalog, shopping cart, and payment processing"
+/planning-epic "Create all epics from e-commerce platform PRD with user management, product catalog, shopping cart, and payment processing"
 
 # Complex feature epic breakdown
-/parallel-epic "Break down social media platform PRD into epics for user profiles, content creation, social interactions, and notifications"
+/planning-epic "Break down social media platform PRD into epics for user profiles, content creation, social interactions, and notifications"
 ```
 
-#### `/parallel-stories` ⚡
+#### `/planning-stories` ⚡
 **Purpose**: Multi-stream story generation with native sub-agents  
 **Performance**: 4.0x faster than sequential story creation  
 **Best For**: Epic-to-story breakdown, sprint story creation, comprehensive story suites
 
 ```bash
 # Parallel story creation
-/parallel-stories "Create all user stories for authentication epic with login, registration, password reset, and profile management"
+/planning-stories "Create all user stories for authentication epic with login, registration, password reset, and profile management"
 
 # Sprint story generation
-/parallel-stories "Generate complete story set for shopping cart epic with add to cart, remove items, quantity updates, and checkout initiation"
+/planning-stories "Generate complete story set for shopping cart epic with add to cart, remove items, quantity updates, and checkout initiation"
 ```
 
 ### Specialized PO Commands
@@ -114,7 +113,7 @@ The Product Owner follows strict backlog hygiene protocols:
 **Performance**: 3.5x faster for comprehensive prioritization  
 **Best For**: Large backlogs, complex prioritization scenarios, stakeholder alignment
 
-#### `/parallel-validation` ⚡
+#### `/qa-framework` ⚡
 **Purpose**: Story and epic validation against business requirements  
 **Performance**: 4.1x faster for comprehensive validation  
 **Best For**: PRD alignment verification, story quality assurance, requirement traceability
@@ -181,10 +180,10 @@ The Product Owner follows strict backlog hygiene protocols:
    └─ Review complete PRD from Product Manager
    
 2. Epic Creation
-   └─ /parallel-epic "Create all epics from PRD with feature breakdown"
+   └─ /planning-epic "Create all epics from PRD with feature breakdown"
    
 3. Story Development
-   └─ /parallel-stories "Generate user stories for highest priority epics"
+   └─ /planning-stories "Generate user stories for highest priority epics"
    
 4. Acceptance Criteria
    └─ /parallel-acceptance-criteria "Create detailed acceptance criteria for all stories"
@@ -223,7 +222,7 @@ The Product Owner follows strict backlog hygiene protocols:
    └─ /po "Assess current backlog health and identify grooming needs"
    
 2. Story Grooming
-   └─ /parallel-stories "Groom and refine existing stories"
+   └─ /planning-stories "Groom and refine existing stories"
    
 3. Acceptance Criteria Review
    └─ /parallel-acceptance-criteria "Review and enhance acceptance criteria"
@@ -232,7 +231,7 @@ The Product Owner follows strict backlog hygiene protocols:
    └─ /parallel-prioritization "Update backlog prioritization based on latest insights"
    
 5. Validation
-   └─ /parallel-validation "Validate stories against PRD and business requirements"
+   └─ /qa-framework "Validate stories against PRD and business requirements"
 ```
 
 ---
@@ -244,8 +243,8 @@ Leverage parallel execution for complete backlog development:
 
 ```bash
 # Complete PRD to backlog conversion
-/parallel-epic "Create comprehensive epic breakdown from PRD"
-/parallel-stories "Generate all user stories for top-priority epics"
+/planning-epic "Create comprehensive epic breakdown from PRD"
+/planning-stories "Generate all user stories for top-priority epics"
 /parallel-acceptance-criteria "Create detailed acceptance criteria for all stories"
 /parallel-prioritization "Prioritize backlog with multi-criteria analysis"
 ```
@@ -255,8 +254,8 @@ Optimize for sprint readiness:
 
 ```bash
 # Sprint-ready story preparation
-/parallel-stories "Create sprint-ready stories with proper sizing and dependencies"
-/parallel-validation "Validate story readiness against Definition of Ready criteria"
+/planning-stories "Create sprint-ready stories with proper sizing and dependencies"
+/qa-framework "Validate story readiness against Definition of Ready criteria"
 
 # Capacity-based sprint planning
 /po "Plan sprints with team velocity analysis and capacity optimization"
@@ -270,7 +269,7 @@ Ensure stakeholder alignment and value delivery:
 /parallel-prioritization "Multi-stakeholder prioritization with business value, user value, and technical risk analysis"
 
 # Value-driven epic creation
-/parallel-epic "Create epics with clear business value articulation and success metrics"
+/planning-epic "Create epics with clear business value articulation and success metrics"
 ```
 
 ---
@@ -626,7 +625,7 @@ bash $SPEAK_PO "Story grooming completed - all stories now meet Definition of Re
 **Solution**: Use better story decomposition and sizing
 ```bash
 # Story breakdown focus
-/parallel-stories "Break down large features into sprint-sized user stories (< 13 story points each)"
+/planning-stories "Break down large features into sprint-sized user stories (< 13 story points each)"
 
 # Include sizing guidance
 /po "Create user stories with proper sizing guidance and decomposition principles"
@@ -659,7 +658,7 @@ bash $SPEAK_PO "Story grooming completed - all stories now meet Definition of Re
 /po "Plan sprints with detailed team capacity analysis and velocity-based story selection"
 
 # Ensure story readiness
-/parallel-validation "Validate all sprint stories meet Definition of Ready criteria"
+/qa-framework "Validate all sprint stories meet Definition of Ready criteria"
 ```
 
 ### Performance Optimization
@@ -667,16 +666,16 @@ bash $SPEAK_PO "Story grooming completed - all stories now meet Definition of Re
 #### For Large PRDs
 ```bash
 # Phased epic creation
-/parallel-epic "Create Phase 1 epics for immediate development"
-/parallel-epic "Create Phase 2 epics for future sprints"
-/parallel-stories "Generate stories for Phase 1 epics only"
+/planning-epic "Create Phase 1 epics for immediate development"
+/planning-epic "Create Phase 2 epics for future sprints"
+/planning-stories "Generate stories for Phase 1 epics only"
 ```
 
 #### For Complex Backlogs
 ```bash
 # Modular backlog management
 /parallel-prioritization "Prioritize by feature area or epic theme"
-/parallel-validation "Validate story readiness by epic or sprint"
+/qa-framework "Validate story readiness by epic or sprint"
 ```
 
 ---
@@ -729,12 +728,12 @@ bash $SPEAK_PO "Story grooming completed - all stories now meet Definition of Re
 
 ### Value Stream Mapping
 ```bash
-/parallel-epic "Create epics with value stream analysis and user journey mapping"
+/planning-epic "Create epics with value stream analysis and user journey mapping"
 ```
 
 ### Story Mapping
 ```bash
-/parallel-stories "Generate user stories using story mapping methodology with user journey focus"
+/planning-stories "Generate user stories using story mapping methodology with user journey focus"
 ```
 
 ### Outcome-Based Planning

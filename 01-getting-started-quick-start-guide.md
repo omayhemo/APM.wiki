@@ -76,7 +76,7 @@ The Analyst will:
 See the power of parallel commands:
 
 ```bash
-/parallel-brainstorming
+/planning-brainstorming
 ```
 
 This runs multiple analysis tasks simultaneously:
@@ -85,8 +85,7 @@ This runs multiple analysis tasks simultaneously:
 - Technical feasibility
 - Competitive analysis
 
-**Result:** Enhanced efficiency with parallel processing!
-
+**Result:** 
 ### Minute 5: Explore Available Commands
 
 See what else you can do:
@@ -98,7 +97,7 @@ See what else you can do:
 **Key commands to try next:**
 - `/pm` - Create a Product Requirements Document
 - `/architect` - Design system architecture
-- `/parallel-stories` - Generate user stories in batch
+- `/planning-stories` - Generate user stories in batch
 - `/qa` - Activate quality assurance
 
 ---
@@ -177,7 +176,7 @@ Let's build something real - a simple todo application:
 ### Step 4: Generate Stories (2 minutes with parallel)
 ```bash
 # Use parallel story generation
-/parallel-stories
+/planning-stories
 
 # The system will create multiple user stories simultaneously
 ```
@@ -206,9 +205,9 @@ Each agent specializes in specific tasks:
 
 ### 2. Leverage Parallel Commands
 Parallel commands provide enhanced efficiency:
-- `/parallel-prd` instead of `/pm` for faster PRD
-- `/parallel-architecture` for rapid design
-- `/parallel-qa-framework` for comprehensive testing
+- `/planning-prd` instead of `/pm` for faster PRD
+- `/planning-architecture` for rapid design
+- `/qa-framework` for comprehensive testing
 
 ### 3. Maintain Context
 APM maintains context between agents:
@@ -252,24 +251,15 @@ APM tracks your work automatically:
 
 ## 📊 What to Expect
 
-### Performance Gains
-- **Sequential Development:** 1 task at a time
+### - **Sequential Development:** 1 task at a time
 - **APM Parallel:** 4-8 tasks simultaneously
-- **Result:** Enhanced delivery speed
-
+- **Result:** 
 ### Quality Improvements
 - **Without APM:** Generic AI responses
 - **With APM:** Specialized expert guidance
 - **Result:** Professional-grade outputs
 
-### Example Metrics
-| Task | Traditional | With APM | Improvement |
-|------|------------|----------|-------------|
-| PRD Creation | Manual process | AI-assisted | Faster |
-| Architecture Design | Individual work | Expert persona | Enhanced |
-| Story Generation | Manual creation | Automated | Efficient |
-| Complete Project | Traditional flow | Structured workflow | Streamlined |
-
+### 
 ---
 
 ## 🚨 Common Issues & Solutions
@@ -313,10 +303,10 @@ Now that you're up and running:
 - `/qa` - Quality assurance
 
 ### Parallel Commands (Faster)
-- `/parallel-brainstorming` - Enhanced ideation process
-- `/parallel-prd` - Comprehensive PRD creation
-- `/parallel-architecture` - Structured design process
-- `/parallel-stories` - Batch story creation
+- `/planning-brainstorming` - Enhanced ideation process
+- `/planning-prd` - Comprehensive PRD creation
+- `/planning-architecture` - Structured design process
+- `/planning-stories` - Batch story creation
 
 ### Session Commands
 - `/handoff [agent]` - Switch agents

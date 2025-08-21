@@ -131,18 +131,18 @@ bash /mnt/c/Code/agentic-persona-mapping/.apm/agents/voice/speakOrchestrator.sh 
 The Coherence Orchestrator coordinates all parallel commands for optimal performance:
 
 ### **Research & Analysis**
-- `/parallel-brainstorming` - 4x faster ideation
-- `/parallel-requirements` - Comprehensive requirements gathering
+- `/planning-brainstorming` - 4x faster ideation
+- `/planning-requirements` - Comprehensive requirements gathering
 - `/parallel-research-prompt` - Advanced research coordination
 
 ### **Planning & Strategy**
-- `/parallel-prd` - 70% faster PRD creation
-- `/parallel-architecture` - 75% faster system design
-- `/parallel-frontend-architecture` - UI/UX design coordination
+- `/planning-prd` - 70% faster PRD creation
+- `/planning-architecture` - 75% faster system design
+- `/planning-frontend-architecture` - UI/UX design coordination
 
 ### **Development & Quality**
-- `/parallel-stories` - Batch user story creation
-- `/parallel-qa-framework` - Comprehensive testing strategy
+- `/planning-stories` - Batch user story creation
+- `/qa-framework` - Comprehensive testing strategy
 - `/parallel-automation-plan` - Quality assurance planning
 
 ---
@@ -178,8 +178,7 @@ Dependencies: {Any blockers or prerequisites}
 
 ### **Workflow Optimization**
 - Follow natural progression: Research → Plan → Design → Develop → Test
-- Leverage parallel commands for 3-4x performance improvements
-- Use appropriate specialists for their core expertise
+- Leverage parallel commands for 3-4x - Use appropriate specialists for their core expertise
 - Maintain unified context across all transitions
 
 ### **Quality Assurance**
@@ -208,18 +207,18 @@ Dependencies: {Any blockers or prerequisites}
 ### **Rapid Development**
 ```bash
 1. /coherence                   # Initialize
-2. /parallel-brainstorming      # Quick ideation (4x faster)
-3. /parallel-architecture       # Fast design (75% faster)
+2. /planning-brainstorming      # Quick ideation 
+3. /planning-architecture       # Fast design (75% faster)
 4. /dev                         # Immediate implementation
 ```
 
 ### **Comprehensive Planning**
 ```bash
 1. /coherence                   # Initialize
-2. /parallel-prd                # Complete PRD (70% faster)
-3. /parallel-architecture       # Full system design
-4. /parallel-stories            # All user stories
-5. /parallel-qa-framework       # Testing strategy
+2. /planning-prd                # Complete PRD (70% faster)
+3. /planning-architecture       # Full system design
+4. /planning-stories            # All user stories
+5. /qa-framework       # Testing strategy
 ```
 
 ---
@@ -269,7 +268,7 @@ TTS_VOICE_ORCHESTRATOR_PIPER="ryan"
 ## 📊 Performance Metrics
 
 ### **Coordination Efficiency**
-- **Context Preservation**: 95% accuracy across handoffs
+- **Context Preservation**: 
 - **Agent Transition Speed**: 4-8x faster with native sub-agents
 - **Session Management**: 100% crash elimination
 - **Memory Optimization**: 60% reduction in resource usage

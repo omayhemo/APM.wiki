@@ -122,9 +122,9 @@ The backlog workflow in Coherence APM Framework v4.2.0 ensures systematic tracki
 - **`/prioritization`** - Story and epic prioritization
 
 #### Parallel Backlog Commands (Coordinated Operations)
-- **`/parallel-planning-stories`** - Batch story creation with unified context
-- **`/parallel-planning-checklist`** - Coordinated verification of backlog items
-- **`/parallel-qa-acceptance-criteria`** - Quality validation of acceptance criteria
+- **`/planning-stories`** - Batch story creation with unified context
+- **`/planning-checklist`** - Coordinated verification of backlog items
+- **`/qa-acceptance-criteria`** - Quality validation of acceptance criteria
 
 #### Supporting Commands
 - **`/planning-validation`** - Validation of backlog items and criteria
@@ -135,7 +135,7 @@ The backlog workflow in Coherence APM Framework v4.2.0 ensures systematic tracki
 
 **🔴 MANDATORY UPDATES - Update `project_docs/backlog/backlog.md` immediately when:**
 - ✅ Story status changes using `/po` or `/planning-groom`
-- ✅ Acceptance criteria completed using `/parallel-qa-acceptance-criteria`  
+- ✅ Acceptance criteria completed using `/qa-acceptance-criteria`  
 - ✅ Epic progress updates using `/planning-epic`
 - ✅ Sprint assignments using `/sm` persona
 - ✅ Dependencies discovered using session notes documentation
@@ -241,7 +241,7 @@ Mitigation: Parallel work on other epics if payment blocked
 
 ### Pattern 1: Epic Planning & Breakdown
 ```
-/po → Epic creation → /architect → Technical analysis → /parallel-stories → Story breakdown
+/po → Epic creation → /architect → Technical analysis → /planning-stories → Story breakdown
 ```
 
 **Process:**
@@ -253,7 +253,7 @@ Mitigation: Parallel work on other epics if payment blocked
 
 ### Pattern 2: Sprint Planning & Execution
 ```
-/pm → Sprint planning → /groom → Story refinement → /parallel-sprint → Execution
+/pm → Sprint planning → /groom → Story refinement → /implementation-sprint → Execution
 ```
 
 **Process:**
@@ -311,7 +311,7 @@ Weekly: /groom → Backlog analysis → Story refinement → /prioritization →
 ### Velocity Analysis
 - **3-Sprint Average**: 21 story points per sprint
 - **Trend**: Increasing (+2 points per sprint)
-- **Predictability**: 85% accuracy (completed vs. committed)
+- **Predictability**: 
 - **Capacity Utilization**: 92% (good utilization without overcommitment)
 ```
 
@@ -359,7 +359,7 @@ Weekly: /groom → Backlog analysis → Story refinement → /prioritization →
 **Use Case**: Epic completion, major milestone reviews
 **Output**: Stakeholder feedback and approval documentation
 
-#### `/parallel-stories` - Multi-Story Development
+#### `/planning-stories` - Multi-Story Development
 **Purpose**: Develop multiple stories simultaneously  
 **Performance**: 3-5x speedup for related stories
 **Output**: Parallel progress on multiple backlog items

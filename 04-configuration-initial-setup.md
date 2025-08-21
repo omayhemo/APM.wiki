@@ -326,7 +326,7 @@ Test native sub-agent parallelism:
 
 ```bash
 # Test parallel command (run in Claude Code):
-# /parallel-sprint
+# /implementation-sprint
 ```
 
 ### 6.4 Voice Notification Test

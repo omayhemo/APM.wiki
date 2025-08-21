@@ -373,7 +373,7 @@ taskmaster-pro/
 
 ### Advanced Coherence Features to Explore
 1. **AI/ML Powered QA**: Use `/qa-predict`, `/qa-optimize`, `/qa-anomaly` for predictive analysis
-2. **Advanced Parallel Patterns**: Use `/parallel-qa-framework`, `/parallel-next-story` for coordination  
+2. **Advanced Parallel Patterns**: Use `/qa-framework`, `/planning-next-story` for coordination  
 3. **Custom Workflow Creation**: Use `/planning-validation`, `/course-correction` for project-specific patterns
 4. **Documentation Management**: Use `/documentation-organize`, `/documentation-shard` for advanced document processing
 

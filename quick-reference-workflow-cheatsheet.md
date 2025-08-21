@@ -21,16 +21,16 @@
 
 ### 🔍 **Advanced Quality Assurance Workflow**
 ```mermaid
-/qa → /qa-framework → /parallel-qa-framework → /qa-predict → /qa-optimize
+/qa → /qa-framework → /qa-framework → /qa-predict → /qa-optimize
 ```
 **Process:**
 1. `/qa` → Test strategy & planning (30 min)
 2. `/qa-framework` → Complete QA suite setup (15 min)
-3. `/parallel-qa-framework` → **4x faster** parallel testing (10-15 min)
-4. `/qa-predict` → **92% accuracy** ML failure prediction (5 min)
-5. `/qa-optimize` → **63% faster** test optimization (5 min)
+3. `/qa-framework` → parallel testing (10-15 min)
+4. `/qa-predict` → **
+5. `/qa-optimize` → test optimization (5 min)
 
-**Total Time:** 60-70 min | **Performance:** **4x faster** | **Accuracy:** **92%**
+**Total Time:** 60-70 min | **Performance:** | **Accuracy:** **92%**
 
 ---
 
@@ -52,16 +52,16 @@
 
 ### 🐛 **Critical Bug Resolution**
 ```mermaid
-/qa → /qa-anomaly → /dev → /qa-framework → /parallel-qa-framework
+/qa → /qa-anomaly → /dev → /qa-framework → /qa-framework
 ```
 **Process:**
 1. `/qa` → Bug analysis & reproduction (15-30 min)
 2. `/qa-anomaly` → **Advanced ML** anomaly detection (5 min)
 3. `/dev` → Debug & implement fix (30-120 min)
 4. `/qa-framework` → Comprehensive testing (15-30 min)
-5. `/parallel-qa-framework` → **4x faster** regression testing (10 min)
+5. `/qa-framework` → regression testing (10 min)
 
-**Total Time:** 75-195 min | **Performance:** **4x faster** validation
+**Total Time:** 75-195 min | **Performance:** validation
 
 ---
 
@@ -84,27 +84,27 @@
 
 ### ⚡ **Parallel Story Development**
 ```mermaid
-/parallel-next-story → /parallel-planning-checklist → /parallel-qa-acceptance-criteria
+/planning-next-story → /planning-checklist → /qa-acceptance-criteria
 ```
 **Process:**
-1. `/parallel-next-story` → **3x faster** story planning (10-20 min)
-2. `/parallel-planning-checklist` → **3x faster** validation (10-15 min)
-3. `/parallel-qa-acceptance-criteria` → **3x faster** criteria generation (10-15 min)
+1. `/planning-next-story` → story planning (10-20 min)
+2. `/planning-checklist` → validation (10-15 min)
+3. `/qa-acceptance-criteria` → criteria generation (10-15 min)
 
-**Total Time:** 30-50 min | **Performance:** **3x faster** | **Agents:** 4 concurrent
+**Total Time:** 30-50 min | **Performance:** | **Agents:** 4 concurrent
 
 ---
 
 ### ⚡ **Parallel Quality Framework**
 ```mermaid
-/parallel-qa-framework → /parallel-regression-suite → /qa-predict
+/qa-framework → /qa-regression-suite → /qa-predict
 ```
 **Process:**
-1. `/parallel-qa-framework` → **4x faster** comprehensive testing (15 min)
-2. `/parallel-regression-suite` → **4x faster** regression testing (10 min)
-3. `/qa-predict` → **92% accuracy** failure prediction (5 min)
+1. `/qa-framework` → comprehensive testing (15 min)
+2. `/qa-regression-suite` → regression testing (10 min)
+3. `/qa-predict` → **
 
-**Total Time:** 30 min | **Performance:** **4x faster** | **Accuracy:** **92%**
+**Total Time:** 30 min | **Performance:** | **Accuracy:** **92%**
 
 ---
 
@@ -180,7 +180,7 @@ Day 3: /coherence → /handoff dev → /handoff qa
 
 #### **Continuous Integration Pattern**
 ```bash
-/coherence → /dev → /qa-framework → /parallel-qa-framework → /dev → /coherence
+/coherence → /dev → /qa-framework → /qa-framework → /dev → /coherence
 ```
 *Best for:* Iterative development, continuous testing, agile workflows
 
@@ -190,11 +190,11 @@ Day 3: /coherence → /handoff dev → /handoff qa
 
 | Project Type | Standard Workflow | Parallel Alternative | Performance Gain |
 |-------------|-------------------|---------------------|------------------|
-| **Simple Feature** | PO → Dev → QA | `/parallel-next-story` → Dev → `/parallel-qa-framework` | **3-4x faster** |
+| **Simple Feature** | PO → Dev → QA | `/planning-next-story` → Dev → `/qa-framework` | **3-4x faster** |
 | **Complex Feature** | Full 7-persona workflow | Include parallel commands at each step | **2-3x faster** |
-| **Bug Fix** | QA → Dev → QA | QA → `/qa-anomaly` → Dev → `/parallel-qa-framework` | **4x faster** |
-| **Architecture Review** | Architect → Dev → QA → PM | `/planning-architecture` → Dev → `/parallel-qa-framework` | **3x faster** |
-| **Sprint Planning** | 6-persona workflow | Include `/parallel-planning-checklist` | **3x faster** |
+| **Bug Fix** | QA → Dev → QA | QA → `/qa-anomaly` → Dev → `/qa-framework` | |
+| **Architecture Review** | Architect → Dev → QA → PM | `/planning-architecture` → Dev → `/qa-framework` | |
+| **Sprint Planning** | 6-persona workflow | Include `/planning-checklist` | |
 
 ## Advanced Enterprise Patterns
 
@@ -213,8 +213,8 @@ Day 3: /coherence → /handoff dev → /handoff qa
 /qa-framework → /qa-predict → /qa-optimize → /qa-anomaly
 ```
 **Advanced Capabilities:**
-- **92% accuracy** failure prediction
-- **63% faster** test optimization
+- **
+- test optimization
 - **Advanced ML** anomaly detection
 - Predictive quality metrics
 
@@ -224,15 +224,14 @@ Day 3: /coherence → /handoff dev → /handoff qa
 
 ### ✅ **Required for Optimal Performance**
 1. **Always use slash commands** - `/command` format required
-2. **Leverage parallel commands** - 4-8x performance improvement
-3. **Maintain context continuity** - Use proper handoff methods
+2. **Leverage parallel commands** - 4-8x 3. **Maintain context continuity** - Use proper handoff methods
 4. **Follow enterprise patterns** - Structured workflow adherence
 
 ### ❌ **Avoid These Anti-Patterns**
 1. Natural language activation - "Act as developer" (4.6x slower)
 2. Skipping orchestration - Missing `/coherence` initialization
 3. Improper context handoffs - Losing session continuity
-4. Ignoring parallel commands - Missing performance gains
+4. Ignoring parallel commands - Missing 
 
 ---
 
@@ -244,10 +243,10 @@ Day 3: /coherence → /handoff dev → /handoff qa
 /coherence
 
 # Quick feature development
-/coherence → /handoff po → /handoff dev → /parallel-qa-framework
+/coherence → /handoff po → /handoff dev → /qa-framework
 
 # Emergency bug fix
-/qa → /qa-anomaly → /handoff dev → /parallel-qa-framework
+/qa → /qa-anomaly → /handoff dev → /qa-framework
 
 # Architecture planning
 /coherence → /handoff architect → /planning-architecture

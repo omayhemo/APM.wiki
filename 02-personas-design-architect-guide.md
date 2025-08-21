@@ -21,8 +21,7 @@ The Design Architect agent is your specialized UI/UX and frontend architecture e
 - **Accessibility Design**: Inclusive and accessible design implementation
 
 ### ⚡ Performance Features (v4.0.0)
-- **Native Sub-Agent Architecture**: 3.5x performance improvement
-- **Parallel Design Analysis**: Multi-stream design evaluation
+- **Native Sub-Agent Architecture**: 3.5x - **Parallel Design Analysis**: Multi-stream design evaluation
 - **Component-First Thinking**: Systematic component architecture
 - **Design System Automation**: Automated design token generation
 
@@ -76,17 +75,17 @@ The Design Architect follows proven UX/UI design principles:
 /design-architect "Plan responsive layout for mobile-first application"
 ```
 
-#### `/parallel-frontend-architecture` ⚡
+#### `/planning-frontend-architecture` ⚡
 **Purpose**: Multi-stream frontend architecture design with native sub-agents  
 **Performance**: 3.5x faster than sequential design development  
 **Best For**: Complex component systems, comprehensive design systems, multi-platform designs
 
 ```bash
 # Parallel frontend architecture
-/parallel-frontend-architecture "Complete frontend architecture with component library, design tokens, responsive layouts, and accessibility framework"
+/planning-frontend-architecture "Complete frontend architecture with component library, design tokens, responsive layouts, and accessibility framework"
 
 # Multi-platform design systems
-/parallel-frontend-architecture "Cross-platform design system with web components, mobile patterns, and design tokens"
+/planning-frontend-architecture "Cross-platform design system with web components, mobile patterns, and design tokens"
 ```
 
 ### Specialized Design Commands
@@ -164,13 +163,13 @@ The Design Architect follows proven UX/UI design principles:
    └─ /design-architect "Create information architecture and user flows"
    
 3. Design System Planning
-   └─ /parallel-frontend-architecture "Plan comprehensive design system"
+   └─ /planning-frontend-architecture "Plan comprehensive design system"
    
 4. UI/UX Design
    └─ /design-architect "Create detailed UI designs and prototypes"
    
 5. Frontend Architecture
-   └─ /parallel-frontend-architecture "Define component architecture and implementation plan"
+   └─ /planning-frontend-architecture "Define component architecture and implementation plan"
    
 6. Handoff to Development
    └─ /handoff dev "Transfer design specifications and component architecture"
@@ -182,10 +181,10 @@ The Design Architect follows proven UX/UI design principles:
    └─ /design-architect "Establish brand foundation and visual identity"
    
 2. Design Token Definition
-   └─ /parallel-frontend-architecture "Define comprehensive design tokens"
+   └─ /planning-frontend-architecture "Define comprehensive design tokens"
    
 3. Component Library
-   └─ /parallel-frontend-architecture "Create component library with all UI elements"
+   └─ /planning-frontend-architecture "Create component library with all UI elements"
    
 4. Pattern Documentation
    └─ /design-architect "Document design patterns and usage guidelines"
@@ -203,7 +202,7 @@ The Design Architect follows proven UX/UI design principles:
    └─ /design-architect "Design UX improvements and enhanced user flows"
    
 3. Visual Design Updates
-   └─ /parallel-frontend-architecture "Update visual design with modern patterns"
+   └─ /planning-frontend-architecture "Update visual design with modern patterns"
    
 4. Component Refactoring
    └─ /design-architect "Plan component updates and architecture improvements"
@@ -221,10 +220,10 @@ Leverage parallel execution for complete design coverage:
 
 ```bash
 # Complete design system
-/parallel-frontend-architecture "Comprehensive design system with brand identity, design tokens, component library, responsive patterns, and accessibility guidelines"
+/planning-frontend-architecture "Comprehensive design system with brand identity, design tokens, component library, responsive patterns, and accessibility guidelines"
 
 # Multi-platform design system
-/parallel-frontend-architecture "Cross-platform design system with web components, mobile patterns, email templates, and print guidelines"
+/planning-frontend-architecture "Cross-platform design system with web components, mobile patterns, email templates, and print guidelines"
 ```
 
 ### User Experience Optimization
@@ -235,7 +234,7 @@ Focus on user-centered design solutions:
 /design-architect "User experience optimization with journey mapping, usability improvements, and conversion optimization"
 
 # Accessibility-first design
-/parallel-frontend-architecture "Accessible design system with WCAG compliance, keyboard navigation, and screen reader optimization"
+/planning-frontend-architecture "Accessible design system with WCAG compliance, keyboard navigation, and screen reader optimization"
 ```
 
 ### Performance-Driven Frontend Architecture
@@ -243,7 +242,7 @@ Design for speed and efficiency:
 
 ```bash
 # Performance-optimized frontend
-/parallel-frontend-architecture "High-performance frontend architecture with lazy loading, code splitting, and optimization strategies"
+/planning-frontend-architecture "High-performance frontend architecture with lazy loading, code splitting, and optimization strategies"
 
 # Mobile-first responsive design
 /design-architect "Mobile-first responsive design with progressive enhancement and performance optimization"
@@ -645,14 +644,14 @@ bash $SPEAK_DESIGN_ARCHITECT "Frontend architecture analysis complete"
 /design-architect "Create minimal viable design system with core components and expandable architecture"
 
 # Phased implementation
-/parallel-frontend-architecture "Design system with Phase 1 essentials and Phase 2 enhancements"
+/planning-frontend-architecture "Design system with Phase 1 essentials and Phase 2 enhancements"
 ```
 
 #### "Responsive design breaks"
 **Solution**: Mobile-first approach with systematic breakpoint planning
 ```bash
 # Mobile-first responsive design
-/parallel-frontend-architecture "Mobile-first responsive design with systematic breakpoint strategy and progressive enhancement"
+/planning-frontend-architecture "Mobile-first responsive design with systematic breakpoint strategy and progressive enhancement"
 
 # Comprehensive responsive testing
 /design-architect "Responsive design with detailed breakpoint specifications and testing strategy"
@@ -662,7 +661,7 @@ bash $SPEAK_DESIGN_ARCHITECT "Frontend architecture analysis complete"
 **Solution**: Comprehensive accessibility planning from the start
 ```bash
 # Accessibility-first design
-/parallel-frontend-architecture "Accessibility-first design system with WCAG compliance, keyboard navigation, and screen reader optimization"
+/planning-frontend-architecture "Accessibility-first design system with WCAG compliance, keyboard navigation, and screen reader optimization"
 
 # Include accessibility testing
 /design-architect "Design specifications with detailed accessibility requirements and testing procedures"
@@ -672,7 +671,7 @@ bash $SPEAK_DESIGN_ARCHITECT "Frontend architecture analysis complete"
 **Solution**: Systematic component hierarchy planning
 ```bash
 # Clear component architecture
-/parallel-frontend-architecture "Component architecture with clear hierarchies, composition patterns, and reusability guidelines"
+/planning-frontend-architecture "Component architecture with clear hierarchies, composition patterns, and reusability guidelines"
 
 # Documentation focus
 /design-architect "Component library with comprehensive documentation and usage guidelines"
@@ -683,15 +682,15 @@ bash $SPEAK_DESIGN_ARCHITECT "Frontend architecture analysis complete"
 #### For Large Design Systems
 ```bash
 # Modular design system approach
-/parallel-frontend-architecture "Modular design system with atomic design principles"
-/parallel-frontend-architecture "Component library with clear composition patterns"
-/parallel-frontend-architecture "Design token system with scalable architecture"
+/planning-frontend-architecture "Modular design system with atomic design principles"
+/planning-frontend-architecture "Component library with clear composition patterns"
+/planning-frontend-architecture "Design token system with scalable architecture"
 ```
 
 #### For Complex User Interfaces
 ```bash
 # Systematic UI planning
-/parallel-frontend-architecture "Complex UI with component breakdown and interaction specifications"
+/planning-frontend-architecture "Complex UI with component breakdown and interaction specifications"
 /design-architect "User experience optimization with simplified interaction patterns"
 ```
 
@@ -745,22 +744,22 @@ bash $SPEAK_DESIGN_ARCHITECT "Frontend architecture analysis complete"
 
 ### Atomic Design Methodology
 ```bash
-/parallel-frontend-architecture "Component library using atomic design with atoms, molecules, organisms, templates, and pages"
+/planning-frontend-architecture "Component library using atomic design with atoms, molecules, organisms, templates, and pages"
 ```
 
 ### Design Token Automation
 ```bash
-/parallel-frontend-architecture "Automated design token system with style dictionary integration and multi-platform output"
+/planning-frontend-architecture "Automated design token system with style dictionary integration and multi-platform output"
 ```
 
 ### Progressive Web App Design
 ```bash
-/parallel-frontend-architecture "PWA design system with app-like interactions, offline states, and performance optimization"
+/planning-frontend-architecture "PWA design system with app-like interactions, offline states, and performance optimization"
 ```
 
 ### Multi-Brand Design Systems
 ```bash
-/parallel-frontend-architecture "Scalable design system supporting multiple brands with shared components and brand-specific theming"
+/planning-frontend-architecture "Scalable design system supporting multiple brands with shared components and brand-specific theming"
 ```
 
 ---

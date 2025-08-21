@@ -127,8 +127,7 @@ Advanced development specialist focused on complex implementations, performance 
 1. /developer                           # Activate Senior Developer
 2. "Analyze performance bottlenecks"    # Profiling and analysis
 3. "Design optimization strategy"       # Architecture review
-4. "Implement performance improvements" # Advanced optimizations
-5. "Benchmark and validate"            # Performance testing
+4. "Implement 5. "Benchmark and validate"            # Performance testing
 6. /qa                                 # Quality validation
 ```
 

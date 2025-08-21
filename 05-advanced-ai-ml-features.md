@@ -202,9 +202,9 @@ Smart coordination of parallel workflows with 37+ parallel commands:
 
 ```bash
 # Intelligent parallel execution
-/parallel-sprint        # Coordinated sprint planning across multiple personas
-/parallel-architecture  # Simultaneous architecture analysis from multiple angles
-/parallel-qa-framework  # Parallel testing strategy development
+/implementation-sprint        # Coordinated sprint planning across multiple personas
+/planning-architecture  # Simultaneous architecture analysis from multiple angles
+/qa-framework  # Parallel testing strategy development
 ```
 
 **Intelligence Features:**

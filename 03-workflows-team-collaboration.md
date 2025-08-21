@@ -31,8 +31,8 @@ Team Lead (Coherence Orchestrator)
 
 #### Model 2: Rotating Persona Leadership
 ```
-Sprint 1: Developer leads with /dev and /parallel-planning-stories
-Sprint 2: QA leads with /qa and /parallel-qa-framework
+Sprint 1: Developer leads with /dev and /planning-stories
+Sprint 2: QA leads with /qa and /qa-framework
 Sprint 3: Architect leads with /architect and system design
 Sprint 4: Product Owner leads with /po and /planning-groom
 ```
@@ -41,7 +41,7 @@ Sprint 4: Product Owner leads with /po and /planning-groom
 ```
 Complex Feature: Team uses parallel commands for coordination
 - Multiple Developers using /dev and /developer personas
-- QA coordination using /parallel-qa-acceptance-criteria
+- QA coordination using /qa-acceptance-criteria
 - Architecture guidance using /architect persona
 - Product oversight using /po and /planning-validation
 - Voice notifications keep team synchronized
@@ -54,9 +54,9 @@ Complex Feature: Team uses parallel commands for coordination
 Team Lead: /coherence → Unified context coordination
 ├── Developer 1: /dev → Frontend implementation
 ├── Developer 2: /developer → Backend implementation  
-├── QA Engineer: /parallel-qa-framework → Testing coordination
-├── Product Owner: /parallel-planning-stories → Story management
-└── Scrum Master: /parallel-next-story → Sprint progression
+├── QA Engineer: /qa-framework → Testing coordination
+├── Product Owner: /planning-stories → Story management
+└── Scrum Master: /planning-next-story → Sprint progression
 ```
 
 **Voice Coordination:**
@@ -66,10 +66,10 @@ Team Lead: /coherence → Unified context coordination
 
 ### Workflow 2: Quality-Focused Development
 ```
-QA Lead: /parallel-qa-framework → Testing strategy
+QA Lead: /qa-framework → Testing strategy
 ├── Developer 1: /dev → Implementation with quality focus
 ├── Developer 2: /developer → Code review and validation
-├── QA Engineer: /parallel-qa-acceptance-criteria → Criteria validation
+├── QA Engineer: /qa-acceptance-criteria → Criteria validation
 └── Architect: /architect → Quality architecture review
 ```
 
@@ -77,10 +77,10 @@ QA Lead: /parallel-qa-framework → Testing strategy
 ```
 Product Manager: /pm → Product strategy
 ├── Business Analyst: /analyst → Requirements gathering
-├── Product Owner: /parallel-planning-stories → Story creation
+├── Product Owner: /planning-stories → Story creation
 ├── Architect: /architect → System design
 ├── Design Architect: /design-architect → UI/UX design
-└── Scrum Master: /parallel-planning-checklist → Planning validation
+└── Scrum Master: /planning-checklist → Planning validation
 ```
 
 **Coordination Mechanisms:**
@@ -109,7 +109,7 @@ Feature Lead: /po → Requirements and priorities
 Problem Identified: Critical production issue
 ├── Developer: /qa-anomaly → Issue investigation
 ├── Architect: /parallel-course-correction → System analysis  
-├── QA: /parallel-validation → Impact assessment
+├── QA: /qa-framework → Impact assessment
 └── PM: /stakeholder-review → Communication management
 ```
 
@@ -361,7 +361,7 @@ Team members work on areas of expertise with cross-collaboration
 - `/prioritization` - Collaborative priority setting
 
 ### Quality Assurance Commands
-- `/parallel-validation` - Team-based quality validation
+- `/qa-framework` - Team-based quality validation
 - `/qa-framework` - Establish team quality standards
 - `/parallel-course-correction` - Team-based problem resolution
 

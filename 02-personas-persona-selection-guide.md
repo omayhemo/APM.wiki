@@ -109,7 +109,7 @@ What do you need to do?
 "Validate this business idea"
 ```
 
-**Parallel Alternative:** `/parallel-brainstorming` (4x faster)
+**Parallel Alternative:** `/planning-brainstorming` 
 
 ---
 
@@ -140,7 +140,7 @@ What do you need to do?
 "Plan the product roadmap"
 ```
 
-**Parallel Alternative:** `/parallel-prd` (70% faster)
+**Parallel Alternative:** `/planning-prd` (70% faster)
 
 ---
 
@@ -171,7 +171,7 @@ What do you need to do?
 "Design the Coherence systemI structure"
 ```
 
-**Parallel Alternative:** `/parallel-architecture` (75% faster)
+**Parallel Alternative:** `/planning-architecture` (75% faster)
 
 ---
 
@@ -202,7 +202,7 @@ What do you need to do?
 "Design mobile-responsive layouts"
 ```
 
-**Parallel Alternative:** `/parallel-frontend-architecture`
+**Parallel Alternative:** `/planning-frontend-architecture`
 
 ---
 
@@ -233,7 +233,7 @@ What do you need to do?
 "Define acceptance criteria"
 ```
 
-**Parallel Alternative:** `/parallel-epic`, `/parallel-stories`
+**Parallel Alternative:** `/planning-epic`, `/planning-stories`
 
 ---
 
@@ -264,7 +264,7 @@ What do you need to do?
 "Optimize our development process"
 ```
 
-**Parallel Alternative:** `/parallel-next-story`
+**Parallel Alternative:** `/planning-next-story`
 
 ---
 
@@ -340,7 +340,7 @@ What do you need to do?
 - Test strategy
 - Test automation
 - Quality metrics
-- Bug detection (92-94% accuracy)
+- Bug detection (92-
 - Performance testing
 
 **Voice Integration:** Uses `speakQa.sh` with TTS support
@@ -353,7 +353,7 @@ What do you need to do?
 "Validate the implementation"
 ```
 
-**Parallel Alternative:** `/parallel-qa-framework` (comprehensive testing)
+**Parallel Alternative:** `/qa-framework` (comprehensive testing)
 
 ---
 
@@ -410,11 +410,11 @@ Use parallel commands when you need:
 
 | Sequential | Parallel | Speed Gain |
 |------------|----------|------------|
-| `/analyst` | `/parallel-brainstorming` | 4x |
-| `/pm` | `/parallel-prd` | 70% faster |
-| `/architect` | `/parallel-architecture` | 75% faster |
-| `/po` + `/sm` | `/parallel-stories` | 4x |
-| `/qa` | `/parallel-qa-framework` | 4x |
+| `/analyst` | `/planning-brainstorming` | 4x |
+| `/pm` | `/planning-prd` | 70% faster |
+| `/architect` | `/planning-architecture` | 75% faster |
+| `/po` + `/sm` | `/planning-stories` | 4x |
+| `/qa` | `/qa-framework` | 4x |
 
 ---
 
@@ -441,14 +441,14 @@ Agents share session notes - no need to repeat information.
 
 | I Need To... | Best Agent | Alternative | Parallel Option |
 |--------------|------------|-------------|-----------------|
-| Explore ideas | Analyst | PM | `/parallel-brainstorming` |
-| Write requirements | PM | Analyst | `/parallel-prd` |
-| Design system | Architect | Design Arch | `/parallel-architecture` |
-| Design UI | Design Arch | Architect | `/parallel-frontend-architecture` |
-| Manage backlog | PO | SM | `/parallel-stories` |
-| Create stories | SM | PO | `/parallel-next-story` |
+| Explore ideas | Analyst | PM | `/planning-brainstorming` |
+| Write requirements | PM | Analyst | `/planning-prd` |
+| Design system | Architect | Design Arch | `/planning-architecture` |
+| Design UI | Design Arch | Architect | `/planning-frontend-architecture` |
+| Manage backlog | PO | SM | `/planning-stories` |
+| Create stories | SM | PO | `/planning-next-story` |
 | Write code | Developer/Senior Dev | - | Multiple developers |
-| Test code | QA | Developer | `/parallel-qa-framework` |
+| Test code | QA | Developer | `/qa-framework` |
 | Coordinate | Coherence Orchestrator | Coherence Orchestrator (legacy) | - |
 
 ---
@@ -511,16 +511,16 @@ Orchestrator coordinates multiple specialists.
 
 ### Rapid Prototyping
 ```bash
-/parallel-brainstorming  # Quick ideation
+/planning-brainstorming  # Quick ideation
 /design-architect        # Fast UI design
 /dev                     # Immediate implementation
 ```
 
 ### Comprehensive Documentation
 ```bash
-/parallel-prd            # Complete PRD
-/parallel-architecture   # Full system design
-/parallel-stories        # All user stories
+/planning-prd            # Complete PRD
+/planning-architecture   # Full system design
+/planning-stories        # All user stories
 ```
 
 ### Quality-First Development
